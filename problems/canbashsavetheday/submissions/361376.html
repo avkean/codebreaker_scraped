@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/canbashsavetheday"> canbashsavetheday </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/wakandaaa"> wakandaaa </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2023-12-10 01:57:32 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>1.79 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>765.8 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>// LUOGU_RID: 112566928
+#include &lt;bits/stdc++.h&gt;
+
+using namespace std;
+
+const int N = 4e5 + 5, M = 1.3e7 + 5;
+#define int long long
+#define ll long long
+#define pb push_back
+
+int n, q, cnt, idx;
+int a[N], book[N];
+vector&lt;array&lt;int, 2&gt;&gt; e[N];
+int g[N], v[N&lt;&lt;1], w[N&lt;&lt;1], nxt[N&lt;&lt;1], tot = 1;
+int sz[N], mxs[N], vis[N], rt[N];
+int col[N][40];
+ll dis[N][40];
+int ch[M][2], id[M], c[M][2];
+ll s[M][2];
+
+inline void add(int x, int y, int z) {
+	v[++tot] = y, w[tot] = z, nxt[tot] = g[x], g[x] = tot;
+	v[++tot] = x, w[tot] = z, nxt[tot] = g[y], g[y] = tot;
+}
+
+void pre_dfs(int x, int fa) {
+	vector&lt;array&lt;int, 2&gt;&gt; son;
+	for (auto o : e[x]) if (o[0] != fa) son.pb(o), pre_dfs(o[0], x);
+	swap(e[x], son);
+}
+
+void dfs(int x) {
+	auto son = e[x];
+	if (son.size() &lt;= 2u) {
+		for (auto o : son) add(x, o[0], o[1]), dfs(o[0]);
+		return;
+	}
+	if (son.size() == 3u) {
+		add(x, ++cnt, 0), add(x, son[2][0], son[2][1]);
+		e[cnt].pb(son[0]), e[cnt].pb(son[1]);
+		dfs(cnt), dfs(son[2][0]);
+		return;
+	}
+	int ls = ++cnt, rs = ++cnt;
+	add(x, ls, 0), add(x, rs, 0);
+	for (auto o : son) e[ls].pb(o), swap(ls, rs);
+	dfs(ls), dfs(rs);
+}
+
+int getrt(int x, int fe, int sum) {
+	sz[x] = 1;
+	int rt = 0;
+	for (int i = g[x]; i; i = nxt[i]) if ((i &gt;&gt; 1) != fe &amp;&amp; !vis[i&gt;&gt;1]) {
+		int y = v[i];
+		int k = getrt(y, i &gt;&gt; 1, sum);
+		sz[x] += sz[y];
+		if (!rt || mxs[k] &lt; mxs[rt]) rt = k;
+	}
+	if (fe) {
+		mxs[fe] = max(sz[x], sum - sz[x]);
+		if (!rt || mxs[fe] &lt; mxs[rt]) rt = fe; 
+	}
+	return rt;
+}
+
+int build(int e, int dep, int sum) {
+	e = getrt(e, 0, sum);
+	if (!e) return 0;
+	vis[e] = 1;
+	int p = ++idx; id[p] = e;
+	function&lt;void(int, int, ll, int)&gt; dfs = [&amp;](int x, int fa, ll now, int o) {
+		col[x][dep] = o, dis[x][dep] = now, sz[x] = 1;
+		for (int i = g[x]; i; i = nxt[i]) if (!vis[i&gt;&gt;1]) {
+			int y = v[i], z = w[i];
+			if (y == fa) continue;
+			dfs(y, x, now + z, o), sz[x] += sz[y];
+		}
+	};
+	int x = v[e&lt;&lt;1], y = v[e&lt;&lt;1|1];
+	dfs(x, y, 0, 0), dfs(y, x, 0, 1);
+	ch[p][0] = build(x, dep + 1, sz[x]);
+	ch[p][1] = build(y, dep + 1, sz[y]);
+	return p;
+}
+
+inline int cpy(int p) {
+	int q = ++idx;
+	id[q] = id[p];
+	for (auto o : {0, 1}) ch[q][o] = ch[p][o], s[q][o] = s[p][o], c[q][o] = c[p][o];
+	return q;
+}
+
+int ins(int p, int dep, int x, int v) {
+	if (!p) return 0;
+	p = cpy(p);
+	int o = col[x][dep];
+	s[p][o] += v * dis[x][dep], c[p][o] += v;
+	ch[p][o] = ins(ch[p][o], dep + 1, x, v);
+	return p;
+}
+
+ll qry(int p, int dep, int x) {
+	if (!p) return 0;
+	int o = col[x][dep];
+	return s[p][o^1] + 1ll * c[p][o^1] * (dis[x][dep] + w[id[p]&lt;&lt;1]) + qry(ch[p][o], dep + 1, x);
+}
+
+signed main()
+{
+	scanf(&#34;%d%d&#34;, &amp;n, &amp;q), cnt = n;
+	for (int i = 1; i &lt;= n; i++) scanf(&#34;%d&#34;, &amp;a[i]);
+	for (int i = 1, x, y, z; i &lt; n; i++) {
+		scanf(&#34;%d%d%d&#34;, &amp;x, &amp;y, &amp;z), e[x].pb({y, z}), e[y].pb({x, z});
+	}
+	pre_dfs(1, 0), dfs(1);
+	rt[0] = build(1, 0, n);
+	for (int i = 1; i &lt;= n; i++) {
+		rt[i] = ins(rt[i-1], 0, a[i], 1);
+	}
+	ll ans = 0;
+	for (int i = 1; i &lt;= q; i++) {
+		int o; scanf(&#34;%d&#34;, &amp;o);
+		if (o == 1) {
+			int l, r, v; scanf(&#34;%d%d%d&#34;, &amp;l, &amp;r, &amp;v);
+			printf(&#34;%lld\n&#34;, ans = (qry(rt[r], 0, v) - qry(rt[l-1], 0, v)));
+		}
+		else {
+			int x; scanf(&#34;%d&#34;, &amp;x);
+			rt[x] = ins(rt[x], 0, a[x], -1);
+			swap(a[x], a[x+1]);
+			rt[x] = ins(rt[x], 0, a[x], 1);
+		}
+	}
+	return 0;
+}</textarea> 
+							<p id="codestorage" hidden>// LUOGU_RID: 112566928
+#include &lt;bits/stdc++.h&gt;
+
+using namespace std;
+
+const int N = 4e5 + 5, M = 1.3e7 + 5;
+#define int long long
+#define ll long long
+#define pb push_back
+
+int n, q, cnt, idx;
+int a[N], book[N];
+vector&lt;array&lt;int, 2&gt;&gt; e[N];
+int g[N], v[N&lt;&lt;1], w[N&lt;&lt;1], nxt[N&lt;&lt;1], tot = 1;
+int sz[N], mxs[N], vis[N], rt[N];
+int col[N][40];
+ll dis[N][40];
+int ch[M][2], id[M], c[M][2];
+ll s[M][2];
+
+inline void add(int x, int y, int z) {
+	v[++tot] = y, w[tot] = z, nxt[tot] = g[x], g[x] = tot;
+	v[++tot] = x, w[tot] = z, nxt[tot] = g[y], g[y] = tot;
+}
+
+void pre_dfs(int x, int fa) {
+	vector&lt;array&lt;int, 2&gt;&gt; son;
+	for (auto o : e[x]) if (o[0] != fa) son.pb(o), pre_dfs(o[0], x);
+	swap(e[x], son);
+}
+
+void dfs(int x) {
+	auto son = e[x];
+	if (son.size() &lt;= 2u) {
+		for (auto o : son) add(x, o[0], o[1]), dfs(o[0]);
+		return;
+	}
+	if (son.size() == 3u) {
+		add(x, ++cnt, 0), add(x, son[2][0], son[2][1]);
+		e[cnt].pb(son[0]), e[cnt].pb(son[1]);
+		dfs(cnt), dfs(son[2][0]);
+		return;
+	}
+	int ls = ++cnt, rs = ++cnt;
+	add(x, ls, 0), add(x, rs, 0);
+	for (auto o : son) e[ls].pb(o), swap(ls, rs);
+	dfs(ls), dfs(rs);
+}
+
+int getrt(int x, int fe, int sum) {
+	sz[x] = 1;
+	int rt = 0;
+	for (int i = g[x]; i; i = nxt[i]) if ((i &gt;&gt; 1) != fe &amp;&amp; !vis[i&gt;&gt;1]) {
+		int y = v[i];
+		int k = getrt(y, i &gt;&gt; 1, sum);
+		sz[x] += sz[y];
+		if (!rt || mxs[k] &lt; mxs[rt]) rt = k;
+	}
+	if (fe) {
+		mxs[fe] = max(sz[x], sum - sz[x]);
+		if (!rt || mxs[fe] &lt; mxs[rt]) rt = fe; 
+	}
+	return rt;
+}
+
+int build(int e, int dep, int sum) {
+	e = getrt(e, 0, sum);
+	if (!e) return 0;
+	vis[e] = 1;
+	int p = ++idx; id[p] = e;
+	function&lt;void(int, int, ll, int)&gt; dfs = [&amp;](int x, int fa, ll now, int o) {
+		col[x][dep] = o, dis[x][dep] = now, sz[x] = 1;
+		for (int i = g[x]; i; i = nxt[i]) if (!vis[i&gt;&gt;1]) {
+			int y = v[i], z = w[i];
+			if (y == fa) continue;
+			dfs(y, x, now + z, o), sz[x] += sz[y];
+		}
+	};
+	int x = v[e&lt;&lt;1], y = v[e&lt;&lt;1|1];
+	dfs(x, y, 0, 0), dfs(y, x, 0, 1);
+	ch[p][0] = build(x, dep + 1, sz[x]);
+	ch[p][1] = build(y, dep + 1, sz[y]);
+	return p;
+}
+
+inline int cpy(int p) {
+	int q = ++idx;
+	id[q] = id[p];
+	for (auto o : {0, 1}) ch[q][o] = ch[p][o], s[q][o] = s[p][o], c[q][o] = c[p][o];
+	return q;
+}
+
+int ins(int p, int dep, int x, int v) {
+	if (!p) return 0;
+	p = cpy(p);
+	int o = col[x][dep];
+	s[p][o] += v * dis[x][dep], c[p][o] += v;
+	ch[p][o] = ins(ch[p][o], dep + 1, x, v);
+	return p;
+}
+
+ll qry(int p, int dep, int x) {
+	if (!p) return 0;
+	int o = col[x][dep];
+	return s[p][o^1] + 1ll * c[p][o^1] * (dis[x][dep] + w[id[p]&lt;&lt;1]) + qry(ch[p][o], dep + 1, x);
+}
+
+signed main()
+{
+	scanf(&#34;%d%d&#34;, &amp;n, &amp;q), cnt = n;
+	for (int i = 1; i &lt;= n; i++) scanf(&#34;%d&#34;, &amp;a[i]);
+	for (int i = 1, x, y, z; i &lt; n; i++) {
+		scanf(&#34;%d%d%d&#34;, &amp;x, &amp;y, &amp;z), e[x].pb({y, z}), e[y].pb({x, z});
+	}
+	pre_dfs(1, 0), dfs(1);
+	rt[0] = build(1, 0, n);
+	for (int i = 1; i &lt;= n; i++) {
+		rt[i] = ins(rt[i-1], 0, a[i], 1);
+	}
+	ll ans = 0;
+	for (int i = 1; i &lt;= q; i++) {
+		int o; scanf(&#34;%d&#34;, &amp;o);
+		if (o == 1) {
+			int l, r, v; scanf(&#34;%d%d%d&#34;, &amp;l, &amp;r, &amp;v);
+			printf(&#34;%lld\n&#34;, ans = (qry(rt[r], 0, v) - qry(rt[l-1], 0, v)));
+		}
+		else {
+			int x; scanf(&#34;%d&#34;, &amp;x);
+			rt[x] = ins(rt[x], 0, a[x], -1);
+			swap(a[x], a[x+1]);
+			rt[x] = ins(rt[x], 0, a[x], 1);
+		}
+	}
+	return 0;
+}</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (8/8) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">12MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">15MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">15MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">14MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.01s</td>
+										<td class = "text-center">15MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">14MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">16MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">16MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">16MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (15/15) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.41s</td>
+										<td class = "text-center">562MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.38s</td>
+										<td class = "text-center">558MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.42s</td>
+										<td class = "text-center">555MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.12s</td>
+										<td class = "text-center">544MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.06s</td>
+										<td class = "text-center">549MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.10s</td>
+										<td class = "text-center">546MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask2" >
+							<h6 style="margin: -2px">Subtask 3: (20/20) </h6>
+						</div>
+						
+						<div id="subtask2" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.28s</td>
+										<td class = "text-center">94MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.26s</td>
+										<td class = "text-center">93MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.26s</td>
+										<td class = "text-center">95MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.19s</td>
+										<td class = "text-center">92MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.22s</td>
+										<td class = "text-center">90MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.21s</td>
+										<td class = "text-center">94MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.31s</td>
+										<td class = "text-center">142MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.27s</td>
+										<td class = "text-center">141MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.27s</td>
+										<td class = "text-center">140MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask3" >
+							<h6 style="margin: -2px">Subtask 4: (21/21) </h6>
+						</div>
+						
+						<div id="subtask3" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.55s</td>
+										<td class = "text-center">365MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.55s</td>
+										<td class = "text-center">365MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.53s</td>
+										<td class = "text-center">368MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.13s</td>
+										<td class = "text-center">360MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.20s</td>
+										<td class = "text-center">367MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.17s</td>
+										<td class = "text-center">362MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask4" >
+							<h6 style="margin: -2px">Subtask 5: (36/36) </h6>
+						</div>
+						
+						<div id="subtask4" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.55s</td>
+										<td class = "text-center">555MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.45s</td>
+										<td class = "text-center">560MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.48s</td>
+										<td class = "text-center">555MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.23s</td>
+										<td class = "text-center">548MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.14s</td>
+										<td class = "text-center">546MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.22s</td>
+										<td class = "text-center">547MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-danger" data-toggle="collapse" data-target="#subtask5" >
+							<h6 style="margin: -2px">Subtask 6: (0/0) </h6>
+						</div>
+						
+						<div id="subtask5" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.63s</td>
+										<td class = "text-center">766MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.68s</td>
+										<td class = "text-center">762MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.53s</td>
+										<td class = "text-center">760MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.71s</td>
+										<td class = "text-center">569MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.71s</td>
+										<td class = "text-center">570MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.76s</td>
+										<td class = "text-center">565MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.60s</td>
+										<td class = "text-center">766MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.67s</td>
+										<td class = "text-center">758MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">0</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-danger">
+												WA
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.79s</td>
+										<td class = "text-center">761MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask6" >
+							<h6 style="margin: -2px">Subtask 7: (0/0) </h6>
+						</div>
+						
+						<div id="subtask6" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">10MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+{
+  "sub_id": 746619,
+  "slug": "rabbitbridges",
+  "username": "Tyx2019",
+  "submission_time_sgt": "2025-11-06 13:35:57",
+  "score": 100,
+  "language": "cpp",
+  "code_branch": "privileged",
+  "is_two_file": false,
+  "verdict_tree": {
+    "score": 100,
+    "max_time": 2.57,
+    "max_memory": 157.2,
+    "compile_error": false,
+    "compile_error_message": null,
+    "subtasks": [
+      {
+        "index": 0,
+        "score": 10,
+        "max_score": 10,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "2 100 AC 0.01s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "3 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "4 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "5 100 AC 0.01s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "6 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "7 100 AC 0.00s 13MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "8 100 AC 0.00s 13MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "9 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "10 100 AC 0.00s 12MB"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "score": 90,
+        "max_score": 90,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "2 100 AC 0.01s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "3 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "4 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "5 100 AC 0.01s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "6 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "7 100 AC 0.00s 13MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "8 100 AC 0.00s 13MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "9 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "10 100 AC 0.00s 12MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "11 100 AC 2.57s 145MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "12 100 AC 1.45s 43MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "13 100 AC 1.27s 30MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "14 100 AC 0.61s 29MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "15 100 AC 0.85s 29MB"
+          },
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "16 100 AC 2.37s 157MB"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "score": 0,
+        "max_score": 0,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.00s 12MB"
+          }
+        ]
+      }
+    ]
+  },
+  "scraped_at": "2026-05-08T01:44:43Z"
+}

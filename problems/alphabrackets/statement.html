@@ -1,0 +1,33 @@
+<h2>Problem Description</h2>
+<p>An valid alphabracket string consists of a series of upper and lowercase letters, and must be in the form of:</p>
+<ul>
+<li>an empty string,</li>
+<li><i>A#a</i> where <i>A</i> represents an uppercase letter, <i>a</i> represents a lowercase version of the same letter, and <i>#</i> represents a valid alphabracket string, or</li>
+<li><i>#@</i>, where <i>#</i> and <i>@</i> are two valid alphabracket strings.</li>
+</ul>
+<p>For example, BAaCcb is a valid alphabracket string while ABab is not.</p>
+<p>Given a string <i>S</i> consisting of only uppercase and lowercase letters, determine how many non-empty substrings of <i>S</i> are valid alphabracket strings.</p>
+<h2>Input</h2>
+<p>The first and only line of input will contain one string, <i>S</i>.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the number of non-empty substrings of <i>S</i> which are valid alphabracket strings.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (16%): 1 ≤ length of string ≤ 300.</p>
+<p>Subtask 2 (18%): 1 ≤ length of string ≤ 2000.</p>
+<p>Subtask 3 (14%): 1 ≤ length of string ≤ 100000, the string will only consist of 'A' and 'a', and all 'A's will come before any 'a'.</p>
+<p>Subtask 4 (23%): 1 ≤ length of string ≤ 100000, the string will only consist of 'A' and 'a'.</p>
+<p>Subtask 5 (13%): 1 ≤ length of string ≤ 100000.</p>
+<p>Subtask 6 (16%): 1 ≤ length of string ≤ 2000000.</p>
+<p>Subtask 7 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>BAaCcb</pre>
+<h2>Sample Output 1</h2>
+<pre>4</pre>
+<h2>Sample Input 2</h2>
+<pre>ABab</pre>
+<h2>Sample Output 2</h2>
+<pre>0</pre>
+<h2>Sample Input 3</h2>
+<pre>aAaAa</pre>
+<h2>Sample Output 3</h2>
+<pre>3</pre>

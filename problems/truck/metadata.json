@@ -1,0 +1,96 @@
+{
+  "slug": "truck",
+  "title": "truck",
+  "source_text": "NOI 2021 Qualification ( huajun )",
+  "source_contest_link": "noi2021quals",
+  "authors": [
+    "huajun"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    5,
+    9,
+    12,
+    17,
+    20,
+    18,
+    19,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 36,
+  "tags": [
+    "Data Structures",
+    "Dynamic Programming",
+    "Graph Theory",
+    "Math",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-12",
+    "13-22",
+    "23-32",
+    "33-42",
+    "43-52",
+    "53-77",
+    "1-102",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 102 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:18:08Z",
+  "troll_flags": []
+}

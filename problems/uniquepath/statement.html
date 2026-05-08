@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<p>Snuke's mother gave Snuke an undirected graph consisting of <var>N</var> vertices numbered <var>0</var> to <var>N-1</var> and <var>M</var> edges.
+This graph was connected and contained no parallel edges or self-loops.</p>
+<p>One day, Snuke broke this graph.
+Fortunately, he remembered <var>Q</var> clues about the graph.
+The <var>i</var>-th clue (<var>0 ≤ i ≤ Q-1</var>) is represented as integers <var>A<sub>i</sub>,B<sub>i</sub>,C<sub>i</sub></var> and means the following:</p>
+<ul>
+<li>If <var>C<sub>i</sub>=0</var>: there was exactly one simple path (a path that never visits the same vertex twice) from Vertex <var>A<sub>i</sub></var> to <var>B<sub>i</sub></var>.</li>
+<li>If <var>C<sub>i</sub>=1</var>: there were two or more simple paths from Vertex <var>A<sub>i</sub></var> to <var>B<sub>i</sub></var>.</li>
+</ul>
+<p>Snuke is not sure if his memory is correct, and worried whether there is a graph that matches these <var>Q</var> clues.
+Determine if there exists a graph that matches Snuke's memory.</p>
+<ul>
+<li><var>2 ≤ N ≤ 10<sup>5</sup></var></li>
+<li><var>N-1 ≤ M ≤ N × (N-1)/2</var></li>
+<li><var>1 ≤ Q ≤ 10<sup>5</sup></var></li>
+<li><var>0 ≤ A<sub>i</sub>,B<sub>i</sub> ≤ N-1</var></li>
+<li><var>A<sub>i</sub> ≠ B<sub>i</sub></var></li>
+<li><var>0 ≤ C<sub>i</sub> ≤ 1</var></li>
+<li>All values in input are integers.</li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>N</var> <var>M</var> <var>Q</var>
+<var>A<sub>0</sub></var> <var>B<sub>0</sub></var> <var>C<sub>0</sub></var>
+<var>A<sub>1</sub></var> <var>B<sub>1</sub></var> <var>C<sub>1</sub></var>
+<var>
+.
+.
+.
+</var>
+<var>A<sub>Q-1</sub></var> <var>B<sub>Q-1</sub></var> <var>C<sub>Q-1</sub></var>
+</pre>
+<p>If there exists a graph that matches Snuke's memory, print <code>Yes</code>; otherwise, print <code>No</code>.</p>
+<pre>5 5 3
+0 1 0
+1 2 1
+2 3 0
+</pre>
+<pre>Yes
+</pre>
+<p>For example, consider a graph with edges <var>(0,1),(1,2),(1,4),(2,3),(2,4)</var>. This graph matches the clues.</p>
+<pre>4 4 3
+0 1 0
+1 2 1
+2 3 0
+</pre>
+<pre>No
+</pre>
+<pre>10 9 9
+7 6 0
+4 5 1
+9 7 0
+2 9 0
+2 3 0
+4 1 0
+8 0 0
+9 1 0
+3 0 0
+</pre>
+<pre>No
+</pre>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

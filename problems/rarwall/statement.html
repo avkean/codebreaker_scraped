@@ -1,0 +1,262 @@
+<p>Rar the Cat wants to build a wall of <i>L</i> units long. Each unit of the wall can have different height, with the first unit having height <i>H<sub>0</sub></i>. Units of the walls are labeled from 0 to <i>L-1</i>.</p>
+<p>Rar has a total of <i>M+1</i> proposals to build the wall. In proposal 0, Rar the Cat has not started planning for the wall yet. Hence, all <i>H<sub>i</sub></i> = 0 for proposal 0.</p>
+<p>For each subsequent proposal <i>x</i>, Rar the Cat bases it on an existing proposal <i>K<sub>x</sub></i>, where <i>K<sub>x</sub></i> &lt; <i>x</i>. The heights of the wall in proposal <i>x</i> will be the same as proposal <i>k</i>, except for one contigous
+    segment of the wall which Rar the Cat will change the height of.</p>
+<p>For each proposal <i>x</i> (<i>x</i> &lt; 0), Rar the Cat will provide <i>K<sub>x</sub></i>, <i>A<sub>x</sub></i>, <i>B<sub>x</sub></i> and <i>C<sub>x</sub></i>. This means that proposal <i>x</i> is based on proposal <i>K<sub>x</sub></i> and Rar the Cat
+    will modify the height of the walls between <i>A<sub>x</sub></i> and <i>B<sub>x</sub></i> by <i>C<sub>x</sub></i>. </p>
+<p>In summary, let <i>H<sub>x, i</sub></i> be the height of the <i>i<sup>th</sup></i> unit of wall in the <i>x<sup>th</sup></i> proposal and <i>kx</i> = <i>K<sub>x</sub></i>.</p>
+<ul>
+<li><i>H<sub>0, i</sub></i> = 0, for all 0 ≤ <i>i</i> &lt; <i>L</i>.</li>
+<li><i>H<sub>x, i</sub></i> = <i>H<sub>kx, i</sub></i>, for 0 ≤ <i>i</i> &lt; <i>A<sub>x</sub></i></li>
+<li>
+<i>H<sub>x, i</sub></i> = <i>H<sub>kx, i</sub></i> + <i>C<sub>x</sub></i>, for <i>A<sub>x</sub></i> ≤ <i>i</i> ≤ <i>B<sub>x</sub></i>
+</li>
+<li>
+<i>H<sub>x, i</sub></i> = <i>H<sub>kx, i</sub></i>, for <i>B<sub>x</sub></i> &lt; <i>i</i> &lt; <i>L</i>
+</li>
+</ul>
+<p>Given these proposals, Rar the Cat wants you to answer <i>Q</i> queries <i>online</i>. Each query will ask for the maximum height of the wall between a given contigous range of the wall in a certain proposal.</p>
+
+<p>The first line of input will contain 3 integers, <i>L</i>, <i>M</i> and <i>Q</i>.</p>
+<p><i>M</i> lines follow with 4 integers each, the <i>x<sup>th</sup></i> line will contain <i>K<sub>x</sub></i>, <i>A<sub>x</sub></i>, <i>B<sub>x</sub></i> and <i>C<sub>x</sub></i>.</p>
+<p><i>Q</i> lines of queries will follow. Each line of query will contain 3 integers, <i>P</i>, <i>X</i> and <i>Y</i>. This means Rar the Cat is asking for the maximum wall height between unit <i>X</i> and <i>Y</i> in proposal <i>P</i>.</p>
+
+<p>For each query, output the maximum height requested on a single line each.</p>
+
+<p>You are to code the following functions:</p>
+<ul>
+<li>
+<code>void init(int L, int M, int Q)</code>
+<ul>
+<li><i>L</i>: Length of the wall</li>
+<li><i>M</i>: Number of proposals in addition to proposal 0</li>
+<li><i>Q</i>: Number of queries Rar the Cat has</li>
+<li>This function will be called once at the start of the program. You should place all initialization code here.</li>
+</ul>
+</li>
+<li>
+<code>void proposal(int N, int K, int A, int B, int C)</code>
+<ul>
+<li><i>N</i>: Proposal number of this current proposal</li>
+<li><i>K</i>: The proposal that the current proposal is based on</li>
+<li><i>A</i>, <i>B</i>: Range of modification Rar the Cat is going to make</li>
+<li><i>C</i>: Constant that Rar the Cat would add to the heights between wall unit <i>A</i> and <i>B</i> in this proposal.</li>
+<li>There will be <i>M</i> calls to this function in total.</li>
+<li>It is guaranteed that they will be called in increasing <i>N</i>, from 1 to <i>M</i>.</li>
+</ul>
+</li>
+<li>
+<code>
+long long max_height(int P, int X, int Y)
+</code>
+<ul>
+<li><i>P</i>: Proposal that this query is referring to</li>
+<li><i>X, Y</i>: Segment of the wall that this query is referring to</li>
+<li>This function will be called <i>Q</i> times, once for each query.</li>
+<li>You are to return the maximum height of the wall in proposal <i>P</i> between unit <i>X</i> and <i>Y</i> inclusive.</li>
+</ul>
+</li>
+</ul>
+
+<table class="table table-bordered center table-hover" style="table-layout: auto;">
+<thead>
+<tr>
+<th>Subtask</th>
+<th>Score</th>
+<th>L</th>
+<th>M</th>
+<th>Q</th>
+<th>K</th>
+<th>A, B</th>
+<th>C</th>
+<th>P</th>
+<th>X, Y</th>
+</tr>
+</thead>
+<tr>
+<td>1</td>
+<td>8</td>
+<td>1 ≤ L ≤ 10<sup>5</sup></td>
+<td>M = L</td>
+<td>Q ≤ 10<sup>5</sup></td>
+<td>K = N-1</td>
+<td>0 ≤ A = B &lt; L</td>
+<td>-10<sup>9</sup> ≤ C ≤ 10<sup>9</sup></td>
+<td>P = M</td>
+<td>0 ≤ X ≤ Y &lt; L</td>
+</tr>
+<tr>
+<td>2</td>
+<td>13</td>
+<td>1 ≤ L ≤ 10<sup>5</sup></td>
+<td>M ≤ 10<sup>5</sup></td>
+<td>Q ≤ 10<sup>5</sup></td>
+<td>K = N-1</td>
+<td>0 ≤ A ≤ B &lt; L</td>
+<td>-10<sup>9</sup> ≤ C ≤ 10<sup>9</sup></td>
+<td>P = M</td>
+<td>0 ≤ X ≤ Y &lt; L</td>
+</tr>
+<tr>
+<td>3</td>
+<td>15</td>
+<td>1 ≤ L ≤ 10<sup>9</sup></td>
+<td>M ≤ 10<sup>5</sup></td>
+<td>Q ≤ 10<sup>5</sup></td>
+<td>K = N-1</td>
+<td>0 ≤ A ≤ B &lt; L</td>
+<td>-10<sup>9</sup> ≤ C ≤ 10<sup>9</sup></td>
+<td>P = M</td>
+<td>0 ≤ X ≤ Y &lt; L</td>
+</tr>
+<tr>
+<td>4</td>
+<td>14</td>
+<td>1 ≤ L ≤ 10<sup>9</sup></td>
+<td>M ≤ 10<sup>5</sup></td>
+<td>Q ≤ 10<sup>5</sup></td>
+<td>K &lt; N</td>
+<td>0 ≤ A = B &lt; L</td>
+<td>C = 1</td>
+<td>0 ≤ P ≤ M</td>
+<td>0 ≤ X = Y &lt; L</td>
+</tr>
+<tr>
+<td>5</td>
+<td>23</td>
+<td>1 ≤ L ≤ 10<sup>5</sup></td>
+<td>M ≤ 10<sup>4</sup></td>
+<td>Q ≤ 10<sup>4</sup></td>
+<td>K &lt; N</td>
+<td>0 ≤ A ≤ B &lt; L</td>
+<td>-10<sup>9</sup> ≤ C ≤ 10<sup>9</sup></td>
+<td>0 ≤ P ≤ M</td>
+<td>0 ≤ X ≤ Y &lt; L</td>
+</tr>
+<tr>
+<td>6</td>
+<td>27</td>
+<td>1 ≤ L ≤ 10<sup>9</sup>
+</td><td>M ≤ 10<sup>5</sup></td>
+<td>Q ≤ 10<sup>5</sup></td>
+<td>K &lt; N</td>
+<td>0 ≤ A ≤ B &lt; L</td>
+<td>-10<sup>9</sup> ≤ C ≤ 10<sup>9</sup></td>
+<td>0 ≤ P ≤ M</td>
+<td>0 ≤ X ≤ Y &lt; L</td>
+</tr>
+</table>
+
+<h4>Input</h4>
+<pre>
+5 5 5
+0 0 4 5
+1 1 1 4
+0 2 2 9
+2 1 3 6
+4 0 2 4
+2 1 3
+2 0 3
+2 1 3
+2 2 4
+0 1 4
+</pre>
+<h4>Output</h4>
+<pre>
+9
+9
+9
+5
+0
+</pre>
+
+<h4>Input</h4>
+<pre>
+20 10 10
+0 13 18 3
+1 0 7 5
+2 12 17 3
+2 4 8 2
+4 16 17 6
+2 4 12 5
+3 1 19 9
+0 7 13 8
+6 0 18 8
+3 3 8 1
+3 7 8
+3 10 17
+4 4 17
+6 0 10
+6 14 18
+3 16 17
+6 1 19
+2 4 19
+0 6 12
+2 16 18
+</pre>
+<h4>Output</h4>
+<pre>
+5
+6
+7
+10
+3
+6
+10
+5
+0
+3
+</pre>
+
+<h4>Input</h4>
+<pre>
+100 15 15
+0 2 68 9
+1 10 97 7
+2 0 52 6
+0 50 53 10
+1 23 30 7
+0 10 25 2
+0 70 77 9
+4 41 99 5
+1 47 99 9
+3 21 70 5
+2 38 40 2
+1 33 85 1
+12 7 54 7
+3 0 76 9
+5 14 91 9
+1 4 84
+5 65 67
+0 4 61
+5 59 68
+5 12 64
+2 34 43
+3 2 55
+0 33 92
+1 30 98
+1 22 35
+2 40 85
+1 8 68
+3 26 90
+1 17 85
+2 44 56
+</pre>
+<h4>Output</h4>
+<pre>
+9
+9
+0
+9
+16
+16
+22
+0
+9
+9
+16
+9
+22
+9
+16
+</pre>

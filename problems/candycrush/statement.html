@@ -1,0 +1,52 @@
+<h2>Problem Description</h2>
+<p>
+	Peanut has recently been obsessed with playing Candy Crush. Candy Crush is a game played by matching candies of similar color together, in order to "pop" them and gain points. The points then add up and contribute to your end score at the end of the level.
+</p>
+<p>
+	Peanut is so obsessed, in fact, that he has created a variant of this game to be used as a programming problem. Yay! In Peanut's variant of Candy Crush, a preset board is given to you and you are supposed to select horizontal or vertical lines of similar color that are at least of length 3 to "pop". When you pop a similarly colored line, you gain <i>(L^2)</i> points where <i>L</i> is the length of the line. Once popped, the candies stay where they are and can be popped again. In other words, the candies do not move AT ALL from turn to turn and the board remains the same.
+</p>
+<p>
+	However, there is a twist. The board starts off with a kind of special blocker. Each of these blockers occupy an entire column and prevent you from popping ANY similarly colored line that involves a candy in one of these blocked off columns. These blockers can only be removed by "popping" a candy beside one of these blockers, where from there on, they will be removed permanently and will not regenerate.
+</p>
+<p>
+	The board will be of size <i>N</i> x <i>N</i>. At the start of the game, the blockers will occupy every column EXCEPT column <i>C</i>. There are three variants of candy in this game, orange candy, green candy and red candy. Each of these are designated by the letters "o", "g" and "r" on the input grid. Also, you are limited to only <i>P</i> pops. Given all these parameters, output the maximum number of points you can gain.
+</p>
+<h2>Input</h2>
+<p>
+	The first line of input will contain three integers, <i>N</i>, <i>C</i> and <i>P</i>.<br/>
+	The following <i>N</i> lines of input will contain <i>N</i> characters each, representing the board using the representation as stated above.
+</p>
+<h2>Output</h2>
+<p>
+	The output should contain one integer, the maximum number of points you can gain by playing optimally.
+</p>
+<h2>Limits</h2>
+Subtask 1 (3%): 1 ≤ N, C ≤ 3. 1 ≤ P ≤ 10. There will only be orange candies on the board.<br/>
+Subtask 2 (5%): 1 ≤ N, C ≤ 5. 1 ≤ P ≤ 50. There will only be orange and red candies on the board.<br/>
+Subtask 3 (5%): 1 ≤ N, C ≤ 8. 1 ≤ P ≤ 50.<br/>
+Subtask 4 (6%): 1 ≤ N, C ≤ 20. 1 ≤ P ≤ 100.<br/>
+Subtask 5 (7%): 1 ≤ N, C ≤ 50. 1 ≤ P ≤ 100.<br/>
+Subtask 6 (9%): 1 ≤ N, C ≤ 25. 1 ≤ P ≤ 10<sup>9</sup><br/>
+Subtask 7 (10%): 1 ≤ N, C ≤ 50. 1 ≤ P ≤ 10<sup>9</sup><br/>
+Subtask 8 (13%): 1 ≤ N, C ≤ 200. 1 ≤ P ≤ 200.<br/>
+Subtask 9 (20%): 1 ≤ N, C ≤ 200. 1 ≤ P ≤ 10<sup>9</sup><br/>
+Subtask 10 (22%): 1 ≤ N, C ≤ 400. 1 ≤ P ≤ 10<sup>9</sup><br/>
+Subtask 11 (0%): As per sample testcases.
+
+<h2>Sample Input 1</h2>
+<pre>3 2 4
+oro
+grg
+orr
+</pre>
+<h2>Sample Output 1</h2>
+<pre>36</pre>
+<h2>Sample Input 2</h2>
+<pre>4 2 6
+gror
+orrg
+rrrr
+roog
+</pre>
+<h2>Sample Output 2</h2>
+<pre>82</pre>

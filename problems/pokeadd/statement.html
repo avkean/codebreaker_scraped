@@ -1,0 +1,18 @@
+After saving the world, PokéTrainer Little Joseph has nothing to do and wants to test out your programming skills, and hence you have been asked to solve this PokéTest problem set by Little Joseph. 
+<br/><br/>	Little Joseph will give you two integers x and y and his desired base b, and he wants to do something weird to these two integers. He wants you to convert x and y into base b then add them up in that base. However, he does not allow you to carry over the number when you add.
+<br/><br/>	For example, if x = 29, y = 33 and b = 5,
+<br/><br/>	Little Joseph wants you to convert x and y into base 5 to get x = 104 (b5) and y = 113 (b5).
+<br/><br/>	Adding them normally would give 222 by first adding 4 and 3 to get 125, then carry over the 1 to the next place value to add to 0 + 1 to give 2. However, if carrying over is disallowed, the 1 carried over from the 4+3 will not be counted, and hence the addition for the second place value would not include the extra 1. It will be instead:
+<br/><br/>	104
+<br/>+	113
+<br/>----------------
+<br/>	212 ← The 1 does not carry over, so the second place value is just merely 0 + 1
+<br/><br/>	Your task as a PokéProgrammer is to fulfil Little Joseph's weird wishes and output the answer using Little Joseph's weird addition method in base b.
+<br/><br/>Input
+<br/><br/>Three integers, x, y and base b where x, y ≤ 2147483647 and b ≤ 10
+<br/><br/>Output
+<br/><br/>The answer with Little Joseph's addition in base b.
+<br/><br/>Sample Input
+<br/><br/>35 39 7
+<br/><br/>Sample Output
+<br/><br/>34

@@ -1,0 +1,38 @@
+<h2>Problem Description</h2>
+<p>Having tried Jiahai the Potato's delicious Shepherd's Pie, Mr. Panda suggested that he set up a stall to sell his pies and make some money. Hence, he sets up stall with help from Mr. Panda in advertising. Within a few months, the stall gets very famous and his stall starts attracting long queues.</p>
+<p>Even though Jiahai the Potato is trying his best to serve the pies as quickly as possible, some people in the queue get impatient for having to wait in the long queue so Mr. Panda is made to deal with the impatient customers. The customers joining the queue are of different heights and each customer can only look over customers in front of them that are strictly shorter than them. The customers want to know how far they are from the front and thus bombard Mr. Panda with the question "How many people are there in front of the last person I can see?". He needs your help to answer these queries AS FAST AS POSSIBLE to keep the customers happy.</p>
+<h2>Implementation Details</h2>
+<p>Initially, the queue is empty. Your program will have to implement the 4 functions below.</p>
+<p><i>void init()</i>: Initialisation of code</p>
+<p><i>void join(int H)</i>: A person of height <i>H</i> joins the back of the queue</p>
+<p><i>void serve()</i>: The front person in the queue is served, there is guaranteed to be someone in the queue</p>
+<p><i>int query(int N)</i>: The Nth person from the front makes the query "How many people are there in front of the last person I can see?" and the function should return the answer. If the customer can see the stall and is trolling Mr. Panda, return -1. The query is guaranteed to be valid.</p>
+<p>Please use the template provided for coding and for testing purposes you can run <code>compile_cpp.sh</code> to create a program for testing.</p>
+<h2>Limits</h2>
+<p>The height of each customer will fit into a 32-bit signed integer.</p>
+<p>For all subtasks, the total number of customers and queries will not exceed 10<sup>6</sup></p>
+<p>Subtask 1 (10%): There will be at most 1000 customers and 5000 queries</p>
+<p>Subtask 2 (10%): All the customers will be of the same height</p>
+<p>Subtask 3 (20%): All calls to <i>query</i> will happen after calls to <i>join</i> and <i>serve</i>
+</p><p>Subtask 4 (20%): No customers will be served :(
+</p><p>Subtask 5 (40%): No restrictions</p>
+<h2>Sample Input</h2>
+<pre>
+join 1
+join 7
+join 4
+query 2
+query 3
+serve
+serve
+join 2
+query 1
+query 2
+</pre>
+<h2>Sample Output</h2>
+<pre>
+-1
+1
+-1
+0
+</pre>

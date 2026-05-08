@@ -1,0 +1,34 @@
+<p>Snuke has an integer sequence <var>A</var> of length <var>N</var>.</p>
+<p>He will make three cuts in <var>A</var> and divide it into four (non-empty) contiguous subsequences <var>B, C, D</var> and <var>E</var>.
+The positions of the cuts can be freely chosen.</p>
+<p>Let <var>P,Q,R,S</var> be the sums of the elements in <var>B,C,D,E</var>, respectively.
+Snuke is happier when the absolute difference of the maximum and the minimum among <var>P,Q,R,S</var> is smaller.
+Find the minimum possible absolute difference of the maximum and the minimum among <var>P,Q,R,S</var>.</p>
+<ul>
+<li><var>4 ≤ N ≤ 2 × 10<sup>5</sup></var></li>
+<li><var>1 ≤ A<sub>i</sub> ≤ 10<sup>9</sup></var></li>
+<li>All values in input are integers.</li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>N</var>
+<var>A<sub>1</sub></var> <var>A<sub>2</sub></var> <var>...</var> <var>A<sub>N</sub></var>
+</pre>
+<p>Find the minimum possible absolute difference of the maximum and the minimum among <var>P,Q,R,S</var>.</p>
+<pre>5
+3 2 4 1 2
+</pre>
+<pre>2
+</pre>
+<p>If we divide <var>A</var> as <var>B,C,D,E=(3),(2),(4),(1,2)</var>, then <var>P=3,Q=2,R=4,S=1+2=3</var>.
+Here, the maximum and the minimum among <var>P,Q,R,S</var> are <var>4</var> and <var>2</var>, with the absolute difference of <var>2</var>.
+We cannot make the absolute difference of the maximum and the minimum less than <var>2</var>, so the answer is <var>2</var>.</p>
+<pre>10
+10 71 84 33 6 47 23 25 52 64
+</pre>
+<pre>36
+</pre>
+<pre>7
+1 2 3 1000000000 4 5 6
+</pre>
+<pre>999999994
+</pre>

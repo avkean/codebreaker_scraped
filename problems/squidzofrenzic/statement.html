@@ -1,0 +1,27 @@
+<p>Barr the bear, Kang the Penquin, and Khang the car have just came back from another year of the internationally renowned programming competition, "I own iPads" (IOI), and have, as expected, come back with a shipment of <i>N</i> boxes of iPads, with the <i>i</i>-th box containing <i>B_i</i> iPads. Disembarking from the heavily laden cargo ship, the trio pounce/fly/jump from the ship onto solid ground, and make their way to a little-known resort, Tree Ville.</p><p>
+</p><p>Despite Tree Ville being located in a desolate area far above the chimney tops, the perpetuators of evil, the Squidzofrenzic Calamari, an evil gang consisting of <i>M</i> squid, has found them!</p>
+<p>After 23 hours of effort, the Squidzofrenzic Calamari finally managed to clip Kang's wings, force feed Khang with basic knowledge, and put Barr behind bars!</p>
+<p>However, the Squidzofrenzic Calamari have agreed to let the IOI trio go, on one condition, that they sort out the mess of how to split the caches of iPads.</p>
+<p>Being a very blur race, the Squidzofrenzic Calamari commander has demanded that the trio come up with a way to split the boxes of iPads among the horde of cephalopods, subject to the following conditions:</p>
+<p>(i)  To ensure equality, we wish to minimise the maximum number of iPads which any squid receives.
+<br/>(ii) The amount of iPads in each box is indivisible, as the Squidzofrenzic Calamari are not in possession of machines capable of resealing the boxes, and iPads don't quite survive ten-mile underwater journeys very well.
+<br/>(iii) To prevent further confusion, the boxes each squid gets must be consecutive (e.g. squid 6 gets boxes 17-42, but not boxes 17, 18, 20 etc.)</p>
+<p>"What's this messy lousy formulation of a question. Just use a range tree..." Barr the bear growled and went to hibernate.</p>
+<p>"This problem... tsk! Such a Tree Ville problem!" Kang the penquin quipped, and went into hiding in a freezer, never to be seen for the rest of the day.</p>
+<p>Khang vanished mysteriously in search of free food after mysteriously saying something about fiascos.</p>
+<p>And so, the Squidzofrenzic Calamari have thus an unresolved problem, and have consulted YOU to solve it for them.</p>
+<h2>Input</h2>
+<p>The first line of the input will contain two integers <i>N</i> and <i>M</i> (1 ≤ <i>N</i>, <i>M</i> ≤ 100,000).
+</p><p>The next line of the input will contain <i>N</i> integers, with the <i>i</i>-th integer representing <i>B_i</i> (1 ≤ <i>B_i</i> ≤ 1,000).
+</p><h2>Output</h2>
+<p>The output should contain only one integer, representing the maximum number of iPads which any single squid receives.
+</p><h2>Sample Input 1</h2>
+<pre>9 3
+1 2 3 4 5 6 7 8 9</pre>
+<h2>Sample Output 1</h2>
+<pre>17</pre>
+<h2>Explanation for Sample Output 1</h2>
+<p>Dividing the iPads as such: 1 2 3 4 5 / 6 7 / 8 9 would fulfill the stipulated conditions, as any other division would increase number of iPads which the "luckiest" squid received. In this case, that squid is the third squid, which receives 17 iPads.
+ 
+								<br/>
+</p>

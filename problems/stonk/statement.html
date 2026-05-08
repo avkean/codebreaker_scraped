@@ -1,0 +1,28 @@
+<h2>Problem Statement</h2>
+<p>Takahashi and Aoki have recently started trading stonks to make some money.</p>
+<p>For the next N days, Aoki will buy some stonks in the morning. On the <i>i<sup>th</sup></i> morning, he will buy <i>A<sub>i</sub></i> stonks.</p>
+<p>Takahashi has written a script to predict the trends of the stonk market. Thus, he knows that on the <i>i<sup>th</sup></i> day, he can sell a stonk for <i>B<sub>i</sub></i> yen. He can only sell stonks which were purchased on or before that day.</p>
+<p>Takahashi wants to know the maximum amount of money they can make selling stonks (ignore the money Aoki spends buying stonks). Code a program to help him!</p>
+<h2>Input</h2>
+<p>The first line of input contains a single integer <i>N</i>.</p>
+<p>The next line of input contains <i>N</i> integers, representing the array <i>A</i>.</p>
+<p>The last line of input contains <i>N</i> integers, representing the array <i>B</i>.</p>
+<h2>Output</h2>
+<p>The first and only line of output should contain a single integer, denoting the maximum amount of money made selling stonks.</p>
+<h2>Limits</h2>
+<p>For all subtasks, 1 ≤ <i>N</i>, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> ≤ 1000000.</p>
+<p>Subtask 1 (20%): <i>N</i> ≤ 1000</p>
+<p>Subtask 2 (15%): <i>A<sub>i</sub></i> = 1</p>
+<p>Subtask 3 (65%): There are no more constraints.</p>
+<h2>Sample Input</h2>
+<pre>
+7
+2 8 3 2 8 4 5
+9 8 7 5 4 4 8
+</pre>
+<h2>Sample Output</h2>
+<pre>
+258
+</pre>
+<h2>Explanation</h2>
+<p>Takahashi can sell 2 stonks on day 1, 5 stonks on day 2 and 25 stonks on day 7 for 258 yen total. This is optimal.</p>

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> cookieclickeralpha </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=cookieclickeralpha&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=cookieclickeralpha">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/cookieclickeralpha">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> cookieclickeralpha </b> </h3>
+								 <h2>Problem Statement</h2>
+
+<p><em>Cookie Clicker</em> is a Javascript game by Orteil, where players click on a picture of a giant cookie. Clicking on the giant cookie gives them cookies. They can spend those cookies to buy buildings. Those buildings help them get even more cookies. Like this problem, the game is very cookie-focused. This problem has a similar idea, but it does not assume you have played <em>Cookie Clicker</em>. Please don't go play it now: it might be a long time before you come back.</p>
+
+<p>In this problem, you start with 0 cookies. You gain cookies at a rate of 2 cookies per second, by clicking on a giant cookie. Any time you have at least <strong>C</strong> cookies, you can buy a cookie farm. Every time you buy a cookie farm, it costs you <strong>C</strong> cookies and gives you an extra <strong>F</strong> cookies per second.</p>
+
+<p>Once you have <strong>X</strong> cookies that you haven't spent on farms, you win! Figure out how long it will take you to win if you use the best possible strategy.</p>
+
+<h2>Input</h2>
+
+<p>The first line of the input gives the number of test cases, <strong>T</strong>. <strong>T</strong> lines follow. Each line contains three space-separated real-valued numbers: <strong>C</strong>, <strong>F</strong> and <strong>X</strong>, whose meanings are described earlier in the problem statement.</p>
+
+<p><strong>C</strong>, <strong>F</strong> and <strong>X</strong> will each consist of at least 1 digit followed by 1 decimal point followed by from 1 to 5 digits. There will be no leading zeroes.</p>
+
+<h2>Output</h2>
+
+<p>For each test case, output one line containing "Case #x: y", where x is the test case number (starting from 1) and y is the minimum number of seconds it takes before you can have X delicious cookies.<p>
+
+<p>We recommend outputting y to 7 decimal places, but it is not required. y will be considered correct if it is close enough to the correct number: within an absolute or relative error of 10<sup>-6</sup>. See the <a href="https://code.google.com/codejam/faq.html#floating_point">FAQ</a> for an explanation of what that means, and what formats of real numbers we accept.</p>
+
+<h2>Limits</h2>
+
+<p>1 &le; <strong>T</strong> &le; 100.</p>
+
+<h3>Small dataset</h3>
+
+<p>1 &le; <strong>C</strong> &le; 500.</p>
+<p>1 &le; <strong>F</strong> &le; 4.</p>
+<p>1 &le; <strong>X</strong> &le; 2000.</p>
+
+<h3>Large dataset</h3>
+
+<p>1 &le; <strong>C</strong> &le; 10000.</p>
+<p>1 &le; <strong>F</strong> &le; 100.</p>
+<p>1 &le; <strong>X</strong> &le; 100000.</p>
+
+<h2>Sample Input</h2>
+<pre>
+4
+30.0 1.0 2.0
+30.0 2.0 100.0
+30.50000 3.14159 1999.19990
+500.0 4.0 2000.0
+</pre>
+
+<h2>Sample Output</h2>
+<pre>
+Case #1: 1.0000000
+Case #2: 39.1666667
+Case #3: 63.9680013
+Case #4: 526.1904762
+</pre>
+
+<h2>Sample Explanation</h2>
+
+<p>Suppose <strong>C</strong>=500.0, <strong>F</strong>=4.0 and <strong>X</strong>=2000.0. Here's how the best possible strategy plays out:</p>
+<ol>
+<li>You start with 0 cookies, but producing 2 cookies per second.</li>
+<li>After <strong>250</strong> seconds, you will have <strong>C</strong>=500 cookies and can buy a farm that produces <strong>F</strong>=4 cookies per second.</li>
+<li>After buying the farm, you have 0 cookies, and your total cookie production is 6 cookies per second.
+<li>The next farm will cost 500 cookies, which you can buy after about <strong>83.3333333</strong> seconds.</li>
+<li>After buying your second farm, you have 0 cookies, and your total cookie production is 10 cookies per second.</li>
+<li>Another farm will cost 500 cookies, which you can buy after <strong>50</strong> seconds.</li>
+<li>After buying your third farm, you have 0 cookies, and your total cookie production is 14 cookies per second.</li>
+<li>Another farm would cost 500 cookies, but it actually makes sense not to buy it: instead you can just wait until you have <strong>X</strong>=2000 cookies, which takes about <strong>142.8571429</strong> seconds.</li>
+<li>Total time: 250 + 83.3333333 + 50 + 142.8571429 = 526.1904762 seconds.</li>
+<li>Notice that you get cookies continuously: so 0.1 seconds after the game starts you'll have 0.2 cookies, and &pi; seconds after the game starts you'll have 2&pi; cookies.</li>
+</ol>
+
+<h3>Note</h3>
+
+<p><em>Cookie Clicker</em> was created by Orteil. Orteil does not endorse and has no involvement with Google Code Jam.</p> 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'cookieclickeralpha' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'cookieclickeralpha' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'cookieclickeralpha' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 256MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 86 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								Google Code Jam 2014
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">42</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">58</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

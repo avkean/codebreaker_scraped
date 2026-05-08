@@ -1,0 +1,24 @@
+<h2>Problem Description</h2>
+<p>
+	Gug the Amoeba has a long family heritage. There are a total of <i>N</i> amoeba in his family, with the eldest of them all being Amoeba 0. For all other amoebas, they have a single parent. Namely, amoeba <i>i</i> has parent P<sub>i</sub>. It is guaranteed that there will be no loops in the family tree, meaning that no direct or indirect parent of an amoeba will be itself.
+</p>
+<p>
+	We call a pair of distinct amoebas <i>k</i>-cousins if they share a common <i>k</i>-th parent. Gug wants to know, for some amoebas in his family, how many <i>k</i>-cousins they have.
+</p>
+<h2>Implementation Details</h2>
+<p>This is a function call problem. You are to implement 2 functions:</p>
+<pre>void init(int N, int P[])</pre>
+<p>This function will be called before any of the other functions in your code. <code>N</code> is the number of amoebas in Gug's family tree and <code>P</code> is the parent array of his family tree. Since Amoeba 0 has no parent, P<sub>0</sub> = -1.</p>
+<pre>int count_cousins(int X, int K)</pre>
+<p>This function should return the number of <code>K</code>-cousins that Amoeba <code>X</code> has. It is guaranteed that Amoeba <code>X</code> has at least <code>K</code> parents.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (27%): 1 ≤ N ≤ 1000, Number of calls to <code>count_cousins</code> ≤ 3000.</p>
+<p>Subtask 2 (20%): 1 ≤ N ≤ 200000, K ≤ 5, Number of calls to <code>count_cousins</code> ≤ 300000.</p>
+<p>Subtask 3 (22%): 1 ≤ N ≤ 200000, K is a constant throughout all calls to <code>count_cousins</code>, Number of calls to <code>count_cousins</code> ≤ 300000.</p>
+<p>Subtask 4 (31%): 1 ≤ N ≤ 200000, Number of calls to <code>count_cousins</code> ≤ 300000.</p>
+<p>Subtask 5 (0%): Sample Testcases.</p>
+<h2>Sample Interaction</h2>
+<code>init(7, [-1, 0, 1, 1, 0, 4, 4])</code> will be called.<br/>
+<code>count_cousins(2, 1)</code> is called. It should return <code>1</code>.<br/>
+<code>count_cousins(6, 1)</code> is called. It should return <code>1</code>.<br/>
+<code>count_cousins(3, 2)</code> is called. It should return <code>3</code>.

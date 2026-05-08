@@ -1,0 +1,32 @@
+<p><span class="lang"><span class="lang-en" style="display: inline;">A company has <var></var></span></span><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal" style="margin-right: 0.10903em;">N</span></span></span></span></var> members, who are assigned ID numbers <var></var></span></span><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord">1</span><span class="mpunct">, </span><span class="mord">.</span><span class="mord">.</span><span class="mord">. </span><span class="mpunct">,</span><span class="mord mathnormal" style="margin-right: 0.10903em;">N</span></span></span></span></var>.</p>
+<p>Every member, except the member numbered <var></var><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord">1</span></span></span></span></var>, has exactly one immediate boss with a smaller ID number.</p>
+<p>When a person <var></var><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal" style="margin-right: 0.07847em;">X</span></span></span></span></var> is the immediate boss of a person <var></var></span></span><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal" style="margin-right: 0.22222em;">Y</span></span></span></span></var>, the person <var></var></span></span><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal" style="margin-right: 0.22222em;">Y</span></span></span></span></var> is said to be an immediate subordinate of the person <var></var></span></span><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal" style="margin-right: 0.07847em;">X</span></span></span></span></var>.</p>
+<p>You are given the information that the immediate boss of the member numbered <var></var><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord mathnormal">i</span></span></span></span></var> is the member numbered <var></var></span></span><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><sub>i</sub><span class="vlist-s">​</span></span></span></span></span></span></span></span></var>. For each member, find how many immediate subordinates it has.</span></span></p>
+<h2>Constraints</h2>
+<ul>
+<li><em>2 ≤ N ≤ 200000</em></li>
+<li><em>1 ≤ A<sub>i</sub>​ ≤ i</em><em><br/></em></li>
+</ul>
+<h2>Input</h2>
+<p><span class="lang"><span class="lang-en" style="display: inline;">The first line contains the integer <em>N</em>.<br/></span></span></p>
+<p><span class="lang"><span class="lang-en" style="display: inline;">The next line contains <em>N-1 </em>integers, which are <var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><sub>2</sub><span class="vlist-s">​ to <span class="mord mathnormal">A</span><sub>N</sub>​</span></span></span></span></span></span></span></span></var></span></span></p>
+<h2>Output</h2>
+<p><span class="lang"><span class="lang-en" style="display: inline;">For each of the members numbered <var></var></span></span><span class="lang"><span class="lang-en" style="display: inline;"><var><span class="katex"><span aria-hidden="true" class="katex-html"><span class="base"><span class="mord">1</span><span class="mpunct">,</span><span class="mord">2</span><span class="mpunct">,</span><span class="mord">.</span><span class="mord">.</span><span class="mord">.</span><span class="mpunct">,</span><span class="mord mathnormal" style="margin-right: 0.10903em;">N</span></span></span></span></var>, print the number of immediate subordinates it has, in its own line.</span></span></p>
+<h2>Sample Input 1</h2>
+<pre>5<br/>1 1 2 2<br/>
+</pre>
+<h2>Sample Output 1</h2>
+<pre>2<br/>2<br/>0<br/>0<br/>0<br/>
+</pre>
+<h2>Sample Input 2</h2>
+<pre>10<br/>1 1 1 1 1 1 1 1 1<br/>
+</pre>
+<h2>Sample Output 2</h2>
+<pre>9<br/>0<br/>0<br/>0<br/>0<br/>0<br/>0<br/>0<br/>0<br/>0<br/>
+</pre>
+<h2>Sample Input 3</h2>
+<pre>7<br/>1 2 3 4 5 6<br/>
+</pre>
+<h2>Sample Output 3</h2>
+<pre>1<br/>1<br/>1<br/>1<br/>1<br/>1<br/>0<br/>
+</pre>

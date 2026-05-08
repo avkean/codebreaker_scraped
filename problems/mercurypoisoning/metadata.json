@@ -1,0 +1,98 @@
+{
+  "slug": "mercurypoisoning",
+  "title": "Mercury Poisoning",
+  "source_text": "UWCOI 2020 ( socho , astoria , kimbj0709 )",
+  "source_contest_link": "uwcoi2020",
+  "authors": [
+    "socho",
+    "astoria",
+    "kimbj0709"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    11,
+    13,
+    14,
+    10,
+    14,
+    7,
+    9,
+    11,
+    11,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 30,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "2-6",
+    "7-11",
+    "12-16",
+    "17-21",
+    "22-26",
+    "27-31",
+    "32-36",
+    "37-46",
+    "47-56",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 56 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:56:26Z",
+  "troll_flags": []
+}

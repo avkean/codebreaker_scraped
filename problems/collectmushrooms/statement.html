@@ -1,0 +1,37 @@
+<h2>Problem Description</h2>
+<p>Peanut owns a mushroom farm and wants to collect some mushrooms. His mushroom farm has <i>N</i> mushrooms in a row, numbered 0 to N-1 from left to right. Each mushroom <i>i</i> has deliciousness D<sub>i</sub>. Some mushrooms can be rotten, and so can have negative deliciousness. He assigns <i>M</i> minions to help him collect some mushrooms. Each minion <i>i</i> will be assigned a range <i>A</i> to <i>B</i>. Minions tend to fight each other, so Peanut will assign them ranges which do not intersect. However, each minion can only carry at most 1 mushroom, since they have small hands. </p>
+<p>Also, minions sometimes rebel and decide to enhance or damage a mushroom. When this happens, the quality of mushroom at <i>X</i> will change to <i>Y</i>.</p>
+<p>Help Peanut find the maximum deliciousness each minion can collect. Minions that are collecting mushrooms have to collect 1 mushroom.</p>
+<h2>Input</h2>
+<p>The first line contains the number N and M.</p>
+<p>The second line contains N numbers, representing the array D.</p>
+<p>M lines will follow. The first character of each line will be T.</p>
+<p>If T is 0, then it represents a query. 2 integers will then follow, A and B.</p>
+<p>If T is 1, then it represents a update. 2 integers will then follow, X, Y.</p>
+<h2>Output</h2>
+<p>For each line of query, you are to output the maximum deliciousness of mushrooms collected on a single line.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ A≤ B&lt; N, 0 ≤ X &lt; N, |D<sub>i</sub>, Y| ≤ 10<sup>9</sup>, 0 ≤ T ≤ 1
+</p><p>Subtask 1 (18%): 1 ≤ N, M ≤ 500000, T = 0. There will be no updates. D<sub>i</sub> = i for all i.</p>
+<p>Subtask 2 (29%): 1 ≤ N, M ≤ 500000, T = 0. There will be no updates.</p>
+<p>Subtask 3 (53%): 1 ≤ N, M ≤ 500000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>5 4
+3 1 4 2 5
+0 0 1
+1 1 -3
+1 3 6
+0 2 4
+</pre>
+<h2>Sample Output 1</h2>
+<pre>3
+6
+</pre>
+<h2>Explanation</h2>
+<p>Farm has initial mushroom values: 3 1 4 2 5<br/>
+Minion picks mushroom at position 0.<br/>
+Minion damages mushroom 1. Farm has mushrooms values: 3 -3 4 2 5<br/>
+Minion enhances mushroom 3. Farm has mushroom values: 3 -3 4 6 5<br/>
+Minion picks mushroom at position 3.<br/>
+</p>

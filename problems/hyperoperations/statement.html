@@ -1,0 +1,81 @@
+<p>Ever done exponentiate? Yes? Good!<br/>
+
+Now you need to calculate the hyperoperations!<br/>
+
+
+You are given 4 numbers, T,A,B,M. 
+You are supposed to do the T'th operation on A, B times and output the remainder of the result divided by M.<br/>
+</p><ul>
+<li>
+1: successor</li>
+<li>
+2: addition</li>
+<li>
+3: multiplication
+</li>
+<li>4: exponentiation
+
+</li>
+</ul>
+<br/>
+Of course, 4 is tetration. Have fun!<br/>
+7^^4 = (7^(7^(7^7)));
+<br/>
+X^^0 = 1 for all X
+
+
+<br/><br/>
+
+Constraints:
+
+<br/>
+0 &lt;= T,A,B,M &lt;= 2^32-1<br/>
+
+0 &lt;= N &lt;= 100000<br/><br/>
+
+
+Subtasks:
+<br/><br/>
+Subtask 1: T &lt;= 1 (1%)
+
+<br/>Subtask 2: T &lt;= 2 (2%)
+
+<br/>Subtask 3: T &lt;= 3 (3%)
+
+<br/>Subtask 4: T &lt;= 4 (14%) If T is 4, 1&lt;=A,B,M&lt;=100
+
+<br/>Subtask 5: T &lt;= 4 (80%)
+
+<br/><br/>
+Input:
+First line: N, number of testcases<br/>
+
+Subsequent N lines, 4 integers, T,A,B,M
+
+<br/><br/>
+Output:
+For each testcase, output the result<br/><br/>
+
+
+
+Sample 
+Input:
+<pre>
+6
+1 1 2 10
+2 2 2 10
+3 3 3 4
+4 3 2 20
+4 3 3 345
+4 993306745 75707320 1000000000
+</pre>
+
+Sample Output:
+<pre>
+3
+4
+3
+7
+312
+884765625
+</pre>

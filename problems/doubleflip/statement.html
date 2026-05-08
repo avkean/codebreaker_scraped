@@ -1,0 +1,55 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+
+<p>There is an array \(A\) of length \(N\), where \(N\) is <strong>even</strong>. In one operation, you can partition the array into two (non-empty) parts and reverse those two parts. More formally, we choose an index \(i\) (\(1 \le i \lt N\)) then we change the array into \([A_i, A_{i-1}, \ldots, A_1, A_N, A_{N-1}, \ldots, A_{i+1}]\).</p>
+<p>Define the cost of the array as \(\sum\limits_{i=1}^N (-1)^{i+1} A_i = A_1-A_2+A_3-A_4+\ldots-A_{N}\).</p>
+<p>Find the maximum cost of the array after some (possibly zero) operations.</p>
+
+<ul>
+<li>\(2 \le N \le 100\;000\)</li>
+<li>\(-10^9 \le A_i \le 10^9\)</li>
+<li>\(N\) is even.</li>
+</ul>
+
+<pre>
+N
+A<sub>1</sub> A<sub>2</sub> … A<sub>N</sub>
+</pre>
+
+<p>An integer representing the maximum cost.</p>
+
+<pre>
+<code>2
+123 456</code></pre>
+
+<pre>
+<code>-333</code></pre>
+
+<pre>
+<code>4
+-1 1 -1 1</code></pre>
+
+<pre>
+<code>4</code></pre>
+
+<p>In the first sample, \(A = [123, 456]\). Since \(N=2\), the only valid operation is using \(i=1\), but after performing this operation, the array is unchanged. So the maximum cost of the array is \(123-456=-333\).</p>
+<p>In the second sample, \(A = [-1, 1, -1, 1]\). After performing an operation with \(i = 2\), the array becomes \([1, -1, 1, -1]\). The final cost of the array is \(1 - (-1) + 1 - (-1) = 4\) and we can show that this is the maximum possible cost.</p>

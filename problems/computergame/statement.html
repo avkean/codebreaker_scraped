@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+Ivan plays some computer game. There are \(n\) quests in the game. Each quest can be upgraded once, this increases the reward for its completion. Each quest has 3 parameters \(a_i\), \(b_i\), \(p_i\): reward for completing quest before upgrade, reward for completing quest after upgrade \((a_i &lt; b_i)\) and probability of successfully completing the quest.
+<br/><br/>
+Each second Ivan can try to complete one quest and he will succeed with probability \(p_i\). In case of success Ivan will get the reward and opportunity to upgrade any one quest (not necessary the one he just completed). In case of failure he gets nothing. Quests <b>do not vanish</b> after completing.
+<br/><br/>
+Ivan has \(t\) seconds. He wants to maximize expected value of his total gain after \(t\) seconds. Help him to calculate this value.
+</p>
+
+<p>
+First line contains \(2\) integers \(n\) \((1 \leq n \leq 10^5)\) and \(t\) \((1 \leq t \leq 10^{10})\) — number of quests and total time.
+<br/><br/>
+Following \(n\) lines contain description of quests. Each description is \(3\) numbers \(a_i\) \(b_i\) \(p_i\) \((1 \leq a_i &lt; b_i ≤ 10^8, 0 &lt; p_i &lt; 1)\) — reward for completing quest before upgrade, reward for completing quest after upgrade and probability of successfully completing the quest. \(a_i\) and \(b_i\) are integers. All probabilities are given with at most \(9\) decimal places.
+        </p>
+
+<p>
+Print the expected value.
+<br/><br/>
+Your answer will be accepted if absolute or relative error does not exceed \(10^{−6}\). Formally, let your answer be \(a\), and the jury's answer be \(b\). Your answer is considered correct if \(\displaystyle \frac{|a−b|}{\max(b, 1)} \leq 10^{−6}\).
+        </p>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>12</td>
+<td>\(n, t \leq 2000\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>16</td>
+<td>\(n \leq 10\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>31</td>
+<td>\(t \leq 10^5\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>41</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3 2<br/>
+3 1000 0.5<br/>
+1 2 0.48<br/>
+3 20 0.3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>252.2500000000000</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2 2<br/>
+1 1000 0.1<br/>
+2 3 0.2</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>20.7200000000000</code>
+</td>
+</tr>
+</table>
+<br/>

@@ -1,0 +1,114 @@
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+<style>
+  table td, table th {
+    padding: 10px;
+    border: 1px solid white;
+  }
+  table {
+    border: 1px solid white;
+  }
+</style>
+
+<p>The variance of an array \(a\) is defined as \(\mathrm{Var}(a) = \frac{1}{|a|} \sum_{x \in a} (x - \mu_a)^2\). Here, \(\mu_a = \frac{1}{|a|} \sum_{x \in a} x\) is the average of the values in \(a\). The variance is a measure of dispersion, meaning it measures how far a set of numbers is spread out from their average value.</p>
+<p>Hiura is monitoring a communications network. This network consists of \(N\) devices numbered from \(0\) to \(N - 1\). There are \(M\) two-way communication channels numbered from \(0\) to \(M - 1\). The \(i\)-th communication channel connects two distinct devices \(U[i]\) and \(V[i]\) with a wavelength \(W[i]\), the wavelength used in the communication channel. It is guaranteed that the communication network is connected. In other words, for every pair \(0 \le x &lt; y &lt; N\), devices \(x\) and \(y\) are linked (directly or indirectly) by a series of communication channels.</p>
+<p>Hiura, surprisingly, loves conformity. Because of this, he wants to pick a spanning tree of the network with the minimum variance. A spanning tree of the network is a subset of the network which includes all the \(N\) devices, is connected, and contains \(N-1\) two-way communication channels.</p>
+<p>The variance of a spanning tree is defined as the variance of the wavelengths of its communication channels. In other words, if a spanning tree consists of the communication channels numbered \(b_1, b_2, \ldots, b_{N - 1}\), then the variance of the spanning tree is equal to the variance of the array \([W[b_1], W[b_2], \ldots, W[b_{N - 1}]]\).</p>
+<p>Find the minimum variance over all possible spanning trees of the network.</p>
+
+<p>You should implement the following procedure.</p>
+<pre>
+double solve(int N, int M, std::vector&lt;int&gt; U, std::vector&lt;int&gt; V, std::vector&lt;int&gt; W)
+</pre>
+<ul>
+<li>\(N\): The number of devices in the network.</li>
+<li>\(M\): The number of communication channels in the network.</li>
+<li>\(U, V, W\): arrays of integers of length \(M\), describing the devices that the communication channels connect and the wavelengths the communication channels have.</li>
+<li>This procedure should return one floating point number containing the minimum possible variance of all possible spanning trees of the network.</li>
+<li>The return value will be considered correct if the absolute difference between the return value of your function and the correct answer is at most \(1\).</li>
+<li>This procedure is called exactly once for each test case.</li>
+</ul>
+
+<ul>
+<li>\(2 \le N \le 500 \; 000\)</li>
+<li>\(N - 1 \le M \le 500 \; 000\)</li>
+<li>\(0 \le U[i] \le N - 1\) for each \(i\) such that \(0 \le i &lt; M\)</li>
+<li>\(0 \le V[i] \le N - 1\) for each \(i\) such that \(0 \le i &lt; M\)</li>
+<li>\(0 \le W[i] \le 1 \; 000 \; 000\) for each \(i\) such that \(0 \le i &lt; M\)</li>
+<li>\(U[i] \neq V[i]\) for each \(i\) such that \(0 \le i &lt; M\)</li>
+<li>The network is connected</li>
+</ul>
+
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Subtask</th>
+<th style="text-align:center">Score</th>
+<th style="text-align:left">Additional Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:center">\(3\)</td>
+<td style="text-align:left">\(M \le 10\)</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:center">\(12\)</td>
+<td style="text-align:left">\(M \le 3 \; 000\); \(W[i] \le 3 \; 000\) for each \(i\) such that \(0 \le i &lt; M\)</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:center">\(14\)</td>
+<td style="text-align:left">\(M \le 200\)</td>
+</tr>
+<tr>
+<td style="text-align:center">4</td>
+<td style="text-align:center">\(23\)</td>
+<td style="text-align:left">\(M \le 3 \; 000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">5</td>
+<td style="text-align:center">\(33\)</td>
+<td style="text-align:left">\(M \le 100 \; 000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">6</td>
+<td style="text-align:center">\(8\)</td>
+<td style="text-align:left">\(M \le 300 \; 000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">7</td>
+<td style="text-align:center">\(7\)</td>
+<td style="text-align:left">No additional constraints.</td>
+</tr>
+</tbody>
+</table>
+
+<p>Consider the following call.</p>
+<pre>
+solve(4, 6, [0, 1, 2, 0, 0, 3], [1, 2, 3, 2, 2, 0], [3, 9, 7, 5, 6, 2])
+</pre>
+<p>For this example, the minimum variance spanning tree is achieved when we use the \(0\)-th, \(3\)-rd, and \(5\)-th communication channels.</p>
+<p>The wavelengths of the communication channels used is \(a = [2, 3, 5]\).</p>
+<p>We can calculate the mean as follows.</p>
+<p>\[ \mu_a = \frac{1}{3}(2 + 3 + 5) = \frac{10}{3} \]</p>
+<p>After that, we can calculate the variance as follows.</p>
+<p>\[ \operatorname{Var}(a) = \frac{1}{3} \left(\left(2 - \frac{10}{3}\right)^2 + \left(3 - \frac{10}{3}\right)^2 + \left(5 - \frac{10}{3}\right)^2\right) = \frac{14}{9} \]</p>
+<p>Because the return value is considered correct if the absolute difference is at most one from the correct answer, returning values such as \(1\), \(\frac{23}{9}\), or \(\sqrt{2}\) will also be considered correct.</p>
+
+<p>Input Format:</p>
+<pre>
+N M
+U[0] V[0] W[0]
+U[1] V[1] W[1]
+...
+U[M - 1] V[M - 1] W[M - 1]
+</pre>
+<p>Output Format:</p>
+<pre>
+V
+</pre>
+<p>Here, \(V\) is the floating point number returned by <code>solve</code>.</p>

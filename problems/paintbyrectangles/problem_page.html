@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> paintbyrectangles </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=paintbyrectangles&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=paintbyrectangles">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/paintbyrectangles">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> paintbyrectangles </b> </h3>
+								 <!DOCTYPE html>
+<html>
+    <head>
+        <style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+        <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script type="text/javascript" id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+    </head>
+<body>
+        <h3> <b>Paint by Rectangles</b> </h3>
+        <p>
+            After her previous artwork was met with critical acclaim, Bessie was offered a job designing painting sets. She designs these paintings by choosing \(1 \leq N \leq 10^{5}\) axis-aligned rectangles in the plane such that no two edges are collinear. The boundaries of these rectangles define the boundaries of the painting's colored regions.
+            <br><br>
+            Still being an avant-garde artist, Bessie decides that the painting should resemble a Holstein cow. More specifically, each region formed by the rectangles is colored either black or white, no two adjacent regions have the same color, and the region outside of all the rectangles is colored white.
+            <br><br>
+            After choosing the rectangles, Bessie would like you to output one of two things based on a parameter \(T\):
+            <ul>
+                <li>If \(T=1\), output the total number of regions.</li>
+                <li>If \(T=2\), output the number of white regions followed by the number of black regions.</li>
+            </ul>
+        </p>
+        <h3> <b> Limits</b> </h3>
+        \(1 \leq N \leq 10^5\)
+        <br>
+        <br>
+        <Table style="border-collapse: collapse;">
+            <tr>
+                <th>
+                    Subtasks #
+                </th>
+                <th>
+                    Score
+                </th>
+                <th>
+                    Constraints
+                </th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>9</td>
+                <td>\(1 \leq N \leq 10^3\)</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>14</td>
+                <td>No two rectangle boundaries intersect</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>14</td>
+                <td>\(T = 1\)<br>The boundaries of all rectangles are connected</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>14</td>
+                <td>\(T = 2\)<br>The boundaries of all rectangles are connected</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>24</td>
+                <td>\(T = 1\)</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>25</td>
+                <td>\(T = 2\)</td>
+            </tr>
+        </Table>
+        <h3> <b> Input format</b> </h3>
+        <p>
+            The first line contains \(N\) and \(T\).
+<br><br>
+The next \(N\) lines each contain the description of a rectangle in the form \((x_1,y_1),(x_2,y_2)\) where \(1 \leq x_1 < x_2 \leq 2N\) and \(1 \leq y_1 < y_2 \leq 2N\). \((x_1,y_1)\) and \((x_2,y_2)\) are the bottom left and top right corners of the rectangle respectively.
+<br><br>
+It is guaranteed that all the \(x_i\) form a permutation of \(1 \ldots 2N\), and the same holds for all the \(y_i\).
+        </p>
+        <h3> <b> Output format</b> </h3>
+        <p>
+            A single integer if \(T=1\), otherwise two separated by spaces.</p>
+        <h3> <b> Samples</b> </h3>
+        <Table style="border:none;text-align:left;">
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Input 1</b>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Output 1</b>
+                </td>
+            </tr>
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>2 1<br>
+                    1 1 3 3<br>
+                    2 2 4 4</code>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>4</code>
+                </td>
+            </tr>
+        </Table><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+
+<p>There are two white regions and two black regions, for a total of four regions.
+The boundaries of all rectangles are connected, so this input would satisfy the
+conditions of subtask 3.</p>
+
+        <figure><img src="data:image/png;base64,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"></figure>
+        <Table style="border:none;text-align:left;">
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Input 2</b>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Output 2</b>
+                </td>
+            </tr>
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>5 2<br>
+                    1 5 3 6<br>
+                    5 4 7 9<br>
+                    4 1 8 3<br>
+                    9 8 10 10<br>
+                    2 2 6 7</code>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>4<br>5</code>
+                </td>
+            </tr>
+        </Table></body>
+<p>The boundary of the rectangle in the upper-right is not connected to the rest of
+the boundaries, so this input would not satisfy the conditions of subtask 4.</p>
+        <figure><img src="data:image/png;base64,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"></figure>
+
+</html> 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'paintbyrectangles' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'paintbyrectangles' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'paintbyrectangles' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 4 Seconds <br>
+							<b> Memory Limit: </b> 1024MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 1 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								USACO 2022 Feb, Platinum
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">9</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">14</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">14</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">4</td>
+									<td class="text-center">14</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">5</td>
+									<td class="text-center">24</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">6</td>
+									<td class="text-center">25</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">7</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	</body>
+</html>

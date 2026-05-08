@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+There are \(n\) earthworms in the Earthworm Kindergarten. The director of the kindergarten, 'Swordsman', often has the earthworms perform in lines.
+<br/><br/>
+Each earthworm is assigned a number from \(1\) to \(n\). The length of each worm can be expressed as a positive integer, and according to the admission requirements, all worms will be no longer than 6 units. Swordsman wants the earthworms to form up into lines. Initially, each earthworm stands alone in a line of its own.
+<br/><br/>
+Swordsman will perform \(m\) operations in sequence, each of which will be one of the following three types:
+            </p><ul>
+<li>1. Given \(i\) and \(j\), merge the lines of earthworm \(i\) and earthworm \(j\) into one. Specifically, earthworm \(j\) is guaranteed to be at the front of its line and earthworm \(i\) at the back of its own; and the line of earthworm \(j\) is to be placed behind the line of earthworm \(i\).</li>
+<li>2. Given \(i\), split earthworm \(i\)'s line into two between earthworm \(i\) and the earthworm immediately behind it. In particular, after the separation, earthworm \(i\) will be at the end of one new line, and the earthworm which was behind \(i\) will be at the front of the other line.</li>
+<li>3. Given an integer \(k\), a digit string \(s\) of length at least \(k\), and a function \(f(t)\), evaluate the product modulo 998244353 of all \(f(t)\) for each substring \(t\) of \(s\) with length \(k\)  (There are \(|s| - k + 1\) such substrings, where \(|s|\) is the length of \(s\)). \(f(t)\) is defined as follows:</li>
+</ul>
+For the current alignment of earthworms, the <b>\(k\)-line sequence</b> of a worm is the digit string obtained by concatenating the length of the earthworm, with the length of the earthworm behind it in its line, then the length of the earthworm behind that and so on for \(k\) earthworms in total. If for an earthworm there are less than \(k - 1\) worms behind it, then that earthworm has no \(k\)-line sequence.
+<br/><br/>
+For example, suppose earthworm 10 is at the start of a line, followed by earthworm 22, followed by earthworm 3 at the end of the line; and these earthworms have lengths 4, 5, and 6 respectively. Then, earthworm 10 has a 3-line sequence of 456; and earthworm 22 has no 3-line sequence, but has a 2-line sequence of 56 and a 1-line sequence of 5.
+<br/><br/>
+Given these definitions, \(f(t)\) is the total number of earthworms with a \(|t|\)-line sequence identical to \(t\).
+        
+        
+        \(1 \leq n \leq 2 \times 10^5\), \(1 \leq m \leq 5 \times 10^5\), \(1 \leq k \leq 50\).
+        <br/>
+        Let S be the sum of lengths of all digit strings \(s\) in type 3 operations. \(S \leq 10^7\).
+        <br/>
+        No more than 1000 operations of type 2 will occur within any testcase.
+        <br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>12</td>
+<td>\(n \leq 150\)<br/>\(m \leq 2000\)<br/>\(S \leq 1000\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>8</td>
+<td>\(n \leq 1000\)<br/>\(m \leq 2000\)<br/>\(S \leq 1000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>24</td>
+<td>\(n \leq 5 \times 10^4\)<br/>\(m \leq 8 \times 10^4\)<br/>\(S \leq 2.5 \times 10^6\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>16</td>
+<td>\(k \leq 7\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>16</td>
+<td>\(S \leq 2 \times 10^5\)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>24</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<p>
+The first line of input consists of two integers \(n\) and \(m\), the number of earthworms and the number of operations respectively.
+<br/>
+The second line of input consists of \(n\) positive integers, the lengths of earthworms \(1\) to \(n\). These integers will be no larger than \(6\).
+<br/>
+\(m\) lines follow. Each line represents one operation, of one of the following three formats:
+            </p><ul>
+<li>\(1\) \(i\) \(j\): Merge the lines of earthworm \(i\) and earthworm \(j\). Earthworm \(i\) is guaranteed to be at the back of a line and earthworm \(j\) at the front of another.</li>
+<li>\(2\) \(i\): Split a line between earthworm \(i\) and the earthworm behind it. It is guaranteed that earthworm \(i\) is not currently at the back of a line.</li>
+<li>\(3\) \(s\) \(k\): Evaluate the sum modulo 998244353 of \(f(t)\), for every substring \(t\) of \(s\) with length \(k\).</li>
+</ul>
+
+<p>
+            Output one line for every type 3 operation. Each line should contain a single integer, the answer to the corresponding type 3 operation.
+        </p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>5 9<br/>
+                    3 1 3 5 3<br/>
+                    3 333135 2<br/>
+                    3 333135 1<br/>
+                    1 1 3<br/>
+                    1 2 5<br/>
+                    1 3 2<br/>
+                    1 5 4<br/>
+                    3 333135 2<br/>
+                    3 333135 1<br/>
+                    3 333135 3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>0<br/>81<br/>1<br/>81<br/>0</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2 10<br/>
+                    6 6<br/>
+                    3 666666 1<br/>
+                    1 1 2<br/>
+                    3 666666 2<br/>
+                    3 666666 4<br/>
+                    3 666666666666666666666666666666 1<br/>
+                    2 1<br/>
+                    1 2 1<br/>
+                    3 666666 2<br/>
+                    3 666666 4<br/>
+                    3 666666666666666666666666666666 1</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>64<br/>
+                    1<br/>
+                    0<br/>
+                    75497471<br/>
+                    1<br/>
+                    0<br/>
+                    75497471</code>
+</td>
+</tr>
+</table>

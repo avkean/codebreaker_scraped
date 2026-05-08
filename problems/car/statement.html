@@ -1,0 +1,33 @@
+<h2>Problem Description</h2>
+<p>There are <i>N</i> cities labelled from 1 to <i>N</i> connected with <i>E</i> roads and Rar the Cat wants to travel from city 1 to city <i>N</i>.
+Each road has a particular distance and Rar the Cat is intending to buy a car to travel the distance between the cities. The cars have a specific mileage (Eg. Can only travel up to 100 kilometers) and therefore can only travel between cities where the road between them if their roads is less than or equal to 100 kilometers long (Rar the Cat can refuel at each city).</p>
+<p>Rar the Cat wants to know the minimum mileage the car should have in order to travel from city 1 to city <i>N</i> as a car with a lower mileage costs less! Do note that Rar the Cat do not need to travel the minimum distance from city 1 to city N.</p>
+<p>Input</p>
+<p>The first line of input consists of 2 integers, <i>N</i> followed by <i>E</i>.</p>
+<p>The subsequent <i>E</i> lines of input consists of 3 integers each <i>A</i>, <i>B</i> and <i>D</i>. This means that there exist a bi-directional road from <i>A</i> to <i>B</i> with distance of <i>D</i> kilometers. <i>A</i> and <i>B</i> would be a valid city (from 1 to <i>N</i>) and D will fit into a 32-bit signed integer.</p>
+<p>The input will not contain 2 roads between any pair of 2 cities and all cities are connected to one another via one way or another.</p>
+<h2>Output</h2>
+<p>A single integer, the mimimum mileage the car should have in kilometers.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (25%): 0 &lt; <i>N</i>, <i>E</i> ≤ 100</p>
+<p>Subtask 2 (25%): 0 &lt; <i>N</i>, <i>E</i> ≤ 1000</p>
+<p>Subtask 3 (50%): 0 &lt; <i>N</i>, <i>E</i> ≤ 1000000</p>
+<h2>Sample Testcase</h2>
+<p>
+Input:
+</p><pre>
+5 7
+1 2 10
+1 5 10
+2 3 10
+3 4 2
+4 5 10
+1 4 1
+3 5 1
+</pre>
+Output:
+<pre>
+2
+</pre>
+Explanation:<br/>
+The minimum mileage is 2km as Rar the Cat can travel from 1 to 4 (1km), 4 to 3 (2km) and then 3 to 5 (1km). This is the minimum mileage required.

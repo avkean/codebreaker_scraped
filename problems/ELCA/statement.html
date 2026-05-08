@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+You have a rooted tree containing \(n\) vertexes. Let's index these tree vertexes with integers from \(1\) to \(n\). The tree root is vertex \(1\).
+<br/><br/>
+Each vertex (except for the tree root) \(v\) has a direct ancestor \(p_v\). Also, each vertex \(v\) has an integer value \(s_v\).
+<br/><br/>
+Your are to perform the following queries:
+</p><ul>
+<li><b>P</b> \(v\) \(u\) \((u \neq v)\). If \(u\) isn't in the subtree of \(v\), you must perform the assignment \(p_v = u\). Otherwise you must perform the assignment \(p_u = v\). Note that after this query the graph continues to be a tree consisting of \(n\) vertexes.</li>
+<li><b>V</b> \(v\) \(t\). Perform the assignment \(s_v = t\).</li>
+</ul>
+The effects of each query carry over to subsequent queries.
+<br/><br/>
+Your task is as follows. Before the first query, and after each query, you have to calculate the expected value written on the lowest common ancestor of two equiprobably selected vertices \(i\) and \(j\). Here, the lowest common ancestor of \(i\) and \(j\) is the deepest vertex that lies on both the path from the root to vertex \(i\) and the path from the root to vertex \(j\). Please note that the vertices \(i\) and \(j\) can be the same (in this case their lowest common ancestor coincides with them). When \(i\) and \(j\) are different, the pair \((i, j)\) is considered distinct from \((j, i)\).
+
+        
+<p>
+The first line of the input contains an integer \(n\) \((2 \leq n \leq 50000)\) — the number of tree vertexes.
+<br/><br/>
+The second line contains \(n - 1\) integers \(p_2, p_3, ..., p_n\) \((1 \leq p_i \leq n)\) — the direct ancestor of every vertex. It is guaranteed that these edges form a tree.
+<br/><br/>
+The third line contains \(n\) integers — \(s_1, s_2, ... s_n\) \((0 \leq s_i \leq 10^6)\) — the values written on each vertex of the tree.
+<br/><br/>
+The next line contains an integer \(q\) \((1 \leq q \leq 50000)\) — the number of queries. Each of the following \(q\) lines contains the description of a query in the format described in the statement. It is guaranteed that query arguments \(u\) and \(v\) lie between \(1\) and \(n\). It is guaranteed that argument \(t\) in the queries of type \(V\) meets limits \(0 \leq t \leq 10^6\).
+        </p>
+
+<p>
+Print \(q + 1\) lines each containing a real number — the corresponding expected values. Your answer will be considered correct if its absolute or relative error doesn't exceed \(10^{-6}\).
+        </p>
+
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>11</td>
+<td>\(n, q \leq 200\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>23</td>
+<td>\(n, q \leq 2000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>22</td>
+<td>All queries will be of type <b>V</b>.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>24</td>
+<td>\(n, q \leq 25000\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>20</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>5<br/>
+1 2 2 1<br/>
+1 2 3 4 5<br/>
+5<br/>
+P 3 4<br/>
+P 4 5<br/>
+V 2 3<br/>
+P 5 2<br/>
+P 1 4</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>1.640000000<br/>
+1.800000000<br/>
+2.280000000<br/>
+2.320000000<br/>
+2.800000000<br/>
+1.840000000</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<p>
+Note that in the query <b>P</b> \(v\) \(u\), if \(u\) lies in subtree of \(v\) you must perform the assignment \(p_u = v\). An example of such a case is the last query in the sample.
+</p>
+<br/><br/>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+Garrytown University has an Imperial Library, and Xiaodou is the librarian maintaining the library's reading room.
+<br/><br/>
+Xiaodou's task is to keep the books arranged in an orderly manner, and so books in the wrong order make him bored. In particular, when a pair of books is out of order, that pair makes Xiaodou bored by the sum of pages of those two books.
+<br/><br/>
+There are \(n\) books in the room, and on each of the next \(m\) days, a pair of books will be taken out by a reader and placed back with swapped positions.
+<br/><br/>
+Xiaodou is required to sort all the books at least once over the next \(m\) days. As a result, he would like to know how much boredom he will face at the end of each of these days, assuming he has not sorted the books yet - so that he can pick the day where he faces the least boredom to sort them.
+</p>
+
+<p>
+The first line of input consists of two integers, \(n\) and \(m\).
+<br/>
+\(n\) lines of input follow. The \(i^{th}\) of these lines contains 2 integers \(a_i\) and \(v_i\), denoting that the book currently in position \(i\) belongs in position \(a_i\), and has \(v_i\) pages. It is guaranteed that no two books will belong in the same position.
+<br/>
+\(m\) lines of input follow. The \(j^{th}\) of these lines contains 2 integers \(x_j\) and \(y_j\), denoting that on the \(j^{th}\) day, the books in positions \(x_j\) and \(y_j\) switch places after a reader reads them.
+        </p>
+
+<p>
+            Output \(m\) lines each containing a single integer, the \(i^{th}\) of which shall be the boredom Xiaodou faces at the end of the \(i^{th}\) day. As this number may be large, output its value modulo \(10^9 + 7\).
+        </p>
+
+        \(1 \leq a_i, x_j, y_j \leq n \leq 50000\).
+        <br/>
+        \(0 \leq v_i \leq 10^5\).
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>8</td>
+<td>\(n, n \leq 2000\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>16</td>
+<td>\(n, m \leq 5000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>48</td>
+<td>\(n, m \leq 40000\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>28</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>5 5<br/>
+                    1 1<br/>
+                    2 2<br/>
+                    3 3<br/>
+                    4 4<br/>
+                    5 5<br/>
+                    1 5<br/>
+                    1 5<br/>
+                    2 4<br/>
+                    5 3<br/>
+                    1 3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>42<br/>0<br/>18<br/>28<br/>48</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

@@ -1,0 +1,94 @@
+{
+  "slug": "cyberland_apio23",
+  "title": "Cyberland",
+  "source_text": "APIO 2023",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.5,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    8,
+    13,
+    19,
+    7,
+    16,
+    29,
+    3,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1v_Mzvpg25nEcVEzGaFhtMMKMD7v1u0wDQhEMATX1AuA/edit?usp=sharing"
+  ],
+  "no_acs": 18,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "3-4",
+    "5-14",
+    "15-20",
+    "21-25",
+    "26-30",
+    "31-36",
+    "37-58",
+    "59-82",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 82 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:16:48Z",
+  "troll_flags": []
+}

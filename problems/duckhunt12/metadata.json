@@ -1,0 +1,98 @@
+{
+  "slug": "duckhunt12",
+  "title": "Duck Hunt 12",
+  "source_text": "CPIC 2025 Practice Contest 1: C++ Programming and Syntax ( FIips )",
+  "source_contest_link": "cpic2025day1",
+  "authors": [
+    "FIips"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 3.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    25,
+    20,
+    20,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 76,
+  "tags": [
+    "Syntax"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "18,34,40,67-77",
+    "1,2,5,6,10,14,15,18,20,25,30,31,34,37,40,43,49,55,67-88,97",
+    "2-5",
+    "6-14",
+    "15-30",
+    "31-55",
+    "1,2,4,5,6,10,14,15,18,20,25,30,31,34,37,40,43,49,55,67-77,88",
+    "1-43,45-49,51,54-77,88",
+    "1-100",
+    "1-111",
+    "18,8,2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 111 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:18:59Z",
+  "troll_flags": []
+}

@@ -1,0 +1,39 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat is shopping for cat food to prepare for the Great Feline Feast.</p>
+<p>There are <i>N</i> boxes of cat food in the supermarket, numbered from 1 to <i>N</i>. The <i>i</i>th box of cat food costs $ <i>A<sub>i</sub></i>.</p>
+<p>Being a <i>greedy</i> cat, Rar the Cat wants to get all the cat food.</p>
+<p>As the supermarket is having a sale today, there are <i>N</i> vouchers available, also numbered 1 to <i>N</i>. By buying the <i>i</i>th box of cat food, Rar the Cat will receive the i<i>th</i> voucher. Rar the Cat can exchange the <i>i</i>th voucher for at most <i>B<sub>i</sub></i> boxes of cat food at no cost.</p>
+<p>What is the minimum amount of money Rar the Cat needs to pay to get all the cat food?</p>
+<h2>Limits</h2>
+<p>For all testcases, 1 ≤ <i>N</i> ≤ 5000, 0 ≤ <i>A<sub>i</sub></i> ≤ 10<sup>9</sup>, 0 ≤ <i>B<sub>i</sub></i> ≤ 10<sup>9</sup> in addition to the limits below.</p>
+<p>Subtask 1 (23%): <i>B<sub>i</sub></i> = 1.</p>
+<p>Subtask 2 (77%): No further constraints.</p>
+<p>Subtask 3 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The following line will contain <i>N</i> integers, <i>A<sub>i</sub></i>.</p>
+<p>The following line will contain <i>N</i> integers, <i>B<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>A single integer, the minimum amount of money Rar the Cat needs to pay to get all the cat food.</p>
+<h2>Sample Testcase 1</h2>
+<b>This testcase is valid for subtasks 1, 2, 3.</b>
+
+<pre>5
+1 2 3 4 5
+1 1 1 1 1
+</pre>
+
+<pre>6</pre>
+
+<p>You can buy the first three boxes of cat food and exchange the two vouchers obtained for the last two boxes of cat food.</p>
+<h2>Sample Testcase 2</h2>
+<b>This testcase is valid for subtasks 2, 3.</b>
+
+<pre>5
+1 10 3 15 8
+2 3 3 2 2
+</pre>
+
+<pre>4</pre>
+
+<p>You can buy the first and third boxes of cat food.</p>

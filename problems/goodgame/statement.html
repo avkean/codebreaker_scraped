@@ -1,0 +1,32 @@
+<p>Alice and Brown loves games. Today, they will play the following game.</p>
+<p>In this game, there are two piles initially consisting of <var>X</var> and <var>Y</var> stones, respectively.
+Alice and Bob alternately perform the following operation, starting from Alice:</p>
+<ul>
+<li>Take <var>2i</var> stones from one of the piles. Then, throw away <var>i</var> of them, and put the remaining <var>i</var> in the other pile. Here, the integer <var>i</var> <var>(1≤i)</var> can be freely chosen as long as there is a sufficient number of stones in the pile.</li>
+</ul>
+<p>The player who becomes unable to perform the operation, loses the game.</p>
+<p>Given <var>X</var> and <var>Y</var>, determine the winner of the game, assuming that both players play optimally.</p>
+<ul>
+<li><var>0 ≤ X, Y ≤ 10<sup>18</sup></var></li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>X</var> <var>Y</var>
+</pre>
+<p>Print the winner: either <code>Alice</code> or <code>Brown</code>.</p>
+<pre>2 1
+</pre>
+<pre>Brown
+</pre>
+<p>Alice can do nothing but taking two stones from the pile containing two stones. As a result, the piles consist of zero and two stones, respectively. Then, Brown will take the two stones, and the piles will consist of one and zero stones, respectively. Alice will be unable to perform the operation anymore, which means Brown's victory.</p>
+<pre>5 0
+</pre>
+<pre>Alice
+</pre>
+<pre>0 0
+</pre>
+<pre>Brown
+</pre>
+<pre>4 8
+</pre>
+<pre>Alice
+</pre>

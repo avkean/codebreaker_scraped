@@ -1,0 +1,45 @@
+<p>Rar the Cat is invited to a masquerade ball with <i>N</i> people. For convenience, the organisers of the ball have labelled the participants with a distinct ID from 1 to <i>N</i>.</p>
+<p>Before the masquerade ball, the organisers have prepared <i>K</i> types of mask before hand and labelled from from type 1 to type <i>K</i>. These masks are special, if a person wears a mask of type <i>x</i>, he is able to see through people wearing mask of type <i>(x % K) + 1</i>. For example, if <i>K = 3</i>, those wearing mask 1 can see through mask 2, those wearing mask 2 can see through mask 3, and those wearing mask 3 can see through mask 1.</p>
+<p>The organisers have pre-allocated the participants with 1 mask each. Each of the masks are one of the <i>K</i> types that was prepared before the ball. To ensure that there is a wide variety of different types of masks at the ball, the organisers have ensured that <b>there are at least 3 types of masks at the event</b>.</p>
+<p>Rar the Cat and the other participants do not know how many types of masks there are at the event in total. They do not know the value of <i>K</i>. However, Rar the Cat is curious about the number of types of masks there are in the ball. Do note that if there are 5 masks prepared by the organiser (K = 5), but only 4 types of masks are in ball, Rar the Cat is interested to know that there are 4 types of masks in the ball.</p>
+<p>To figure out the number of types of masks, Rar the Cat has gathered <i>M</i> pieces of information from the ball participants (including himself). Each piece of information is such that participant ID <i>A</i> can see through the mask of participant ID <i>B</i>. This means that if participant ID <i>A</i> has mask type <i>x</i>, participant ID <i>B</i> has mask type <i>(x % K) + 1</i></p>
+<p>Based on the above gathered information, Rar the Cat wants you to figure out the minimum and maximum number of types of masks in the ball. In addition, do note that you have to factor in that the organisers promised that there will be at least 3 types of masks at the event. In the event that it is not possible to have at least 3 types of masks at the event, you are to print "-1 -1" as the organisers have lied to you.</p>
+<p>In addition, there is also a possibility that some other participants have lied to you and provided you with conflicting information. In this case, you are to print "-1 -1" as well.</p>
+
+<p>The first line of input contains 2 integers, <i>N</i> and <i>M</i>.</p>
+<p><i>M</i> lines will follow with <i>A</i> and <i>B</i> each. This means that participant <i>A</i> can see through the mask of participant <i>B</i>.</p>
+
+<p>Output 2 integers, the maximum number of types of masks followed by the minimum number of types of masks in the ball. In the event that the organisers or participants lied to you, print "-1 -1" instead.</p>
+
+<p>For all testcases, 1 ≤ <i>A</i>, <i>B</i> ≤ <i>N</i>.</p>
+<p>Subtask 1 (49%): 1 ≤ N ≤ 300, 1 ≤ M ≤ 1000.</p>
+<p>Subtask 2 (51%): 1 ≤ N ≤ 10<sup>5</sup>, 1 ≤ M ≤ 10<sup>6</sup>.</p>
+<p>Subtask 3 (0%): Sample Testcases.</p>
+
+<p>43% of the marks will be awarded for only getting either the minimum or maximum correct.</p>
+
+<h4>Input</h4>
+<pre>
+6 5
+1 2
+2 3
+3 4
+4 1
+3 5
+</pre>
+<h4>Output</h4>
+<pre>
+4 4
+</pre>
+
+<h4>Input</h4>
+<pre>
+3 3
+1 2
+2 1
+2 3
+</pre>
+<h4>Output</h4>
+<pre>
+-1 -1
+</pre>

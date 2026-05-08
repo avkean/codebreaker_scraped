@@ -1,0 +1,52 @@
+<h2>Problem Description</h2>
+<p>
+	Guan has just learnt the four nucleobases in DNA: Adenine, Thymine, Cytosine and Guanine. Wait, GUANine. Guan is incredibly intrigued by this based named GUANine. "Was it named after me?" he thought to himself. "Surely it must be, I am so smart." After countless hours of searching Google for the origins of Guanine, his search turned out futile. There was no results found for "Wu Guanqun's brilliant discovery of new nucleobase Guanine." Devastated, he turns back to his lego DNA play set and starts constructing DNA sequences.
+</p>
+<p>
+	"ATTGCCGATTGACT," Guan made, "hmm, gene for awkwardness."
+</p>
+<p>
+	"GCTAGCTAGCGCGTAT," Guan made another gene sequence, "hmm, gene for being weird."
+</p>
+<p>
+	Guan starts off with an empty DNA string. He can then choose any one of four operations to do:
+	</p><ol>
+<li>"ADD_BACK x": add nucleotide with base x at the back of the DNA sequence,</li>
+<li>"ADD_FRONT x": add nucleotide with base x at the front of the DNA sequence,</li>
+<li>"SNIP_BACK y": cut the DNA between nucleotide y and nucleotide y+1 (0-indexed) and keep the front segment,</li>
+<li>"SNIP_FRONT y": cut the DNA between nucleotide y and nucleotide y+1 (0-indexed) and keep the back segment.</li>
+</ol>
+<p>
+	At any point in time, Guan can also have a "QUERY z" operation, which requires you to output the z-th nucleobase from the front. (0-indexed)
+</p>
+<p>
+	Guan can conduct up to <i>N</i> operations and queries in total. Each query/operation will be in the form "&lt;command&gt; &lt;parameter&gt;". Output only in a "QUERY" operation.
+</p>
+<h2>Subtasks</h2>
+Subtask 1 (11%): 1 ≤ N ≤ 100. There will only be ADD_BACK and QUERY operations.<br/>
+Subtask 2 (13%): 1 ≤ N ≤ 100. There will be no SNIP operations.<br/>
+Subtask 3 (15%): 1 ≤ N ≤ 100.<br/>
+Subtask 4 (20%): 1 ≤ N ≤ 1000.<br/>
+Subtask 5 (41%): 1 ≤ N ≤ 300000.<br/>
+<h2>Input</h2>
+The first line of input will contain one integer, <i>N</i>.<br/>
+The next <i>N</i> lines of input will contain one string and one integer/character, representing the operation.
+
+<h2>Output</h2>
+For each query operation, your program should output one upper-case character representing the nucleobase and a newline.
+
+<h2>Sample Input 1</h2>
+<pre>9
+ADD_BACK C
+ADD_FRONT A
+ADD_BACK T
+ADD_FRONT A
+QUERY 2
+SNIP_FRONT 1
+ADD_FRONT G
+QUERY 0
+QUERY 2</pre>
+<h2>Sample Output 1</h2>
+<pre>C
+G
+T</pre>

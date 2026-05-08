@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> preciseforecast </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=preciseforecast&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=preciseforecast">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/preciseforecast">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> preciseforecast </b> </h3>
+								 <!DOCTYPE html>
+<html>
+    <head>
+        <style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+        <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script type="text/javascript" id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">
+</script>
+    </head>
+<body>
+        <h3> <b>Precise Forecast</b> </h3>
+        <p>
+<br>
+JYY and his Mars expedition team have landed again in the Martian Town, and they intend to impart the knowledge of machine learning to the Martians, thereby improving Martian standards of living. But the Martians have limited intelligence, and have expressed disbelief in the principles of Computer Science. In order to convince the Martians, JYY's expedition found detailed historical records for Mars and trained a predictive model to accurately predict the future lives and deaths of Martians.
+<br><br>
+Currently, there are \(n\) residents in the Martian Town, indexed \(1, 2, \ldots, n\). JYY's machine-learning algorithms have made \(m\) predictions about these residents for \(T\) upcoming moments. Each prediction takes one of the following two forms:
+    <ul>
+        <li>Entanglement: \(0\) \(t\) \(x\) \(y\). If Martian \(x\) is no longer alive at moment \(t\), then in moment \(t + 1\) Martian \(y\) will no longer be alive. (If Martian \(x\) is alive at moment \(t\), this prediction is also considered correct.)</li>
+        <li>Inverted Fate: \(1\) \(t\) \(x\) \(y\). At moment \(t\), if Martian \(x\) is alive then Martian \(y\) is not alive. (If Martian \(x\) is not alive at moment \(t\), this prediction is also considered correct.)</li>
+    </ul>
+As explained, these predictions work on a set of discrete moments. If a Martian is alive in moment \(t\) but not in moment \(t + 1\), it is assumed that an event occurred between moments \(t\) and \(t + 1\) leading to their death.
+<br><br>
+Although JYY was very confident in this model he constructed with the power of Big Data, the Martians were shocked to see these predictions and decried Computer Science as a terrible cult set to destroy their ways of life.
+In order to appease the Martians, JYY intends to deduce some more palatable facts based on these predictions.
+<br><br>
+JYY now assumes that all predictions made by the model are correct. On this basis, JYY hopes to determine: For each town resident \(k\), how many other residents can \(k\) possibly live through all \(T + 1\) moments with? In other words, for every Martian \(k\), JYY wants to count
+<br>
+\(\sum_{1 \leq i \leq n, i \neq k}{Live(k, i)}\)
+<br>
+where \(Live(i, j) = 1\) if there exists at least one scenario in which Martians \(i\) and \(j\) are alive in all \(T + 1\) moments, and \(Live(i, j) = 0\) otherwise.
+<br><br>
+Keep in mind that Martians cannot be resurrected, and a Martian may be deceased at moment \(1\). Finally, note that \(Live\) is calculated independently for each pair of Martians, so \(Live(x, y) = Live(y, z) = 1\) does not necessarily imply \(Live(x, z) = 1\).
+</p>
+        <h3> <b> Input format</b> </h3>
+        <p>
+The first line of input consists of three integers \(T\), \(n\) and \(m\).
+<br><br>
+\(m\) lines of input follow. Each line contains four integers representing a prediction, and will take one of the two described forms:
+    <ul>
+        <li>\(0\) \(t\) \(x\) \(y\)</li>
+        <li>\(1\) \(t\) \(x\) \(y\)</li>
+    </ul>
+        </p>
+        <h3> <b> Output format</b> </h3>
+        <p>
+            Output a single line containing \(n\) integers. The \(i^{th}\) integer shall be the count of other Martians that may be alive alongside the \(i^{th}\) Martian over all \(T + 1\) moments.
+        </p>
+        <h3> <b> Limits</b> </h3>
+        \(1 \leq t \leq T \leq 10^6\).
+        <br>
+        \(1 \leq x, y \leq n \leq 50000\).
+        <br>
+        \(1 \leq m \leq 100000\).
+        <Table style="border-collapse: collapse;">
+            <tr>
+                <th>
+                    Subtask #
+                </th>
+                <th>
+                    Score
+                </th>
+                <th>
+                    Constraints
+                </th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>10</td>
+                <td>\(T \leq 2\)<br>\(n \leq 10\)<br>\(m \leq 10\)</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>20</td>
+                <td>\(T \leq 100\)<br>\(n \leq 100\)<br>\(m \leq 200\)</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>10</td>
+                <td>\(n \leq 3000\)<br>\(m \leq 6000\)</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>20</td>
+                <td>\(T \leq 40000\)<br>\(n \leq 10000\)<br>\(m \leq 20000\)</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>10</td>
+                <td>\(n \leq 30000\)<br>\(m \leq 60000\)</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>10</td>
+                <td>\(n \leq 40000\)<br>\(m \leq 80000\)</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>20</td>
+                <td>No additional constraints</td>
+            </tr>
+        </Table>
+<br>
+        <h3> <b> Samples</b> </h3>
+        <Table style="border:none;text-align:left;">
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Input 1</b>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <b>Sample Output 1</b>
+                </td>
+            </tr>
+            <tr style="border:none;text-align:left;">
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>3 3 2<br>
+                    0 2 1 3<br>
+                    1 1 2 3</code>
+                </td>
+                <td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+                    <code>2<br>1<br>1</code>
+                </td>
+            </tr>
+        </Table><script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+<p>
+If Martian 2 lives to moment \(T + 1\), then he must have been alive at moment 1 and by the second prediction Martian 3 must be deceased by then. Hence, Martians 2 and 3 cannot both remain alive til moment \(T + 1\), and thus \(Live(2, 3) = 0\).
+<br><br>
+There are no predictions precluding any other pairs of Martians from both living to moment \(T + 1\), so \(Live(1, 2) = Live(1, 3) = 1\).
+</p>
+
+
+</html> 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'preciseforecast' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'preciseforecast' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'preciseforecast' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 3 Seconds <br>
+							<b> Memory Limit: </b> 1024MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 3 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								LOJ #3101
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">10</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">10</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">4</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">5</td>
+									<td class="text-center">10</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">6</td>
+									<td class="text-center">10</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">7</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	</body>
+</html>

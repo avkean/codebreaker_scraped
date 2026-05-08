@@ -1,0 +1,83 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<title>USACO</title>
+<script src="https://d3js.org/d3.v3.min.js"></script>
+<meta content="0" http-equiv="EXPIRES"/>
+<meta content="NO-CACHE" http-equiv="CACHE-CONTROL"/>
+<meta content="NO-CACHE" http-equiv="PRAGMA"/>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    "HTML-CSS": {
+	scale: 85,
+	preferredFont: "STIX"
+    },
+  tex2jax: {
+    inlineMath: [['$','$'],['\\(','\\)']],
+    processEscapes: true,
+    skipTags: ['pre'],
+    processClass: "mathjax",
+    ignoreClass: "no-mathjax"
+  }
+});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
+<span class="mathjax" id="probtext-text">As usual, Bessie the cow is causing trouble in Farmer John's barn. FJ has $N$
+($1\leq N \leq 5000$) stacks of haybales. For each $i\in [1,N]$, the $i$th stack
+has $h_i$ ($1\le h_i\le 10^9$) haybales. Bessie does not want any haybales to
+fall, so the only operation she can perform is as follows:
+
+<p></p><ul><li>If two adjacent stacks' heights differ by exactly one, she can move the top
+haybale of the taller stack to the shorter stack.
+</li></ul>
+<p>How many configurations are obtainable after performing the above operation
+finitely many times, modulo $10^9+7$? Two configurations are considered the same
+if, for all $i$, the $i$th stack has the same number of haybales in both.
+
+</p><p></p><div class="prob-in-spec"><h4>INPUT FORMAT (input arrives from the terminal / stdin):</h4>
+The first line contains $T$ ($1\le T\le 10$), the number of independent test
+cases, all of which must be solved to solve one input correctly.
+
+<p>Each test case consists of $N$, and then a sequence of $N$ heights. It is
+guaranteed that the sum of $N$ over all test cases does not exceed $5000$.
+</p></div>
+<p></p><div class="prob-out-spec"><h4>OUTPUT FORMAT (print output to the terminal / stdout):</h4>
+Please output $T$ lines, one for each test case.
+</div>
+<p></p><h4>SAMPLE INPUT:</h4><pre class="in">
+7
+4
+2 2 2 3
+4
+3 3 1 2
+4
+5 3 4 2
+6
+3 3 1 1 2 2
+6
+1 3 3 4 1 2
+6
+4 1 2 3 5 4
+10
+1 5 6 6 6 4 2 3 2 5
+</pre><h4>SAMPLE OUTPUT:</h4> <pre class="out">
+4
+4
+5
+15
+9
+8
+19
+</pre>
+<p>For the first test case, the four possible configurations are:
+
+</p><p></p><div class="math">$$(2,2,2,3), (2,2,3,2), (2,3,2,2), (3,2,2,2).$$</div>
+<p>For the second test case, the four possible configurations are:
+
+</p><p></p><div class="math">$$(2,3,3,1),(3,2,3,1),(3,3,2,1), (3,3,1,2).$$</div>
+<p></p><div class="prob-section"><h4>SCORING:</h4>
+<p></p><ul><li>Subtask 1 (14 Points): $N\le 10$.</li><li>Subtask 2 (4 Points): $1\le h_i\le 3$ for all $i$.</li><li>Subtask 3 (14 Points): $|h_i-i|\le 1$ for all $i$.</li><li>Subtask 4 (14 Points): $1\le h_i\le 4$ for all $i$ and $N\le 100$.</li><li>Subtask 5 (14 Points): $N\le 100$.</li><li>Subtask 6 (19 Points): $N\le 1000$.</li><li>Subtask 7 (21 Points): no additional constraints.</li></ul>
+<p></p></div>
+<p>
+</p><p>Problem credits: Daniel Zhang
+</p></span>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

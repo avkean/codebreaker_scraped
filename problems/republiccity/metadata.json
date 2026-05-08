@@ -1,0 +1,92 @@
+{
+  "slug": "republiccity",
+  "title": "Republic City",
+  "source_text": "RI Nov Sel 2020 ( JustAWallaby )",
+  "source_contest_link": "rinov2020",
+  "authors": [
+    "JustAWallaby"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.5,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    5,
+    15,
+    20,
+    20,
+    20,
+    20,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1iolg5bn8BRrYLHCRRby7Eh_D1czv4UAArtr-AR2G03A/edit?usp=sharing"
+  ],
+  "no_acs": 32,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "2",
+    "3-12",
+    "13-25",
+    "26-37",
+    "3-12,38-52,61-62",
+    "1-60",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 62 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:07:40Z",
+  "troll_flags": []
+}

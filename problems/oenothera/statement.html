@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+While some people enjoy spending their time solving programming contests, Dina prefers taking beautiful pictures. As soon as Byteland Botanical Garden announced the Summer Oenothera Exhibition she decided to test her new camera there.
+<br/><br/>
+The exhibition consists of \(l=10^{100}\) Oenothera species arranged in a row and consecutively numbered with integers from \(0\) to \(l − 1\). The camera lens is able to take photos with \(w\) species in it, i.e. Dina can take a photo containing flowers with indices from \(x\) to \(x + w − 1\) for some integer \(x\) between \(0\) and \(l − w\). We will denote such a photo as \([x, x + w − 1]\).
+<br/><br/>
+She has taken \(n\) photos, the \(i^{th}\) of which (in chronological order) is \([x_i, x_i + w − 1]\) in our notation. She decided to build a time-lapse video from these photos once she discovered that Oenothera blossoms open in the evening.
+<br/><br/>
+Dina takes each photo and truncates it, leaving its segment containing exactly \(k\) flowers, then she composes a video of these photos keeping their original order and voilà, a beautiful artwork has been created!
+<br/><br/>
+A scene is a contiguous sequence of photos such that the set of flowers on them is the same. The change between two scenes is called a cut. For example, suppose the first photo contains flowers \([1, 5]\), the second photo contains flowers \([3, 7]\) and the third photo contains flowers \([8, 12]\). If \(k = 3\), then Dina can truncate the first and the second photo into \([3, 5]\), and the third photo into \([9, 11]\). First two photos then form a scene, third photo also forms a scene and the transition between these two scenes which happens between the second and the third photos is a cut. If \(k = 4\), then each of the transitions between photos has to be a cut.
+<br/><br/>
+Dina wants the number of cuts to be as small as possible. Please help her! Calculate the minimum possible number of cuts for different values of \(k\).
+</p>
+
+<p>
+The first line contains three positive integers \(n\), \(w\), \(q\) — the number of taken photos, the number of flowers on a single photo and the number of queries.
+<br/>
+Next line contains \(n\) non-negative integers \(x_i\) — the indices of the leftmost flowers on each of the photos.
+<br/>
+Next line contains \(q\) positive integers \(k_i\) — the values of \(k\) for which you have to solve the problem.
+<br/>
+It's guaranteed that all \(k_i\) are distinct.
+        </p>
+
+<p>
+Print \(q\) integers — for each width of truncated photos \(k_i\), the minimum number of cuts that is possible.
+        </p>
+
+        \(1 \leq n, q \leq 10^5\).
+<br/>
+        \(1 \leq k_i \leq w \leq 10^9\).
+<br/>
+        \(0 \leq x_i \leq 10^9\).
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>18</td>
+<td>\(n, q \leq 3000\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>36</td>
+<td>\(n, q \leq 60000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>46</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3 6 5<br/>
+2 4 0<br/>
+1 2 3 4 5</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>0<br/>0<br/>1<br/>1<br/>2</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>6 4 3<br/>
+1 2 3 4 3 2<br/>
+1 2 3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>0<br/>1<br/>2</code>
+</td>
+</tr>
+</table>

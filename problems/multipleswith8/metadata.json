@@ -1,0 +1,91 @@
+{
+  "slug": "multipleswith8",
+  "title": "Multiples with 8",
+  "source_text": "child problemsetter  ( bribritt )",
+  "source_contest_link": null,
+  "authors": [
+    "bribritt"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 0.88,
+  "memory_limit_mb": 888,
+  "subtask_scores": [
+    8,
+    8,
+    18,
+    38,
+    28,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1srRz76omJ8wttspaQ7-TXANlMZQWXH4MEnahaNC0ZTo/edit#slide=id.p"
+  ],
+  "no_acs": 26,
+  "tags": [
+    "Meet in the Middle",
+    "Square Root Decomposition"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-8",
+    "6,9-15",
+    "1-9,14-36,85",
+    "1-7,9,14-20,22-56,85-87",
+    "1-88",
+    "1,2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 88 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:58:35Z",
+  "troll_flags": []
+}

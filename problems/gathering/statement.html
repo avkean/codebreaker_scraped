@@ -1,0 +1,27 @@
+<p>Cows have assembled from around the world for a massive gathering. There are <var>N</var> cows, and <var>N-1</var> pairs of cows who are friends with each other. Every cow knows
+every other cow through some chain of friendships.</p>
+<p>They had great fun, but the time has come for them to leave, one by one. They want to leave in some order such that as long as there are still at least two cows left, every remaining cow has a remaining friend. Furthermore, due to issues with luggage storage, there are <var>M</var> pairs of cows <var>(a<sub>i</sub>, b<sub>i</sub>) such that cow <var>a<sub>i</sub></var> must leave before cow <var>b<sub>i</sub></var>. Note that the cows <var>a<sub>i</sub></var> and <var>b<sub>i</sub></var> may or may not be friends.</var></p>
+<p>Help the cows figure out, for each cow, whether she could be the last cow to leave. It may be that there is no way for the cows to leave satisfying the above constraints.</p>
+<h4>INPUT FORMAT:</h4>
+<p>Line <var>1</var> contains two space-separated integers <var>N</var> and <var>M</var>.</p>
+<p>Lines <var>2 ≤ i ≤ N</var> each contain two integers <var>x<sub>i</sub></var> and <var>y<sub>i</sub></var> with <var>1 ≤ x<sub>i</sub>, y<sub>i</sub> ≤ N</var> and <var>x<sub>i</sub>  y<sub>i</sub></var> indicating that cows <var>x<sub>i</sub></var> and <var>y<sub>i</sub></var> are friends.</p>
+<p>Lines <var>N+1 ≤ i ≤ N+M</var> each contain two integers <var>a<sub>i</sub></var> and <var>b<sub>i</sub></var> with <var>1 ≤ a<sub>i</sub>, b<sub>i</sub> ≤ N</var> and <var>a<sub>i</sub> ≠ b<sub>i</sub></var> indicating that cow <var>a<sub>i</sub></var> must leave the gathering before cow <var>b<sub>i</sub></var>.</p>
+<p>It is guaranteed that <var>1 ≤ N, M ≤ 10<sup>5</sup></var>. In test cases worth <var>20\%</var> of the points, it is further guaranteed that <var>N, M ≤ 3000</var>.</p>
+<h4>OUTPUT FORMAT (file gathering.out):</h4>
+<p>The output should consist of <var>N</var> lines, with one integer <var>d<sub>i</sub></var> on each line such that <var>d<sub>i</sub> = 1</var> if cow <var>i</var> could be the last to leave, and <var>d<sub>i</sub> = 0</var> otherwise.</p>
+<h4>SAMPLE INPUT:</h4>
+<pre>5 1
+1 2
+2 3
+3 4
+4 5
+2 4
+</pre>
+<h4>SAMPLE OUTPUT:</h4>
+<pre>0
+0
+1
+1
+1
+</pre>
+<p>Problem credits: Dhruv Rohatgi</p>

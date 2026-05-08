@@ -1,0 +1,92 @@
+{
+  "slug": "persistentlists",
+  "title": "Persistent Lists",
+  "source_text": "Educational Round 6 ( oolimry )",
+  "source_contest_link": "edu6B",
+  "authors": [
+    "oolimry"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    5,
+    15,
+    25,
+    20,
+    35,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1o2N8XGab5dg03RV_LqbrTY0wUDFs-xMiXP7BQxPAINM/edit#slide=id.ge7e6c0ed07_0_110"
+  ],
+  "no_acs": 5,
+  "tags": [
+    "Binary Search",
+    "Data Structures",
+    "Square Root Decomposition"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-5",
+    "1-10",
+    "11-15,31-35",
+    "1-25,31-35",
+    "1-35",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 35 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:02:39Z",
+  "troll_flags": []
+}

@@ -1,0 +1,39 @@
+{
+  "sub_id": 881707,
+  "slug": "artclass",
+  "username": "nguyendinhanh1508",
+  "submission_time_sgt": "2026-04-26 04:25:50",
+  "score": 100,
+  "language": "cpp",
+  "code_branch": "privileged",
+  "is_two_file": false,
+  "verdict_tree": {
+    "score": 100,
+    "max_time": 0.39,
+    "max_memory": 4.2,
+    "compile_error": false,
+    "compile_error_message": null,
+    "subtasks": [
+      {
+        "index": 0,
+        "score": 100,
+        "max_score": 100,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.39s 4MB"
+          }
+        ]
+      }
+    ]
+  },
+  "scraped_at": "2026-05-08T00:32:14Z"
+}

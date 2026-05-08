@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/tiktok"> tiktok </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/JoshJuice"> JoshJuice </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2026-02-01 17:50:01 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.34 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>1.7 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+typedef long long ll;
+typedef long double ld;
+#define ppf pop_front
+#define ppb pop_back
+#define pf push_front
+#define pb push_back
+#define fr first
+#define sc second
+#define mnto(x,y) x = min(x, (__typeof__(x))y)
+#define mxto(x,y) x = max(x, (__typeof__(x))y)
+#define setval(arr, x) memset(arr, x, sizeof(arr))
+
+const ll INF = (ll)4e18;
+
+inline int pos_r(int pos, int n) {
+  if (pos == n) return 0;
+  return pos % n;
+}
+
+inline ll cyc_dist(ll L, ll u, ll v) {
+  ll d1 = (v - u) % L; if (d1 &lt; 0) d1 += L;
+  ll d2 = L - d1;
+  return d1 &lt; d2 ? d1 : d2;
+}
+
+int main() {
+  ios_base::sync_with_stdio(0); cin.tie(0); cout.tie(0);
+  int tc;
+  cin &gt;&gt; tc;
+  ll total_answer = 0;
+  for (int case_id = 1; case_id &lt;= tc; ++case_id) {
+    int n, m;
+    cin &gt;&gt; n &gt;&gt; m;
+    vector&lt;int&gt; a(m);
+    for (int i = 0; i &lt; m; ++i) cin &gt;&gt; a[i];
+    if (m == 0) continue;
+    ll L = 1ll * n * n;
+    int prev_r = -1;
+    vector&lt;ll&gt; prev_min_dp;
+    prev_min_dp.resize(n);
+    bool prev_has_extra = 0;
+    ll prev_extra_u = 0, prev_extra_dp = INF;
+    {
+      int r = pos_r(a[0], n);
+      for (int t = 0; t &lt; n; ++t) {
+        ll u = r + 1ll * t * n;
+        prev_min_dp[t] = cyc_dist(L, 0, u);
+      }
+      ll hour_u = (1ll * r * n) % L;
+      bool coincide = 0;
+      for (int t = 0; t &lt; n; ++t) if (prev_min_dp[t] == cyc_dist(L, 0, r + 1ll*t*n) &amp;&amp; (r + 1ll * t * n) % L == hour_u) { coincide = 1; break; }
+      if (!coincide) {
+        prev_has_extra = 1;
+        prev_extra_u = hour_u;
+        prev_extra_dp = cyc_dist(L, 0, hour_u);
+      } else prev_has_extra = 0;
+      prev_r = r;
+    }
+    for (int i = 1; i &lt; m; ++i) {
+      int rc = pos_r(a[i], n);
+      vector&lt;ll&gt; prefA(n), sufB(n), prefE(n), sufD(n);
+      for (int t = 0; t &lt; n; ++t) {
+        ll u = prev_r + 1ll * t * n;
+        ll valA = prev_min_dp[t] - u;
+        ll valE = prev_min_dp[t] + u + L;
+        if (t == 0) {
+          prefA[t] = valA;
+          prefE[t] = valE;
+        } else {
+          prefA[t] = min(prefA[t-1], valA);
+          prefE[t] = min(prefE[t-1], valE);
+        }
+      }
+      for (int t = n-1; t &gt;= 0; --t) {
+        ll u = prev_r + 1ll * t * n;
+        ll valB = prev_min_dp[t] - u + L;
+        ll valD = prev_min_dp[t] + u;
+        if (t == n-1) {
+          sufB[t] = valB;
+          sufD[t] = valD;
+        } else {
+          sufB[t] = min(sufB[t+1], valB);
+          sufD[t] = min(sufD[t+1], valD);
+        }
+      }
+      vector&lt;ll&gt; cur_min_dp(n, INF);
+      for (int s = 0; s &lt; n; ++s) {
+        ll v = rc + 1ll * s * n;
+        ll t0 = v - prev_r;
+        int k;
+        if (t0 &gt;= 0) k = (int)(t0 / n);
+        else k = -1;
+        ll candF = INF;
+        if (k &gt;= 0) mnto(candF, v + prefA[k]);
+        if (k+1 &lt;= n-1) mnto(candF, v + sufB[k+1]);
+        int idx;
+        if (t0 &gt;= 0) idx = (int)((t0 + n - 1) / n);
+        else idx = 0;
+        ll candB = INF;
+        if (idx &lt;= n-1) mnto(candB, sufD[idx] - v);
+        if (idx &gt;= 1) mnto(candB, prefE[idx-1] - v);
+        cur_min_dp[s] = min(candB, candF);
+      }
+      if (prev_has_extra) {
+        for (int s = 0; s &lt; n; ++s) {
+          ll v = rc + 1ll * s * n;
+          ll cand = prev_extra_dp + cyc_dist(L, prev_extra_u, v);
+          mnto(cur_min_dp[s], cand);
+        }
+      }
+      ll cur_hour_u = (1ll * rc * n) % L;
+      bool cur_has_extra = 1;
+      ll cur_extra_dp = INF;
+      {
+        ll v = cur_hour_u;
+        ll t0 = v - prev_r;
+        int k = (t0 &gt;= 0 ? (int)(t0 / n) : -1);
+        ll candF = INF;
+        if (k &gt;= 0) mnto(candF, v + prefA[k]);
+        if (k+1 &lt;= n-1) mnto(candF, v + sufB[k+1]);
+        int idx = (t0 &gt;= 0 ? (int)((t0 + n - 1) / n) : 0);
+        ll candB = INF;
+        if (idx &lt;= n-1) mnto(candB, sufD[idx] - v);
+        if (idx &gt;= 1) mnto(candB, prefE[idx-1] - v);
+        cur_extra_dp = min(candF, candB);
+      }
+      if (prev_has_extra) {
+        ll cand = prev_extra_dp + cyc_dist(L, prev_extra_u, cur_hour_u);
+        mnto(cur_extra_dp, cand);
+      }
+      bool coincide = 0;
+      if ((cur_hour_u - rc) % n == 0) {
+        ll sidx = (cur_hour_u - rc) / n;
+        if (sidx &gt;= 0 &amp;&amp; sidx &lt; n) {
+          mnto(cur_min_dp[sidx], cur_extra_dp);
+          cur_has_extra = 0;
+        }
+      }
+      prev_r = rc;
+      prev_min_dp.swap(cur_min_dp);
+      prev_has_extra = cur_has_extra;
+      prev_extra_u = cur_hour_u;
+      prev_extra_dp = cur_extra_dp;
+    }
+    ll ans = INF;
+    for (int t = 0; t &lt; n; ++t) mnto(ans, prev_min_dp[t]);
+    if (prev_has_extra) mnto(ans, prev_extra_dp);
+    total_answer += ans * case_id;
+  }
+  cout &lt;&lt; total_answer;
+}</textarea> 
+							<p id="codestorage" hidden>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+typedef long long ll;
+typedef long double ld;
+#define ppf pop_front
+#define ppb pop_back
+#define pf push_front
+#define pb push_back
+#define fr first
+#define sc second
+#define mnto(x,y) x = min(x, (__typeof__(x))y)
+#define mxto(x,y) x = max(x, (__typeof__(x))y)
+#define setval(arr, x) memset(arr, x, sizeof(arr))
+
+const ll INF = (ll)4e18;
+
+inline int pos_r(int pos, int n) {
+  if (pos == n) return 0;
+  return pos % n;
+}
+
+inline ll cyc_dist(ll L, ll u, ll v) {
+  ll d1 = (v - u) % L; if (d1 &lt; 0) d1 += L;
+  ll d2 = L - d1;
+  return d1 &lt; d2 ? d1 : d2;
+}
+
+int main() {
+  ios_base::sync_with_stdio(0); cin.tie(0); cout.tie(0);
+  int tc;
+  cin &gt;&gt; tc;
+  ll total_answer = 0;
+  for (int case_id = 1; case_id &lt;= tc; ++case_id) {
+    int n, m;
+    cin &gt;&gt; n &gt;&gt; m;
+    vector&lt;int&gt; a(m);
+    for (int i = 0; i &lt; m; ++i) cin &gt;&gt; a[i];
+    if (m == 0) continue;
+    ll L = 1ll * n * n;
+    int prev_r = -1;
+    vector&lt;ll&gt; prev_min_dp;
+    prev_min_dp.resize(n);
+    bool prev_has_extra = 0;
+    ll prev_extra_u = 0, prev_extra_dp = INF;
+    {
+      int r = pos_r(a[0], n);
+      for (int t = 0; t &lt; n; ++t) {
+        ll u = r + 1ll * t * n;
+        prev_min_dp[t] = cyc_dist(L, 0, u);
+      }
+      ll hour_u = (1ll * r * n) % L;
+      bool coincide = 0;
+      for (int t = 0; t &lt; n; ++t) if (prev_min_dp[t] == cyc_dist(L, 0, r + 1ll*t*n) &amp;&amp; (r + 1ll * t * n) % L == hour_u) { coincide = 1; break; }
+      if (!coincide) {
+        prev_has_extra = 1;
+        prev_extra_u = hour_u;
+        prev_extra_dp = cyc_dist(L, 0, hour_u);
+      } else prev_has_extra = 0;
+      prev_r = r;
+    }
+    for (int i = 1; i &lt; m; ++i) {
+      int rc = pos_r(a[i], n);
+      vector&lt;ll&gt; prefA(n), sufB(n), prefE(n), sufD(n);
+      for (int t = 0; t &lt; n; ++t) {
+        ll u = prev_r + 1ll * t * n;
+        ll valA = prev_min_dp[t] - u;
+        ll valE = prev_min_dp[t] + u + L;
+        if (t == 0) {
+          prefA[t] = valA;
+          prefE[t] = valE;
+        } else {
+          prefA[t] = min(prefA[t-1], valA);
+          prefE[t] = min(prefE[t-1], valE);
+        }
+      }
+      for (int t = n-1; t &gt;= 0; --t) {
+        ll u = prev_r + 1ll * t * n;
+        ll valB = prev_min_dp[t] - u + L;
+        ll valD = prev_min_dp[t] + u;
+        if (t == n-1) {
+          sufB[t] = valB;
+          sufD[t] = valD;
+        } else {
+          sufB[t] = min(sufB[t+1], valB);
+          sufD[t] = min(sufD[t+1], valD);
+        }
+      }
+      vector&lt;ll&gt; cur_min_dp(n, INF);
+      for (int s = 0; s &lt; n; ++s) {
+        ll v = rc + 1ll * s * n;
+        ll t0 = v - prev_r;
+        int k;
+        if (t0 &gt;= 0) k = (int)(t0 / n);
+        else k = -1;
+        ll candF = INF;
+        if (k &gt;= 0) mnto(candF, v + prefA[k]);
+        if (k+1 &lt;= n-1) mnto(candF, v + sufB[k+1]);
+        int idx;
+        if (t0 &gt;= 0) idx = (int)((t0 + n - 1) / n);
+        else idx = 0;
+        ll candB = INF;
+        if (idx &lt;= n-1) mnto(candB, sufD[idx] - v);
+        if (idx &gt;= 1) mnto(candB, prefE[idx-1] - v);
+        cur_min_dp[s] = min(candB, candF);
+      }
+      if (prev_has_extra) {
+        for (int s = 0; s &lt; n; ++s) {
+          ll v = rc + 1ll * s * n;
+          ll cand = prev_extra_dp + cyc_dist(L, prev_extra_u, v);
+          mnto(cur_min_dp[s], cand);
+        }
+      }
+      ll cur_hour_u = (1ll * rc * n) % L;
+      bool cur_has_extra = 1;
+      ll cur_extra_dp = INF;
+      {
+        ll v = cur_hour_u;
+        ll t0 = v - prev_r;
+        int k = (t0 &gt;= 0 ? (int)(t0 / n) : -1);
+        ll candF = INF;
+        if (k &gt;= 0) mnto(candF, v + prefA[k]);
+        if (k+1 &lt;= n-1) mnto(candF, v + sufB[k+1]);
+        int idx = (t0 &gt;= 0 ? (int)((t0 + n - 1) / n) : 0);
+        ll candB = INF;
+        if (idx &lt;= n-1) mnto(candB, sufD[idx] - v);
+        if (idx &gt;= 1) mnto(candB, prefE[idx-1] - v);
+        cur_extra_dp = min(candF, candB);
+      }
+      if (prev_has_extra) {
+        ll cand = prev_extra_dp + cyc_dist(L, prev_extra_u, cur_hour_u);
+        mnto(cur_extra_dp, cand);
+      }
+      bool coincide = 0;
+      if ((cur_hour_u - rc) % n == 0) {
+        ll sidx = (cur_hour_u - rc) / n;
+        if (sidx &gt;= 0 &amp;&amp; sidx &lt; n) {
+          mnto(cur_min_dp[sidx], cur_extra_dp);
+          cur_has_extra = 0;
+        }
+      }
+      prev_r = rc;
+      prev_min_dp.swap(cur_min_dp);
+      prev_has_extra = cur_has_extra;
+      prev_extra_u = cur_hour_u;
+      prev_extra_dp = cur_extra_dp;
+    }
+    ll ans = INF;
+    for (int t = 0; t &lt; n; ++t) mnto(ans, prev_min_dp[t]);
+    if (prev_has_extra) mnto(ans, prev_extra_dp);
+    total_answer += ans * case_id;
+  }
+  cout &lt;&lt; total_answer;
+}</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (27/27) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (27/27) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.03s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask2" >
+							<h6 style="margin: -2px">Subtask 3: (46/46) </h6>
+						</div>
+						
+						<div id="subtask2" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.34s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask3" >
+							<h6 style="margin: -2px">Subtask 4: (0/0) </h6>
+						</div>
+						
+						<div id="subtask3" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

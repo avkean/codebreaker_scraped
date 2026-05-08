@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/network2"> network2 </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/Pan"> Pan </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2024-06-14 22:27:22 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.95 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>119.6 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &lt;bits/stdc++.h&gt;
+#include &lt;ext/pb_ds/assoc_container.hpp&gt;
+#include &lt;ext/pb_ds/tree_policy.hpp&gt;
+#define endl &#39;\n&#39;
+#define f first
+#define s second
+#define pb push_back
+#define mp make_pair
+#define lb lower_bound
+#define ub upper_bound
+#define input(x) scanf(&#34;%lld&#34;, &amp;x);
+#define input2(x, y) scanf(&#34;%lld%lld&#34;, &amp;x, &amp;y);
+#define input3(x, y, z) scanf(&#34;%lld%lld%lld&#34;, &amp;x, &amp;y, &amp;z);
+#define input4(x, y, z, a) scanf(&#34;%lld%lld%lld%lld&#34;, &amp;x, &amp;y, &amp;z, &amp;a);
+#define print(x, y) printf(&#34;%lld%c&#34;, x, y);
+#define show(x) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; endl;
+#define show2(x,y) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; &#34; &#34; &lt;&lt; #y &lt;&lt; &#34; is &#34; &lt;&lt; y &lt;&lt; endl;
+#define show3(x,y,z) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; &#34; &#34; &lt;&lt; #y &lt;&lt; &#34; is &#34; &lt;&lt; y &lt;&lt; &#34; &#34; &lt;&lt; #z &lt;&lt; &#34; is &#34; &lt;&lt; z &lt;&lt; endl;
+#define all(x) x.begin(), x.end()
+#define discretize(x) sort(x.begin(), x.end()); x.erase(unique(x.begin(), x.end()), x.end());
+#define FOR(i, x, n) for (ll i =x; i&lt;=n; ++i) 
+#define RFOR(i, x, n) for (ll i =x; i&gt;=n; --i) 
+using namespace std;
+mt19937_64 rnd(chrono::steady_clock::now().time_since_epoch().count());
+using namespace __gnu_pbds;
+//#define ordered_multiset tree&lt;int, null_type, less_equal&lt;int&gt;, rb_tree_tag, tree_order_statistics_node_update&gt;
+typedef long long ll;
+typedef long double ld;
+typedef pair&lt;ld, ll&gt; pd;
+typedef pair&lt;string, ll&gt; psl;
+typedef pair&lt;ll, ll&gt; pi;
+typedef pair&lt;pi, ll&gt; pii;
+typedef pair&lt;pi, pi&gt; piii;
+#define ordered_set tree&lt;pi, null_type, less&lt;pi&gt;, rb_tree_tag, tree_order_statistics_node_update&gt;
+
+
+ll const MAXN = 80010;
+// Ordered_set in Segment Tree
+
+ll firstdelay[MAXN];
+ll delay[MAXN];
+struct node {
+    ll s, e, m; 
+    ordered_set val;
+    node * l, * r; 
+    node(ll S, ll E) { 
+        s = S, e = E, m = (s + e) / 2;
+		for (ll i=s; i&lt;=e; ++i) val.insert(mp(delay[i], i));
+        if (s != e) { 
+            l = new node(s, m); 
+            r = new node(m + 1, e); 
+        }
+    }
+    void update(ll X, ll V) { 
+		val.erase(val.find(mp(delay[X], X)));
+		val.insert(mp(V, X));
+        if (s !=e)
+		{
+            if (X &lt;= m) l -&gt; update(X, V); 
+            else r -&gt; update(X, V); 
+		}
+    }
+    ll query(ll S, ll E, ll V) {
+        if (s == S &amp;&amp; e == E) return (e-s+1) - val.order_of_key(mp(V, -1LL));
+        else if (E &lt;= m) return l -&gt; query(S, E, V);
+        else if (S &gt;= m + 1) return r -&gt; query(S, E, V);
+        else return l -&gt; query(S,m, V) + r -&gt; query(m + 1, E, V);
+    }
+}* root;
+
+
+
+// Tree with HLD
+ll hld_label = -1;
+vector&lt;ll&gt; adj[MAXN];
+ll depth[MAXN], siz[MAXN], heavyp[MAXN], parent[MAXN], in[MAXN], out[MAXN];
+void dfs_size(ll p, ll node) // hld pre-order + subtree size
+{
+	if (adj[node].size()&gt;=2 &amp;&amp; adj[node][0]==p) swap(adj[node][0], adj[node][1]);
+	siz[node]=1;
+	for (ll&amp; u: adj[node])
+	{
+		if (u==p) continue;
+		depth[u] = depth[node]+1;
+		parent[u] = node;
+		dfs_size(node, u);
+		siz[node] += siz[u];
+		if (siz[u]&gt;siz[adj[node][0]]) swap(adj[node][0], u); // order heavy edge together
+	}
+}
+// heavyp = next ancester with conseutive path (as in sgtree) to current node
+void dfs_hld(ll p, ll node) 
+{
+	hld_label++;
+	in[node] = hld_label;
+	for (ll&amp; u: adj[node])
+	{
+		if (u==p) continue;
+		if (u==adj[node][0]) heavyp[u] = heavyp[node]; // trace the topmost vertice in the path
+		else heavyp[u] = u; // for light vertice, this is simply itself
+		dfs_hld(node, u);
+	}
+	out[node] = hld_label;
+
+}
+
+ll query_hld(ll a, ll b, ll val)
+{
+	ll ret = 0;
+	while (heavyp[a]!=heavyp[b]) 
+	{
+		if (depth[heavyp[a]]&lt;depth[heavyp[b]]) swap(a,b);
+		ret += root-&gt;query(in[heavyp[a]], in[a], val); // do range operation here
+		a = parent[heavyp[a]];
+	}
+	// already reach lca
+	if (in[a]&gt;in[b]) swap(a,b);
+	ret += root-&gt;query(in[a], in[b], val); // 
+	return ret;
+}
+
+int main()
+{
+	ll n, q, a, b , c;
+	input2(n,q);
+	for (ll i=1; i&lt;=n; ++i) input(firstdelay[i]);
+	for (ll i=0; i&lt;n-1; ++i)
+	{
+		ll x, y;
+		input2(x,y);
+		adj[x].pb(y);
+		adj[y].pb(x);
+	}
+	depth[1] = 0;
+	heavyp[1] = 1;
+	dfs_size(-1, 1);
+	dfs_hld(-1, 1);
+	for (ll i=1; i&lt;=n; ++i) delay[in[i]] = firstdelay[i];
+	root = new node(0, n-1);
+	while (q--)
+	{
+		input3(a, b, c);
+		if (a==0)
+		{
+			root-&gt;update(in[b], c);
+			delay[in[b]] = c;
+		}
+		else
+		{
+			ll lo = -1, hi = 1e8 + 1;
+			while (lo!=hi)
+			{
+				ll mid = (lo+hi+1)/2;
+				if (query_hld(b, c, mid) &gt;= a) lo = mid;
+				else hi = mid-1;
+			}
+			if (lo==-1) printf(&#34;invalid request!\n&#34;);
+			else print(lo, &#39;\n&#39;);
+		}
+	}
+	return 0;
+}
+
+</textarea> 
+							<p id="codestorage" hidden>#include &lt;bits/stdc++.h&gt;
+#include &lt;ext/pb_ds/assoc_container.hpp&gt;
+#include &lt;ext/pb_ds/tree_policy.hpp&gt;
+#define endl &#39;\n&#39;
+#define f first
+#define s second
+#define pb push_back
+#define mp make_pair
+#define lb lower_bound
+#define ub upper_bound
+#define input(x) scanf(&#34;%lld&#34;, &amp;x);
+#define input2(x, y) scanf(&#34;%lld%lld&#34;, &amp;x, &amp;y);
+#define input3(x, y, z) scanf(&#34;%lld%lld%lld&#34;, &amp;x, &amp;y, &amp;z);
+#define input4(x, y, z, a) scanf(&#34;%lld%lld%lld%lld&#34;, &amp;x, &amp;y, &amp;z, &amp;a);
+#define print(x, y) printf(&#34;%lld%c&#34;, x, y);
+#define show(x) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; endl;
+#define show2(x,y) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; &#34; &#34; &lt;&lt; #y &lt;&lt; &#34; is &#34; &lt;&lt; y &lt;&lt; endl;
+#define show3(x,y,z) cerr &lt;&lt; #x &lt;&lt; &#34; is &#34; &lt;&lt; x &lt;&lt; &#34; &#34; &lt;&lt; #y &lt;&lt; &#34; is &#34; &lt;&lt; y &lt;&lt; &#34; &#34; &lt;&lt; #z &lt;&lt; &#34; is &#34; &lt;&lt; z &lt;&lt; endl;
+#define all(x) x.begin(), x.end()
+#define discretize(x) sort(x.begin(), x.end()); x.erase(unique(x.begin(), x.end()), x.end());
+#define FOR(i, x, n) for (ll i =x; i&lt;=n; ++i) 
+#define RFOR(i, x, n) for (ll i =x; i&gt;=n; --i) 
+using namespace std;
+mt19937_64 rnd(chrono::steady_clock::now().time_since_epoch().count());
+using namespace __gnu_pbds;
+//#define ordered_multiset tree&lt;int, null_type, less_equal&lt;int&gt;, rb_tree_tag, tree_order_statistics_node_update&gt;
+typedef long long ll;
+typedef long double ld;
+typedef pair&lt;ld, ll&gt; pd;
+typedef pair&lt;string, ll&gt; psl;
+typedef pair&lt;ll, ll&gt; pi;
+typedef pair&lt;pi, ll&gt; pii;
+typedef pair&lt;pi, pi&gt; piii;
+#define ordered_set tree&lt;pi, null_type, less&lt;pi&gt;, rb_tree_tag, tree_order_statistics_node_update&gt;
+
+
+ll const MAXN = 80010;
+// Ordered_set in Segment Tree
+
+ll firstdelay[MAXN];
+ll delay[MAXN];
+struct node {
+    ll s, e, m; 
+    ordered_set val;
+    node * l, * r; 
+    node(ll S, ll E) { 
+        s = S, e = E, m = (s + e) / 2;
+		for (ll i=s; i&lt;=e; ++i) val.insert(mp(delay[i], i));
+        if (s != e) { 
+            l = new node(s, m); 
+            r = new node(m + 1, e); 
+        }
+    }
+    void update(ll X, ll V) { 
+		val.erase(val.find(mp(delay[X], X)));
+		val.insert(mp(V, X));
+        if (s !=e)
+		{
+            if (X &lt;= m) l -&gt; update(X, V); 
+            else r -&gt; update(X, V); 
+		}
+    }
+    ll query(ll S, ll E, ll V) {
+        if (s == S &amp;&amp; e == E) return (e-s+1) - val.order_of_key(mp(V, -1LL));
+        else if (E &lt;= m) return l -&gt; query(S, E, V);
+        else if (S &gt;= m + 1) return r -&gt; query(S, E, V);
+        else return l -&gt; query(S,m, V) + r -&gt; query(m + 1, E, V);
+    }
+}* root;
+
+
+
+// Tree with HLD
+ll hld_label = -1;
+vector&lt;ll&gt; adj[MAXN];
+ll depth[MAXN], siz[MAXN], heavyp[MAXN], parent[MAXN], in[MAXN], out[MAXN];
+void dfs_size(ll p, ll node) // hld pre-order + subtree size
+{
+	if (adj[node].size()&gt;=2 &amp;&amp; adj[node][0]==p) swap(adj[node][0], adj[node][1]);
+	siz[node]=1;
+	for (ll&amp; u: adj[node])
+	{
+		if (u==p) continue;
+		depth[u] = depth[node]+1;
+		parent[u] = node;
+		dfs_size(node, u);
+		siz[node] += siz[u];
+		if (siz[u]&gt;siz[adj[node][0]]) swap(adj[node][0], u); // order heavy edge together
+	}
+}
+// heavyp = next ancester with conseutive path (as in sgtree) to current node
+void dfs_hld(ll p, ll node) 
+{
+	hld_label++;
+	in[node] = hld_label;
+	for (ll&amp; u: adj[node])
+	{
+		if (u==p) continue;
+		if (u==adj[node][0]) heavyp[u] = heavyp[node]; // trace the topmost vertice in the path
+		else heavyp[u] = u; // for light vertice, this is simply itself
+		dfs_hld(node, u);
+	}
+	out[node] = hld_label;
+
+}
+
+ll query_hld(ll a, ll b, ll val)
+{
+	ll ret = 0;
+	while (heavyp[a]!=heavyp[b]) 
+	{
+		if (depth[heavyp[a]]&lt;depth[heavyp[b]]) swap(a,b);
+		ret += root-&gt;query(in[heavyp[a]], in[a], val); // do range operation here
+		a = parent[heavyp[a]];
+	}
+	// already reach lca
+	if (in[a]&gt;in[b]) swap(a,b);
+	ret += root-&gt;query(in[a], in[b], val); // 
+	return ret;
+}
+
+int main()
+{
+	ll n, q, a, b , c;
+	input2(n,q);
+	for (ll i=1; i&lt;=n; ++i) input(firstdelay[i]);
+	for (ll i=0; i&lt;n-1; ++i)
+	{
+		ll x, y;
+		input2(x,y);
+		adj[x].pb(y);
+		adj[y].pb(x);
+	}
+	depth[1] = 0;
+	heavyp[1] = 1;
+	dfs_size(-1, 1);
+	dfs_hld(-1, 1);
+	for (ll i=1; i&lt;=n; ++i) delay[in[i]] = firstdelay[i];
+	root = new node(0, n-1);
+	while (q--)
+	{
+		input3(a, b, c);
+		if (a==0)
+		{
+			root-&gt;update(in[b], c);
+			delay[in[b]] = c;
+		}
+		else
+		{
+			ll lo = -1, hi = 1e8 + 1;
+			while (lo!=hi)
+			{
+				ll mid = (lo+hi+1)/2;
+				if (query_hld(b, c, mid) &gt;= a) lo = mid;
+				else hi = mid-1;
+			}
+			if (lo==-1) printf(&#34;invalid request!\n&#34;);
+			else print(lo, &#39;\n&#39;);
+		}
+	}
+	return 0;
+}
+
+</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (10/10) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">3MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (40/40) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.61s</td>
+										<td class = "text-center">120MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.92s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.89s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask2" >
+							<h6 style="margin: -2px">Subtask 3: (50/50) </h6>
+						</div>
+						
+						<div id="subtask2" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.94s</td>
+										<td class = "text-center">120MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.61s</td>
+										<td class = "text-center">120MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.92s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.89s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.85s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.83s</td>
+										<td class = "text-center">118MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.93s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.95s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">10</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.72s</td>
+										<td class = "text-center">104MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">11</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">3MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask3" >
+							<h6 style="margin: -2px">Subtask 4: (0/0) </h6>
+						</div>
+						
+						<div id="subtask3" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">3MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

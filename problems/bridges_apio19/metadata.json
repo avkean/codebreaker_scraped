@@ -1,0 +1,91 @@
+{
+  "slug": "bridges_apio19",
+  "title": "Bridges",
+  "source_text": "APIO 2019",
+  "source_contest_link": "apio2019",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.5,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    13,
+    16,
+    17,
+    14,
+    13,
+    27,
+    0
+  ],
+  "editorials": [
+    "https://usaco.guide/problems/apio-2019bridges/solution"
+  ],
+  "no_acs": 19,
+  "tags": [
+    "Graph Theory",
+    "Square Root Decomposition"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-19",
+    "6,20-32,37,46",
+    "6,28,33-44,46",
+    "6,28,37,45-67",
+    "86,6,20-44,36,68-86",
+    "1-111",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 111 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:11:30Z",
+  "troll_flags": []
+}

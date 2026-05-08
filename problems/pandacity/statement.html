@@ -1,0 +1,26 @@
+<h2>Problem Description</h2>
+<p>The population size and land area of Pandacity is growing and a more efficient transport system is needed to travel around the area. Pandacity is split up into <i>N</i> neighbourhoods conveniently labelled 1,2,...,<i>N</i> and the government would like to build bi-directional train tracks between these neighbourhoods.</p>
+<p>They want to build the tracks such as all the neighbourhoods can be reached from each other by train. The cost of building a train track between two neighbourhoods is 1 dollar while the satisfaction gained by the citizens for building a train track is the sum of the number of inhabitants of the two neighbourhoods that the train track connects.</p>
+<p>Furthermore, the government does not want to have two different ways of travelling between two neighbourhoods by train so as not to confuse the citizens. Given a budget of <i>B</i> dollars, where 1 ≤ <i>B</i> ≤ <i>N*N</i> the government would like to maximise the total satisfaction gained by building the train tracks according to the specifications above.</p>
+<h2>Subtasks</h2>
+<p>The number of inhabitants in each neighbourhoods will be positive and fit into a 32-bit signed integer.</p>
+<p>Subtask 1(10%): 1 ≤ <i>N</i> ≤ 20</p>
+<p>Subtask 2(20%): 1 ≤ <i>N</i> ≤ 1000</p>
+<p>Subtask 3(70%): 1 ≤ <i>N</i> ≤ 1000000</p>
+<p>Subtask 4(0%): Sample Testcase</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>B</i></p>
+<p>The next <i>N</i> lines of input will each contain one integer where the <i>(i+1)</i>th line indicates the number of inhabitants in neighbourhood <i>i</i>
+</p><h2>Output</h2>
+<p>The output should only be a single integer, the maximum total satisfaction that can be gained by building train tracks within the given constraints. If there is no way to build the tracks satisfying all the above conditions, output -1</p>
+<h2>Sample Input</h2>
+<pre>
+3 2
+1
+2
+3
+</pre>
+<h2>Sample output</h2>
+<pre>9</pre>
+<h2>Explanation</h2>
+<p>Build a train track between neighbourhoods 1 and 3 with satisfaction 4, and one between neighbourhoods 2 and 3 with satisfaction 5</p>

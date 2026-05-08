@@ -1,0 +1,83 @@
+jame and jame are secret undercovers in Jame street*. In order to communicate secretely, jame** send encrypted messages known as JAME (Just A Message Encrypted)
+
+<br/> <br/>
+
+To test their JAME, jame will choose a random integer a between 1 and 1000. He will then encrypt it to some integer b between 1 and 1000000000, and send a JAME containing b to jame. 
+
+<br/> <br/>
+
+Once jame receives b through jame's JAME, she will decrypt b back to the original integer a, and send a via JAME back to jame. The whole sequence is successful if jame receives the exact same integer a that he chose.
+
+<br/> <br/>
+
+You are not jame or jame but the engineer of the JAME system. Implement JAME!
+
+<br/><br/>
+
+* Jame street is a major sponsor of this event <br/>
+** jame is the plural form of jame
+
+<br/><br/>
+<h2> Communication Protocol </h2>
+
+You are to implement two files.
+
+<br/> <br/>
+
+The first file is jame.cpp
+
+<br/> <br/>
+
+You are to implement the function int sendjame(int a)
+
+<br/> <br/>
+
+a is an integer between 1 and 1000, and the function must return an integer between 1 and 1000000000
+
+<br/> <br/>
+
+The second file is jame.cpp
+
+<br/> <br/>
+
+You are to implement the function int sendjame(int b)
+
+<br/> <br/>
+
+b is an integer between 1 and 1000000000, and the function must return an integer between 1 and 1000. 
+
+<br/><br/>
+<h2> Sample Grader </h2>
+
+You may find the grader and the two files in the attachment to test locally. The same grader reads from an input file with the following format:
+
+<br/> <br/>
+
+The first line is a secret string. The second line is T, the number of testcase. Following which, each test case spans one line, which contains a single integer a.
+
+<br/> <br/>
+
+The grader will first call sendjame(a) from jame.cpp and store the return value as b. Next, the grader will call sendjame(b) from jame.cpp, and if the return value is a it will be judged as correct. 
+
+<br/> <br/>
+
+If in any testcase, the return value is not exactly a, the program will terminate and you will be given the wrong answer verdict.
+
+<br/> <br/>
+
+Note that the actual grader is identical to the sample grader.
+
+
+<script>
+window.onload = function(){
+	const collection = document.getElementsByClassName("CodeMirror")
+	for(let i = 0;i < collection.length;i++){
+		if(i == 3){
+			collection[i].CodeMirror.setValue('int sendjame(int b){\n    return 218;\n}')
+		}
+		else{
+			collection[i].CodeMirror.setValue('int sendjame(int a){\n    return 218;\n}')
+		}
+	} 
+}
+</script>

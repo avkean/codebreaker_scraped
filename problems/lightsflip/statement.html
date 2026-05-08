@@ -1,0 +1,35 @@
+<h2>Problem Description</h2>
+<p>Jianzhi is preparing Christmas lights for his annual Christmas party. To decorate his backyard, Jianzhi has arranged his lights in an <i>N</i> by <i>M</i> grid. At first, all of Jianzhi's lights are turned off.</p>
+<p>As arranging lights are very boring, Jianzhi decides to test out his magical skills. He issues a series of <i>Q</i> spells, and the <i>i</i>th spell toggles all the lights within the rectangle bounded by (<i>A<sub>i</sub></i>, <i>B<sub>i</sub></i>) and (<i>C<sub>i</sub></i>, <i>D<sub>i</sub></i>). Jianzhi wants to know, after all spells have been casted, which lights are turned on and which lights are turned off.</p>
+<h2>Input</h2>
+<p>The first line of input will contain three integers, <i>N</i>, <i>M</i> and <i>Q</i>.</p>
+<p>The next <i>Q</i> lines of input will contain four integers each, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i>, <i>C<sub>i</sub></i> and <i>D<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain <i>N</i> lines with <i>M</i> integers each, representing the configuration of the lights after Jianzhi's spells. A 0 represents a light that is off, and a 1 represents a light that is on.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤ N, M ≤ 2 000, 1 ≤ Q ≤ 3 000 000, 0 ≤ A<sub>i</sub> ≤ C<sub>i</sub> &lt; N, 0 ≤ B<sub>i</sub> ≤ D<sub>i</sub> &lt; M.</p>
+<p>Subtask 1 (7%): N = 1, Q ≤ 2 000.</p>
+<p>Subtask 2 (11%): N = 1, B<sub>i</sub> &lt; D<sub>j</sub> for all i, j.</p>
+<p>Subtask 3 (19%): N = 1.</p>
+<p>Subtask 4 (18%): N, M ≤ 50, Q ≤ 2 000.</p>
+<p>Subtask 5 (22%): Q ≤ 2 000.</p>
+<p>Subtask 6 (14%): Q ≤ 100 000.</p>
+<p>Subtask 7 (9%): No additional constraints.</p>
+<p>Subtask 8 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>1 5 3
+0 1 0 3
+0 2 0 4
+0 0 0 0
+</pre>
+<h2>Sample Output 1</h2>
+<pre>1 1 0 0 1</pre>
+<h2>Sample Input 2</h2>
+<pre>3 3 2
+0 1 1 2
+1 0 2 1
+</pre>
+<h2>Sample Output 2</h2>
+<pre>0 1 1
+1 0 1
+1 1 0</pre>

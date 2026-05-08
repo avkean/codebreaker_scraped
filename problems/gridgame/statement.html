@@ -1,0 +1,37 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is bored with his AI, and is trying to program it to play a simple game on a grid. The grid that Gug is using is <i>H</i> grid squares tall and <i>W</i> grid squares wide, with some grid squares containing an obstacle. The rows of the grid are numbered 0 to <i>H</i>-1 from top to bottom, and the columns of the grid are numbered 0 to <i>W</i>-1 from left to right. For each grid square that is not an obstacle, it can be turned on or off during the game.
+</p>
+<p>
+	At time = 0, exactly one square on the grid is turned on, with coordinates (<i>X</i>, <i>Y</i>). At every subsequent time interval <i>t</i>, a square will be switched on if and only if any of its neighbours to the top, left, bottom or right are switched on at time <i>t</i>-1, and the square is not an obstacle.
+</p>
+<p>
+	Gug wants to know: at each time = t, where t = 1..K, how many grid squares are switched on.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain five integers, <i>H</i>, <i>W</i>, <i>X</i>, <i>Y</i> and <i>K</i>.</p>
+<p>The next <i>H</i> lines of input will contain <i>W</i> integers each, with the <i>j</i>th integer on the <i>i</i>th line being 1 if the grid square at (<i>i</i>, <i>j</i>) is an obstacle and 0 otherwise. It is guranteed that (<i>X</i>, <i>Y</i>) will not be an obstacle.</p>
+<h2>Output</h2>
+<p>The output should contain <i>K</i> lines, with the <i>i</i>th line representing the number of grid squares which are turned on at time = <i>i</i>.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ X &lt; H, 0 ≤ Y &lt; W.</p>
+<p>Subtask 1 (27%): 1 ≤ H, W, K ≤ 300.</p>
+<p>Subtask 2 (16%): 1 ≤ H, W, K ≤ 1000.</p>
+<p>Subtask 3 (13%): H = 1, 1 ≤ W ≤ 1000, 1 ≤ K ≤ 10<sup>6</sup>, there are no obstacles.</p>
+<p>Subtask 4 (21%): 1 ≤ H, W ≤ 1000, 1 ≤ K ≤ 10<sup>6</sup>, there are no obstacles.</p>
+<p>Subtask 5 (23%): 1 ≤ H, W ≤ 1000, 1 ≤ K ≤ 10<sup>6</sup>.</p>
+<p>Subtask 6 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>4 4 0 0 7
+0 0 0 0
+0 1 1 0
+0 1 0 0
+0 0 0 0</pre>
+<h2>Sample Output 1</h2>
+<pre>2
+3
+4
+5
+6
+7
+6</pre>

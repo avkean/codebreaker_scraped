@@ -1,0 +1,2 @@
+#include<bits/stdc++.h>
+using namespace std;int main(){ios::sync_with_stdio(0);cin.tie(0);int h,w;cin>>h>>w;int g[h][w];int a,b;for(int i=0;i<h;i++)for(int j=0;j<w;j++){int c;cin>>c;g[i][j]=c;if(c==1){a=i;b=j;}}for(int i=2;i<=h*w;i++){int c=a+1,d=a-1,e=b+1,f=b-1,y=0;if(c>=0&&c<h)if(g[c][b]==i){a=c;y=1;continue;}if(d>=0&&d<h)if(g[d][b]==i){a=d;y=1;continue;}if(f>=0&&f<w)if(g[a][f]==i){b=f;y=1;continue;}if(e>=0&&e<w)if(g[a][e]==i){b=e;y=1;continue;}if(!y){cout<<"NO";return 0;}}cout<<"YES";}

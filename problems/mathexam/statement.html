@@ -1,0 +1,41 @@
+<h2> Problem Description </h2>
+<p> After all the torture Po The Sloth put him through, Potato decided that he does not want to fight Po The Sloth anymore as he realised that his grades were dropping :((((. In fact, in his recent Mathematics mock exam, he scored a C5! Therefore, he desperately needs your help to score well in the upcoming Mathematics exam, so that his parents do not take away all of his beloved blåhajar!</p>
+<p> There are <i>Q</i> questions in his Mathematics exam. Since he is in a secondary school, it isn't as simple as addition, subtraction, multiplication, and division. Rather, the operations are as follows:</p>
+<p>1: <i>A</i> $ <i>B</i> evaluates to the arithmetic mean of A and B, to 1 decimal place.</p>
+<p>2: <i>A</i> | <i>B</i> evaluates to the length of the hypotenuse of a right-angled triangle, to 2 decimal places, with the other 2 sides having lengths <i>A</i> and <i>B</i></p>
+<p>3: <i>A</i> ? <i>B</i> evaluates to the solution, to 2 decimal places, for <i>x</i>, where Ax<sup>2</sup> + Bx + A = B. If there exists more than 1 solution to the equation, print the larger one. If there exists no real solutions to the problem, print "No solution!"</p>
+<h2>Subtasks:</h2>
+<p>For all testcases, -10<sup>10</sup> ≤ A, B ≤ 10<sup>10</sup>, 1 ≤ Q ≤ 10<sup>5</sup></p>
+<p> Q, A, and B are guaranteed to be integers. </p>
+<p>For all operations with <i>A</i> | <i>B</i>, it is guaranteed that A, B &gt; 0 </p>
+<p>For all operations with <i>A</i> ? <i>B</i>, it is guaranteed that A ≠ 0</p>
+<p>Subtask 1 (15%): There will only be operations of the form <i>A</i> $ <i>B</i></p>
+<p>Subtask 2 (10%): There will not be operations of the form <i>A</i> ? <i>B</i></p>
+<p>Subtask 3 (25%): -10<sup>5</sup> ≤ A, B ≤ 10<sup>5</sup></p>
+<p>Subtask 4 (50%): No additional constraints.</p>
+<p>Subtask 5 (0%): Sample Testcases </p>
+<h2> Input: </h2>
+<p> The first line of input will contain one integer, <i>Q</i></p>
+<p> <i>Q</i> lines will follow, each containing one of the three operations as mentioned above. </p>
+<h2> Output: </h2>
+<p> For each line of query, you are to output the answer to the stated precision.</p>
+<h2> Sample Testcase </h2>
+
+<pre>
+6
+-4 $ 10
+10 $ 11
+3 | 4
+3 | 2
+5 ? -2
+3 ? 20
+</pre>
+
+<pre>
+3.0
+10.5
+5.00
+3.61
+No solution!
+0.76
+</pre>

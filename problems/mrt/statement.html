@@ -1,0 +1,31 @@
+<h2>Problem Description</h2>
+<p>Assuming you are now hired by SMRT, which manages the Singapore Mass Rapid Transport system. They have employed you, to create an iPhone app for commuters such that it allows them to figure out the travelling distance between 2 MRT stations.</p>
+<p>The MRT stations are labelled from <b>0</b> to <b>n-1</b> and there are <b>n</b> MRT stations in total.</p>
+<p>SMRT has also provided you with a list of <b>e</b> track segments, which connects different MRT stations together. Each track segment is defined by 3 integers, <b>x</b>, <b>y</b> and <b>t</b>. This indicates that there is a bidirectional track between stations <b>x</b> and <b>y</b> which takes <b>t</b> minutes for trains to travel between them.</p>
+<p>Furthermore, your application must also handle <b>Q</b> queries, where each query consists of 2 integers, <b>a</b> and <b>b</b>, where your application must output the travelling distance between MRT station <b>a</b> and <b>b</b>, in minutes.</p>
+<p>Do note that the distance from any MRT station to itself, is 0 minutes.</p>
+<h2>Input</h2>
+<p>The first line of input consists of 3 integers, <b>n</b>, <b>e</b> and <b>Q</b></p>
+<p>The following <b>e</b> lines will contain <b>x</b>, <b>y</b> and <b>t</b>, defining 1 track segment in each line.</p>
+<p>The following <b>Q</b> lines will contain 1 query, consisting of <b>a</b> and <b>b</b> each.</p>
+<h2>Output</h2>
+<p>For each query, output the total travelling time between station <b>a</b> and <b>b</b> in minutes, one on each line.</p>
+<p>If there is no way for the commuter to travel from <b>a</b> to <b>b</b>, output -1 instead.</p>
+<h2>Limits</h2>
+<p>You may assume that <b>n</b> ≤ 200 and <b>Q</b> ≤ 100000.</p>
+<p>You may also assume that all <b>t</b> and the answer is ≤ 1000000000.</p>
+<p>You may assume that all <b>t</b> are positive integers.</p>
+<h2>Sample Input</h2>
+<pre>
+5 5 1
+0 1 1
+1 2 1
+2 3 2
+3 4 1
+2 4 6
+2 4
+</pre>
+<h2>Sample Output</h2>
+<pre>
+3
+</pre>

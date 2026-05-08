@@ -1,0 +1,92 @@
+{
+  "slug": "humantrafficking",
+  "title": "Human Trafficking",
+  "source_text": "Italian Informatics Olympiad",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    9,
+    16,
+    22,
+    10,
+    15,
+    11,
+    17,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1xpWFr4YX8GXWPdo3Er08LzFU8SFZzOM4rxiUNgnu3_k/edit#slide=id.p"
+  ],
+  "no_acs": 12,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-9",
+    "51,3-14",
+    "51,15-29,32,53",
+    "25-29",
+    "51-53,30-34,1-2",
+    "51-53,30-38,1-2",
+    "1-53",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 53 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:50:05Z",
+  "troll_flags": []
+}

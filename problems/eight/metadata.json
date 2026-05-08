@@ -1,0 +1,90 @@
+{
+  "slug": "eight",
+  "title": "eight",
+  "source_text": "Dec Course 2024 Selection Test ( Tyx2019 )",
+  "source_contest_link": "dec2024sel",
+  "authors": [
+    "Tyx2019"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 0.8,
+  "memory_limit_mb": 888,
+  "subtask_scores": [
+    8,
+    18,
+    18,
+    28,
+    28,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1_OQ0yF_jmQcmVmgmYT7fuhqtrme9YAQXSom92yfEoD8/edit#slide=id.g31b1e3e03f7_5_5"
+  ],
+  "no_acs": 476,
+  "tags": [
+    "Syntax"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1,5",
+    "1,2,5,6-9",
+    "1,3,5,10-16",
+    "1,2,3,4,5-16,17-25",
+    "1-44",
+    "1-4"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 44 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:42:57Z",
+  "troll_flags": []
+}

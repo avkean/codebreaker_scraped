@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+            Artsem is on vacation and wants to buy souvenirs for his two teammates. There are \(n\) souvenir shops along the street. In \(i^{th}\) shop Artsem can buy one souvenir for \(a_i\) dollars, and he cannot buy more than one souvenir in one shop. He doesn't want to introduce envy in his team, so he wants to buy two souvenirs with least possible difference in price.
+            <br/><br/>
+            Artsem has visited the shopping street \(m\) times. For some strange reason on the \(i^{th}\) day only shops with numbers from \(l_i\) to \(r_i\) were operating (weird? yes it is, but have you ever tried to come up with a reasonable legend for a range query problem?). For each visit, Artsem wants to know the minimum possible difference in prices of two different souvenirs he can buy in the opened shops.
+            <br/><br/>
+            In other words, for each Artsem's visit you should find the minimum possible value of \(|a_s-a_t|\) where \(l_i \leq s, t \leq r_i, s \ne t\).
+        </p>
+
+        \(2 \leq n \leq 10^5\)
+        <br/>
+        \(1 \leq m \leq 3*10^5\)
+        <br/>
+        \(0 \leq a_i \leq 10^9\)
+        <br/>
+        \(0 \leq l_i \leq r_i \leq n\)
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtasks #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraits
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>21</td>
+<td>\(a_i\) is in non-decreasing order</td>
+</tr>
+<tr>
+<td>2</td>
+<td>30</td>
+<td>\(n \leq 1000\)<br/>\(m \leq 1000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>49</td>
+<td>-</td>
+</tr>
+</table>
+
+<p>
+            The first line contains \(n\).
+<br/><br/>
+The next line contains \(n\) integers, where the \(i^{th}\) integer represents \(a_i\)
+<br/><br/>
+The next line contains \(m\)
+<br/><br/>
+The next \(m\) lines contains 2 integers, where the \(i^{th}\) of these lines represents \(l_{i}\) and \(r_i\)
+        </p>
+
+<p>
+            Print the answer to each query in a separate line.</p>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>8<br/>
+                        3 1 4 1 5 9 2 6<br/>
+                        4<br/>
+                        1 8<br/>
+                        1 3<br/>
+                        4 8<br/>
+                        5 7</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>0<br/>1<br/>1<br/>3</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

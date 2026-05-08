@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> countalp </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=countalp&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=countalp">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/countalp">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> countalp </b> </h3>
+								 <p>
+Spongebob is having a cryptography lesson today! 
+Today's lesson is about substitution cipher (<a href="https://en.wikipedia.org/wiki/Substitution_cipher">http://en.wikipedia.org/wiki/Substitution_cipher</a>),
+which is a method of encryption whereby every alphabet is replaced by another alphabet.
+</p>
+<p>
+Cracking a code encrypted by substitution is rather easy due to the flaws of the English Language.
+This is because certain letters are more frequently used than others. For example: E is used 11% of the time while Q is only used 0.2%.
+</p>
+<p>
+As such, Spongebob's teacher, wants spongebob to investigate the frequency of letters of the language used in Bikini-Bottom.
+However, there might be thousands of letters, making it very boring for Spongebob to count one by one.
+</p>
+<h2>Your Task:</h2>
+<p>Create a program that count the number of time every letter appears.</p>
+<h2>Input</h2>
+The first line of input will be a single integer, <i>n</i><br>
+<i>n</i> is the total number of letters that follow and 0 &lt; <i>n</i> &lt; 25001.<br>
+The second line of input will be <i>n</i> letters.<br>
+The lettes will all be in lowercase and there are no spaces in between them.<br>
+<h2>Output</h2>
+Output the corresponding frequency of each letter, A-Z.<br>
+Refer to sample output for more details.<br>
+
+<h2>Sample Input</h2>
+36<br>
+thequickbrownfoxjumpedoverthelazydog<br>
+<h2>Sample Output</h2>
+a 1<br>
+b 1<br>
+c 1<br>
+d 2<br>
+e 4<br>
+f 1<br>
+g 1<br>
+h 2<br>
+i 1<br>
+j 1<br>
+k 1<br>
+l 1<br>
+m 1<br>
+n 1<br>
+o 4<br>
+p 1<br>
+q 1<br>
+r 2<br>
+s 0<br>
+t 2<br>
+u 2<br>
+v 1<br>
+w 1<br>
+x 1<br>
+y 1<br>
+z 1<br>
+<br> 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'countalp' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'countalp' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'countalp' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 256MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 508 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								Classic Problem
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">100</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

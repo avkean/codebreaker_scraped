@@ -1,0 +1,40 @@
+<h2>Problem Description</h2>
+<p>
+	Climate change has been affecting the entirety of Guan Island recently, with Guan's slave farmers quickly losing arable land to farm to feed Guan's insatiable hunger. Guan Island can be described as a grid of <i>N</i> by <i>M</i> integers, with each integer within a grid representing the height above "sea level" at that point on Guan Island. However, the sea level has started to rise and if the height of the sea is the same or greater than the height of the land, the grid square will be flooded.
+</p>
+<p>
+	Guan's slaves are planning to build a rectangular farm and this farm must be at least of area <i>S</i> square units so as to satisfy Guan. Help calculate what is the maximum sea level rise that can happen for Guan's slaves to still be able to build that farm.
+</p>
+<h2>Input</h2>
+The first line of input will contain three integers, <i>N</i>, <i>M</i> and <i>S</i>.<br/>
+The next <i>N</i> lines will contain <i>M</i> strictly positive integers each, which describes the varying height of Guan Island.
+
+<h2>Output</h2>
+The output should contain exactly one integer, the maximum sea level rise that can happen for Guan's slaves to still be able to build that farm.
+
+<h2>Limits</h2>
+All integers in the input will be under 1 000 000 000.<br/>
+Subtask 1 (14%): 1 ≤ N, M ≤ 50.<br/>
+Subtask 2 (21%): 1 ≤ N ≤ 50. 1 ≤ M ≤ 1 000.<br/>
+Subtask 3 (3%): 1 ≤ N, M ≤ 1 000. S = 1.<br/>
+Subtask 4 (62%): 1 ≤ N, M ≤ 1 000.<br/>
+Subtask 5 (0%): Sample testcases.
+
+<h2>Sample Input 1</h2>
+<pre>4 5 5
+3 3 3 3 4
+1 3 4 3 2
+3 4 5 1 2
+4 5 1 2 3
+</pre>
+<h2>Sample Output 1</h2>
+<pre>2</pre>
+<h2>Sample Input 2</h2>
+<pre>4 5 7
+1 3 4 2 3
+2 3 4 1 3
+2 2 2 3 4
+2 4 5 1 3
+</pre>
+<h2>Sample Output 2</h2>
+<pre>1</pre>

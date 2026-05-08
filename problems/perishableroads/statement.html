@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+In the country of Never, there are \(n\) cities and a well-developed road system. There is exactly one bidirectional road between every pair of cities, thus, there are exactly \(\frac{n(n - 1)}{2}\) roads! No two roads intersect, and no road passes through intermediate cities. The art of building tunnels and bridges has been mastered by Neverians.
+<br/><br/>
+An independent committee has evaluated each road of Never with a positive integer called the <u>perishability</u> of the road. The lower the road's perishability is, the more pleasant it is to drive through this road.
+<br/><br/>
+It's the year of transport in Never. It has been decided to build a museum of transport in one of the cities, and to set a single signpost directing to some city (not necessarily the one with the museum) in each of the other cities. The signposts must satisfy the following important condition: if any Neverian living in a city without the museum starts travelling from that city following the directions of the signposts, then this person will eventually arrive in the city with the museum.
+<br/><br/>
+Neverians are incredibly positive-minded. If a Neverian travels by a route consisting of several roads, he considers the <u>perishability of the route</u> to be equal to the smallest perishability of all the roads in this route.
+<br/><br/>
+The government of Never has not yet decided where to build the museum, so they consider all \(n\) possible options. The most important is the sum of perishabilities of the routes to the museum city from all the other cities of Never, if the travelers strictly follow the directions of the signposts. The government of Never cares about their citizens, so they want to set the signposts in a way which minimizes this sum. Help them determine the minimum possible sum for all n possible options of the city where the museum can be built.
+</p>
+
+<p>
+The first line contains a single integer \(n\) — the number of cities in Never.
+<br/><br/>
+The following \(n - 1\) lines contain the description of the road network. The \(i^{th}\) of these lines contains \(n - i\) integers. The \(j^{th}\) integer in the \(i^{th}\) line denotes the perishability of the road between cities \(i\) and \(i + j\).
+<br/><br/>
+All road perishabilities are between \(1\) and \(10^9\), inclusive.
+        </p>
+
+<p>
+            Output \(n\) lines each containing a single integer. On the \(i^{th}\) line, output the minimum possible sum of perishabilities of the routes to city \(i\) from all the other cities of Never, if the signposts are set in a way which minimizes this sum.
+        </p>
+
+        \(2 \leq n \leq 2000\).
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>20</td>
+<td>\(n \leq 8\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>20</td>
+<td>\(n \leq 20\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>20</td>
+<td>\(n \leq 80\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>20</td>
+<td>\(n \leq 300\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>20</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3<br/>
+                    1 2<br/>
+                    3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2<br/>2<br/>3</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<p>
+The first example is explained by the picture below. From left to right, there is the initial road network and the optimal directions of the signposts in case the museum is built in city 1, 2 and 3, respectively. The museum city is represented by a blue circle, the directions of the signposts are represented by green arrows.
+<br/><br/>
+For instance, if the museum is built in city 3, then the signpost in city 1 must be directed to city 3, while the signpost in city 2 must be directed to city 1. Then the route from city 1 to city 3 will have perishability 2, while the route from city 2 to city 3 will have perishability 1. The sum of perishabilities of these routes is 3.
+</p>
+<figure><img src="data:image/png;base64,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"/></figure>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>6<br/>
+                    2 9 9 6 6<br/>
+                    7 1 9 10<br/>
+                    9 2 5<br/>
+                    4 10<br/>
+                    8</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>6<br/>5<br/>7<br/>5<br/>7<br/>11</code>
+</td>
+</tr>
+</table>

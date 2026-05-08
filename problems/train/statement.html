@@ -1,0 +1,48 @@
+<h2>Problem Description</h2>
+<p>The area north of Squeaky City is very mountainous; jagged mountains protrude from the ground, and deep ravines cut through the earth.  Traversing such land is an arduous task; it takes fit mountaineers a month to travel to the North Lands.  To enhance trade, the rulers of both cities decide to build a train track to connect both cities.</p>
+<p>Planning the alignment of train tracks is a very important task.  Trains (especially the old diesel kind) will have to slow down to a crawl when it is climbing, but it can travel at the maximum speed limit when travelling on level tracks or when travelling downwards.</p>
+<p>Squeaky City is at sea level, and the North Lands on a plateau at 10<sup>9</sup> metres above sea level.</p>
+<p>The engineering team has identified N equally spaced locations in a straight line between Squeaky City and the North Lands.  These locations are the only suitable locations to build the start or end of a bridge (or tunnel).  You are to connect this points by a set of train tracks such that the no part of the tracks from the North Lands to Squeaky City is travelling in the upward direction.</p>
+<p>However, the cost of bridges (or tunnels) depends on their length.  Specifically, the price of each bridge (or tunnel) is proportional to the square of the distance (on ground level) between the two endpoints.  You are to minimise the total cost of the bridges (or tunnels).</p>
+<p>In other words, you are given a set of points numbered 1 to K; the first point is of height 10<sup>9</sup>, the Kth point is of height 0, and the heights of all other points are arbitrary but between 0 and 10<sup>9</sup> inclusive. You are to find a set of lines S connecting one point to another, to indirectly connect the first point to the last point, such that the sum of the squares of the horizontal distances of lines in S is minimal.</p>
+<h2>Input</h2>
+<p>
+    The first line contains a single integer N, the number of equally spaced locations (excluding the start and end point).</p>
+<p>
+    This is followed by N lines.  The ith line contains a single integer, the height of the ith point.</p>
+<h2>Output</h2>
+<p>
+    A single integer, the minimum total cost, assuming that the price of a bridge between two consecutive locations is 1.
+</p>
+<h2>Constraints</h2>
+<p>
+    Subtask 1 (30 points): 1 ≤ N ≤ 20
+</p>
+<p>
+	Subtask 2 (70 points): 1 ≤ N ≤ 10000
+</p>
+<p>
+	Subtask 3: Sample
+</p>
+<h2>Sample Input</h2>
+<pre>
+3
+100
+50
+90
+</pre>
+<h2>Sample Output</h2>
+<pre>
+6
+</pre>
+<h2>Explanation for Sample Output</h2>
+<pre>
+Heights: 	1000000000	100	50 	90	0
+Bridges:	   |-------------|--------------|-------|
+</pre>
+<p>
+A bridge is constructed from North Lands to the first point, costing 1*1 = 1</p><p>
+A second bridge is constructed from the first point to the third point, costing 2*2=4</p><p>
+The last bridge is between Squeaky City and the third point, costing 1*1 = 1
+</p>
+<p>Do note that the bridges constructed ensures that the path from North Lands to Squeaky City is not strictly not ascending.</p>

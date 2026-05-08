@@ -1,0 +1,47 @@
+<h2>Problem Description</h2>
+<p>
+Ranald the cat is implementing a ballot system to select <i>C</i> students to attend CS3233. However, he doesn't know how to implement it!</p>
+<p>So, if you code it for him, you should stand a higher chance in going to attend CS3233.</p>
+<h2>Ballot System Description</h2>
+<p>Each student gets to choose his/her unique ballot number from 1 to 1000000000. Furthermore, there will be <i>N</i> students labelled from <i>1</i> to <i>N</i>.</p>
+<p>In order to select a student, Ranald chooses a number from 1 to 1000000000 as well. The student whose ballot number is the closest to the number Ranald selects will get to go for CS3233! In the event that 2 students are concurrently closest to the number selected, the student with a lower ballot number will get to go! Once a student is selected, his ballot ticket will be removed from the ballot system.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (20%): 0 &lt; <i>C</i> ≤ <i>N</i> ≤ 100.</p>
+<p>Subtask 2 (30%): 0 &lt; <i>C</i> ≤ <i>N</i> ≤ 1000.</p>
+<p>Subtask 3 (50%): 0 &lt; <i>C</i> ≤ <i>N</i> ≤ 100000.</p>
+<h2>Input</h2>
+<p>The first line of input consists of 2 integers, <i>N</i> followed by <i>C</i>.</p>
+<p>The following line will consist of <i>N</i> integers, which are the ballot number of the students. The <i>i<sup>th</sup></i> number in this line is the ballot number of the <i>i<sup>th</sup></i> student (student with label <i>i</i>).</p>
+<p>The following line will consist of <i>C</i> integers, which are the numbers that Ranald picks. These numbers are provided in chronological order, where the first number is selected first.</p>
+<h2>Output</h2>
+<p>Output <i>C</i> lines with 1 integer each. These <i>C</i> integers should denote which students will get to attend CS3233 (print their student labels) in any order.</p>
+<h2>Sample Input 1</h2>
+<pre>
+5 3
+10 13 14 9 15
+12 12 12
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+2
+1
+3
+</pre>
+<h2>Explanation for Sample Output 1</h2>
+<p>When Ranald chose the number '12', the ballot number of '13' is the closest to 12. Therefore, the corresponding student '2' gets selected for CS3233.</p>
+<p>When Ranald chose the number '12' again, number '10' and '14' are of equal distance to 12. Therefore, the student with the lower ballot number ('10') will get to go for CS3233. (This is student '1').</p>
+<p>When Ranald chose the number '12' yet again, '14' is the closest to 12. Therefore, the corresponding student '3' gets selected for CS3233. This is because the ballot numbers of '10' and '13' have already been removed from the system.</p>
+<h2>Sample Input 2</h2>
+<pre>
+5 3
+10 13 14 9 15
+12 12 12
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+1
+2
+3
+</pre>
+<h2>Explanation for Sample Output 2</h2>
+<p>Same as above, but in a different order of output.</p>

@@ -1,0 +1,28 @@
+<h2>Problem Description</h2><p>
+Remember the priority_queue data structure that pops out the greatest element every time? Now, you have to implement a data structure that is similar to priority_queue, but does not pop out the greatest element, but pops out the element according to the following rules:</p><ol><li>If the size of the queue is odd, pop out the middle element. (i.e. the median) </li><li>Otherwise, pop out the element to the left of the middle.</li></ol>
+Given a list of PUSH and POP instructions, output the resultant queue in ascending order.
+<br/>
+<h2>Input</h2><p>
+The first line of input will contain N, the number of instructions.
+<br/>The following N lines of input will contain either a PUSH <i>x</i>, where you will be required to push an integer <i>x</i> into the queue, or a POP instruction, where you will be required to pop an integer out of the queue according to the instructions above.
+<br/></p>
+<h2>Output</h2><p>
+Your output should contain a list of space-seperated integers, which represents the resultant queue in ascending order.
+<br/>Your output should be terminated with a newline.
+<br/></p>
+<h2>Limits</h2><p>
+Subtask 1 (36%): 1 &amp;leq; N &amp;leq; 1 000
+<br/>Subtask 2 (64%): 1 &amp;leq; N &amp;leq; 1 000 000
+<br/>Subtask 3 (0%): As per sample testcases
+<br/></p>
+<h2>Sample Input 1</h2><pre>
+5
+PUSH 5
+PUSH 2
+POP
+PUSH 3
+PUSH 9
+</pre>
+<h2>Sample Output 1</h2><pre>3 5 9
+</pre>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

@@ -1,0 +1,18 @@
+<p>You have a huge block of chocolate of size 1x<i>N</i>. However, just as you are about to eat it, Kang the penguin comes along and demands that you share it with him! Thus, you begrudgingly decide to break the chocolate into two sets of pieces such that the total size of each set is <i>N</i>/2. However, it so happens that this block of chocolate is unnaturally hard at some points and unnaturally easy to break at some points. Thus, you want to ensure that you expend the minimum amount of effort to share your chocolate with the greedy penguin.</p>
+<p>The chocolate can only be broken at whole number portions along its length, so as to preserve its taste. Given <i>a<sub>1</sub></i>, <i>a<sub>2</sub></i>, ... , <i>a<sub>N-1</sub></i>, where <i>a<sub>i</sub></i> represents the amount of effort needed to break the block of chocolate between piece <i>i</i> and piece <i>i</i>+1, output the minimum total effort required to create two sets of pieces of chocolate such that the total size of each one is <i>N</i>/2.</p>
+<h2>Input</h2>
+<p>The first line of the input consists of one even integer <i>N</i> (2 ≤ <i>N</i> ≤ 10,000).</p>
+<p>The next <i>N</i>-1 lines of input contain one integer each, representing the values of <i>a<sub>i</sub></i> in order (1 ≤ <i>a<sub>i</sub></i> ≤ 10,000).</p>
+<h2>Output</h2>
+<p>Output one integer, the minimum total effort required</p>
+<h2>Sample Input 1</h2>
+<pre>6
+1
+8
+12
+6
+2</pre>
+<h2>Sample Output 1</h2>
+<pre>7</pre>
+<h2>Explanation for Sample Output 1</h2>
+<p>Dividing the piece of chocolate between pieces 1 and 2, as well as between pieces 4 and 5 require 1+6=7 units of effort. Then, we keep pieces [1,1] and [5,6] for ourselves, while giving away [2,4] to the penguin. This is optimal.</p>

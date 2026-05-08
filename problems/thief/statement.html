@@ -1,0 +1,32 @@
+<p>Bob the Penguin recently stole a huge wooden board of width <i>W</i> and height <i>H</i> from Barr the Bear without him noticing. He divided the board into <i>W</i>*<i>H</i> cells, with the lower left corner having the coordinate of (1,1) and the upper-right corner having the coordinate of (<i>W</i>+1,<i>H</i>+1).</p>
+<p>Feeling happy about himself, he randomly drilled 2*<i>N</i> holes along the width of the wooden board with his tough beak. However, he is not random enough, so there is a certain order in the points he drilled. More precisely, <i>N</i> of the holes lie on height 1 and the remaining <i>N</i> holes lie on height <i>H</i>.</p>
+<p>After drilling holes, Bob's beak hurts, so he decided to try something else instead. He paired the 2*<i>N</i> points into <i>N</i> distinct pairs, where each point on row 1 is paired with a point on row <i>H</i>. Each pair is represented as P(<i>A</i>,<i>B</i>), which means point (<i>A</i>,1) and point (<i>B</i>,<i>H</i>) are paired together.</p>
+<p>Then he wants to connect each pair of points with some colourful electric wires. Due to his poor eyesight, he cannot differentiate which points are connected together if wires of the same colour intersect. In order words, if P(<i>A</i>,<i>B</i>) and P(<i>C</i>,<i>D</i>) are connected with wires of the same colour, then the wires cannot intersect each other. For example, suppose we have two pairs P(1,2) and P(2,1). Then these two pairs will cross each other when connected with a wire. Therefore, the colour of the wires used to connect these two pairs must be different.</p>
+<p>Bob the Penguin does not have wires, so he decides to steal the wires from Barr the Bear again. However, he decides to steal wires such that the number of different colours is minimal (That way, Barr the Bear will not get suspicious). However, he was recently exempted from taking the Common Test, so he had not been studying and was very rusty in his mathematical skills. Can you help him figure out what is the minimal number of colours needed?</p>
+<h2>Input</h2>
+The first line contains an integer <i>N</i> (1 ≤ <i>N</i> ≤ 100,000), the number of pairs of points that will be given. The following <i>N</i> lines contain two space-separated integers <i>A</i> and <i>B</i> each, indicating that point (<i>A</i>, 1) and point (<i>B</i>, <i>H</i>) needs to be connected with a wire. (0 ≤ <i>A</i>, <i>B</i> ≤ 1,000,000,000)
+
+<h2>Output</h2>
+Output the minimum number of colours that Bob the Penguin needs to steal.
+
+<h2>Grading</h2>
+<p>Subtask 1 (40%): <i>N</i> ≤ 15.</p>
+<p>Subtask 2 (30%): <i>N</i> ≤ 5,000.</p>
+<p>Subtask 3 (30%): No Additional Constraints</p>
+<p>Subtask 4 (0%): Sample Testcases</p>
+<h2>Sample Input 1</h2>
+<pre>
+2
+1 1
+3 4
+</pre>
+<h2>Sample Output 1</h2>
+<pre>1</pre>
+<h2>Sample Input 2</h2>
+<pre>
+2
+1 2
+2 1
+</pre>
+<h2>Sample Output 2</h2>
+<pre>2</pre>

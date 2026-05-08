@@ -1,0 +1,96 @@
+{
+  "slug": "kmxorm",
+  "title": "kmxorm",
+  "source_text": "ASEAN Sparring 2022 ( zscoder )",
+  "source_contest_link": "aseansparring2022",
+  "authors": [
+    "zscoder"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    4,
+    9,
+    17,
+    20,
+    20,
+    20,
+    10,
+    0
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1vvxQUv7kM84mneARe79hKGagwyp8PEBa/view?usp=sharing"
+  ],
+  "no_acs": 11,
+  "tags": [
+    "Bitmask",
+    "Math",
+    "Meet in the Middle"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-13,28,29,50",
+    "1,16-29,50,84",
+    "8-9,12-13,22-24,26-27,30-37,44-45,48-50,58-59,62-63,72-73,76-77,86-87,90-91",
+    "1,16-29,38-51,54,60,64,84",
+    "1,16-29,38-65,84",
+    "1,15-29,38-79,84",
+    "1-93",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 93 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:52:23Z",
+  "troll_flags": []
+}

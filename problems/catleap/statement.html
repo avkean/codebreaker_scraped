@@ -1,0 +1,76 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat found himself in a <i>H</i> by <i>W</i> cells park with either blank spaces or obstacles, denoted by '.' or '#' respectively.</p>
+<p>Rar the Cat starts at the position denoted as 'S' and wants to get to the position denoted by 'E'. He wants to know the shortest time (in minutes) that it takes to get there..</p>
+<p>Rar the Cat can traverse from one blank space to another adjacent blank space to its left, right, up or down by walking. This takes 1 minute.</p>
+<p>However, if there is a obstacle in front of Rar the Cat, Rar the Cat can jump onto the obstacle and leap across it. This also takes 1 minute. This only applies if there is a blank space at the opposite end of the obstacle.</p>
+<p>Refer to the park layout below, where the position of Rar the Cat is denoted as 'R':</p>
+<pre>
+.....
+..#..
+..#..
+..R#.
+.#.#.
+</pre>
+<p>Rar the Cat can walk from its current position, to either of the two blank spaces denoted by '*' below:</p>
+<pre>
+.....
+..#..
+..#..
+.*R#.
+.#*#.
+</pre>
+<p>In addition, Rar the Cat can leap across the obstacle on the right, reaching the position denoted by '*' below:</p>
+<pre>
+.....
+..#..
+..#..
+..R#*
+.#.#.
+</pre>
+<p>However, Rar the Cat cannot leap upwards as there is 2 cells of obstacles. Rar the Cat can only leap across 1 cell of obstacles. In addition, Rar the Cat cannot leap to its left as well, as there is no obstacle to its left.</p>
+<h2>Limits</h2>
+<p>For all testcases, 0 &lt; Sx, Ex ≤ H, 0 &lt; Sy, Ey ≤ W.</p>
+<p>Subtask 1 (39%): H = 1, 1 ≤ W ≤ 1024.</p>
+<p>Subtask 2 (12%): 1 ≤ H, W ≤ 1024. In addition, there will be no obstacles.</p>
+<p>Subtask 3 (49%): 1 ≤ H, W ≤ 1024.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>H</i>, <i>W</i>..</p>
+<p>There will be <i>H</i> lines containing <i>W</i> characters each. Each character will either be '.', '#', 'S' or 'E', representing a blank space, an obstacle or the starting and ending locations respectively. 'S' and 'E' will only appear once in the input.</p>
+<h2>Output</h2>
+<p>The output should contain a single integer, the minimum amount of time Rar the Cat needs to get from the starting location to the ending location in minutes. If it is not possible for Rar the Cat to get from the starting position to the ending position, print '-1' instead.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>1 10
+S..#.#..#E</pre>
+
+<pre>6
+</pre>
+
+<p>Rar the Cat walks right for 2 minutes, then leaps over one obstacles for two times. He then walks for 1 minute to the right, and leaps over an obstacle again to reach the final destination.</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>3 20
+.#.#.#.#.#..........
+S..................E
+..........#.#.#.#.#.
+</pre>
+
+<pre>14</pre>
+
+<p>Rar the Cat takes the following route denoted by '*':</p>
+<pre>
+*#*#*#*#*#..........
+S.......**.........E
+.........*#*#*#*#*#*
+</pre>
+<h2>Sample Testcase 3</h2>
+
+<pre>3 3
+S#.
+#E#
+.#.</pre>
+
+<pre>-1</pre>
+
+<p>Rar the Cat can reach every other blank space except the ending point.</p>

@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/gfriendtree"> gfriendtree </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/chenweilian"> chenweilian </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2026-01-29 22:56:53 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>2 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>1669.5 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#define int long long
+using namespace std;
+
+// This is the SAME program structure + logic as your 2nd code.
+// Only variable names are changed to resemble your 1st code style.
+// (So: 0-indexed nodes, edges read first, then (w,c) read, and queries use color of x.)
+
+const int maxn = 1000013;
+const int maxm = 200013;
+
+int n, m;
+vector&lt;int&gt; adj[maxn];
+int w[maxn], c[maxn];              // w = weight, c = color
+int seq[maxn], pre[maxn], post[maxn], idx = 0;
+
+struct SEG {
+    int l, r, mid;
+    int vsum, vmax;
+    SEG *lptr, *rptr;
+
+    SEG(int L, int R) {
+        l = L; r = R; mid = (l + r) &gt;&gt; 1;
+        vsum = vmax = 0;
+        lptr = rptr = nullptr;
+    }
+
+    void build() {
+        if (lptr == nullptr) lptr = new SEG(l, mid);
+        if (rptr == nullptr) rptr = new SEG(mid + 1, r);
+    }
+
+    void update(int pos, int val) {
+        if (l == r) {
+            vsum = vmax = val;
+            return;
+        }
+        build();
+        if (pos &lt;= mid) lptr-&gt;update(pos, val);
+        else rptr-&gt;update(pos, val);
+        vsum = lptr-&gt;vsum + rptr-&gt;vsum;
+        vmax = max(lptr-&gt;vmax, rptr-&gt;vmax);
+    }
+
+    int query_sum(int x, int y) {
+        if (l == x &amp;&amp; r == y) return vsum;
+        build();
+        if (y &lt;= mid) return lptr-&gt;query_sum(x, y);
+        else if (x &gt; mid) return rptr-&gt;query_sum(x, y);
+        else return lptr-&gt;query_sum(x, mid) + rptr-&gt;query_sum(mid + 1, y);
+    }
+
+    int query_max(int x, int y) {
+        if (l == x &amp;&amp; r == y) return vmax;
+        build();
+        if (y &lt;= mid) return lptr-&gt;query_max(x, y);
+        else if (x &gt; mid) return rptr-&gt;query_max(x, y);
+        else return max(lptr-&gt;query_max(x, mid), rptr-&gt;query_max(mid + 1, y));
+    }
+};
+
+SEG* root[maxm];
+
+struct HLD {
+    int dep[maxn], p[maxn], sz[maxn];
+    int heavy[maxn], head[maxn];
+
+    HLD() {
+        for (int i = 0; i &lt; n; i++) heavy[i] = -1;
+        p[0] = 0;
+        dfs_sz(0);
+        dfs_hl(0, 0);
+    }
+
+    void dfs_sz(int u) {
+        sz[u] = 1;
+        for (auto v : adj[u]) if (v != p[u]) {
+            dep[v] = dep[u] + 1;
+            p[v] = u;
+            dfs_sz(v);
+            if (heavy[u] == -1 || sz[heavy[u]] &lt; sz[v]) heavy[u] = v;
+            sz[u] += sz[v];
+        }
+    }
+
+    void dfs_hl(int u, int H) {
+        seq[idx] = u;
+        pre[u] = idx++;
+        head[u] = H;
+
+        if (heavy[u] != -1) dfs_hl(heavy[u], H);
+        for (auto v : adj[u]) if (v != p[u] &amp;&amp; v != heavy[u]) dfs_hl(v, v);
+
+        post[u] = idx - 1;
+    }
+
+    // EXACTLY like 2nd code: t = c[x]
+    int query_sum_path(int x, int y) {
+        int t = c[x];
+        int fx = head[x], fy = head[y];
+        int ans = 0;
+        while (fx != fy) {
+            if (dep[fx] &lt; dep[fy]) {
+                swap(x, y);
+                swap(fx, fy);
+            }
+            ans += root[t]-&gt;query_sum(pre[fx], pre[x]);
+            x = p[fx];
+            fx = head[x];
+        }
+        if (dep[x] &gt; dep[y]) swap(x, y);
+        return ans + root[t]-&gt;query_sum(pre[x], pre[y]);
+    }
+
+    int query_max_path(int x, int y) {
+        int t = c[x];
+        int fx = head[x], fy = head[y];
+        int ans = 0;
+        while (fx != fy) {
+            if (dep[fx] &lt; dep[fy]) {
+                swap(x, y);
+                swap(fx, fy);
+            }
+            ans = max(ans, root[t]-&gt;query_max(pre[fx], pre[x]));
+            x = p[fx];
+            fx = head[x];
+        }
+        if (dep[x] &gt; dep[y]) swap(x, y);
+        return max(ans, root[t]-&gt;query_max(pre[x], pre[y]));
+    }
+} *hld;
+
+signed main() {
+    cin &gt;&gt; n &gt;&gt; m;
+
+    // SAME as 2nd: read edges first (0-indexed)
+    for (int i = 0; i &lt; n - 1; i++) {
+        int u, v;
+        cin &gt;&gt; u &gt;&gt; v;
+        u--; v--;
+        adj[u].push_back(v);
+        adj[v].push_back(u);
+    }
+
+    // SAME as 2nd: read (w, c) with w=b, c=a
+    for (int i = 0; i &lt; n; i++) {
+        cin &gt;&gt; w[i] &gt;&gt; c[i];
+        // assumes 0 &lt;= c[i] &lt; maxm
+    }
+
+    hld = new HLD();
+
+    for (int i = 0; i &lt; maxm; i++) root[i] = nullptr;
+
+    // build per-color segtree
+    for (int i = 0; i &lt; n; i++) {
+        if (root[c[i]] == nullptr) root[c[i]] = new SEG(0, n - 1);
+        root[c[i]]-&gt;update(pre[i], w[i]);
+    }
+
+    while (m--) {
+        int t, x, y;
+        cin &gt;&gt; t &gt;&gt; x &gt;&gt; y;
+        x--; // x is always 1-based in input queries in the original
+
+        if (t == 1) {
+            // change color of node x to y (same as 2nd)
+            root[c[x]]-&gt;update(pre[x], 0);
+            c[x] = y;
+            if (root[c[x]] == nullptr) root[c[x]] = new SEG(0, n - 1);
+            root[c[x]]-&gt;update(pre[x], w[x]);
+
+        } else if (t == 2) {
+            // change weight (same as 2nd)
+            w[x] = y;
+            root[c[x]]-&gt;update(pre[x], w[x]);
+
+        } else if (t == 3) {
+            // sum query (same as 2nd)
+            y--;
+            cout &lt;&lt; hld-&gt;query_sum_path(x, y) &lt;&lt; &#34;\n&#34;;
+
+        } else {
+            // max query (same as 2nd)
+            y--;
+            cout &lt;&lt; hld-&gt;query_max_path(x, y) &lt;&lt; &#34;\n&#34;;
+        }
+    }
+
+    return 0;
+}
+</textarea> 
+							<p id="codestorage" hidden>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#define int long long
+using namespace std;
+
+// This is the SAME program structure + logic as your 2nd code.
+// Only variable names are changed to resemble your 1st code style.
+// (So: 0-indexed nodes, edges read first, then (w,c) read, and queries use color of x.)
+
+const int maxn = 1000013;
+const int maxm = 200013;
+
+int n, m;
+vector&lt;int&gt; adj[maxn];
+int w[maxn], c[maxn];              // w = weight, c = color
+int seq[maxn], pre[maxn], post[maxn], idx = 0;
+
+struct SEG {
+    int l, r, mid;
+    int vsum, vmax;
+    SEG *lptr, *rptr;
+
+    SEG(int L, int R) {
+        l = L; r = R; mid = (l + r) &gt;&gt; 1;
+        vsum = vmax = 0;
+        lptr = rptr = nullptr;
+    }
+
+    void build() {
+        if (lptr == nullptr) lptr = new SEG(l, mid);
+        if (rptr == nullptr) rptr = new SEG(mid + 1, r);
+    }
+
+    void update(int pos, int val) {
+        if (l == r) {
+            vsum = vmax = val;
+            return;
+        }
+        build();
+        if (pos &lt;= mid) lptr-&gt;update(pos, val);
+        else rptr-&gt;update(pos, val);
+        vsum = lptr-&gt;vsum + rptr-&gt;vsum;
+        vmax = max(lptr-&gt;vmax, rptr-&gt;vmax);
+    }
+
+    int query_sum(int x, int y) {
+        if (l == x &amp;&amp; r == y) return vsum;
+        build();
+        if (y &lt;= mid) return lptr-&gt;query_sum(x, y);
+        else if (x &gt; mid) return rptr-&gt;query_sum(x, y);
+        else return lptr-&gt;query_sum(x, mid) + rptr-&gt;query_sum(mid + 1, y);
+    }
+
+    int query_max(int x, int y) {
+        if (l == x &amp;&amp; r == y) return vmax;
+        build();
+        if (y &lt;= mid) return lptr-&gt;query_max(x, y);
+        else if (x &gt; mid) return rptr-&gt;query_max(x, y);
+        else return max(lptr-&gt;query_max(x, mid), rptr-&gt;query_max(mid + 1, y));
+    }
+};
+
+SEG* root[maxm];
+
+struct HLD {
+    int dep[maxn], p[maxn], sz[maxn];
+    int heavy[maxn], head[maxn];
+
+    HLD() {
+        for (int i = 0; i &lt; n; i++) heavy[i] = -1;
+        p[0] = 0;
+        dfs_sz(0);
+        dfs_hl(0, 0);
+    }
+
+    void dfs_sz(int u) {
+        sz[u] = 1;
+        for (auto v : adj[u]) if (v != p[u]) {
+            dep[v] = dep[u] + 1;
+            p[v] = u;
+            dfs_sz(v);
+            if (heavy[u] == -1 || sz[heavy[u]] &lt; sz[v]) heavy[u] = v;
+            sz[u] += sz[v];
+        }
+    }
+
+    void dfs_hl(int u, int H) {
+        seq[idx] = u;
+        pre[u] = idx++;
+        head[u] = H;
+
+        if (heavy[u] != -1) dfs_hl(heavy[u], H);
+        for (auto v : adj[u]) if (v != p[u] &amp;&amp; v != heavy[u]) dfs_hl(v, v);
+
+        post[u] = idx - 1;
+    }
+
+    // EXACTLY like 2nd code: t = c[x]
+    int query_sum_path(int x, int y) {
+        int t = c[x];
+        int fx = head[x], fy = head[y];
+        int ans = 0;
+        while (fx != fy) {
+            if (dep[fx] &lt; dep[fy]) {
+                swap(x, y);
+                swap(fx, fy);
+            }
+            ans += root[t]-&gt;query_sum(pre[fx], pre[x]);
+            x = p[fx];
+            fx = head[x];
+        }
+        if (dep[x] &gt; dep[y]) swap(x, y);
+        return ans + root[t]-&gt;query_sum(pre[x], pre[y]);
+    }
+
+    int query_max_path(int x, int y) {
+        int t = c[x];
+        int fx = head[x], fy = head[y];
+        int ans = 0;
+        while (fx != fy) {
+            if (dep[fx] &lt; dep[fy]) {
+                swap(x, y);
+                swap(fx, fy);
+            }
+            ans = max(ans, root[t]-&gt;query_max(pre[fx], pre[x]));
+            x = p[fx];
+            fx = head[x];
+        }
+        if (dep[x] &gt; dep[y]) swap(x, y);
+        return max(ans, root[t]-&gt;query_max(pre[x], pre[y]));
+    }
+} *hld;
+
+signed main() {
+    cin &gt;&gt; n &gt;&gt; m;
+
+    // SAME as 2nd: read edges first (0-indexed)
+    for (int i = 0; i &lt; n - 1; i++) {
+        int u, v;
+        cin &gt;&gt; u &gt;&gt; v;
+        u--; v--;
+        adj[u].push_back(v);
+        adj[v].push_back(u);
+    }
+
+    // SAME as 2nd: read (w, c) with w=b, c=a
+    for (int i = 0; i &lt; n; i++) {
+        cin &gt;&gt; w[i] &gt;&gt; c[i];
+        // assumes 0 &lt;= c[i] &lt; maxm
+    }
+
+    hld = new HLD();
+
+    for (int i = 0; i &lt; maxm; i++) root[i] = nullptr;
+
+    // build per-color segtree
+    for (int i = 0; i &lt; n; i++) {
+        if (root[c[i]] == nullptr) root[c[i]] = new SEG(0, n - 1);
+        root[c[i]]-&gt;update(pre[i], w[i]);
+    }
+
+    while (m--) {
+        int t, x, y;
+        cin &gt;&gt; t &gt;&gt; x &gt;&gt; y;
+        x--; // x is always 1-based in input queries in the original
+
+        if (t == 1) {
+            // change color of node x to y (same as 2nd)
+            root[c[x]]-&gt;update(pre[x], 0);
+            c[x] = y;
+            if (root[c[x]] == nullptr) root[c[x]] = new SEG(0, n - 1);
+            root[c[x]]-&gt;update(pre[x], w[x]);
+
+        } else if (t == 2) {
+            // change weight (same as 2nd)
+            w[x] = y;
+            root[c[x]]-&gt;update(pre[x], w[x]);
+
+        } else if (t == 3) {
+            // sum query (same as 2nd)
+            y--;
+            cout &lt;&lt; hld-&gt;query_sum_path(x, y) &lt;&lt; &#34;\n&#34;;
+
+        } else {
+            // max query (same as 2nd)
+            y--;
+            cout &lt;&lt; hld-&gt;query_max_path(x, y) &lt;&lt; &#34;\n&#34;;
+        }
+    }
+
+    return 0;
+}
+</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (31/31) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.99s</td>
+										<td class = "text-center">74MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.91s</td>
+										<td class = "text-center">74MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.30s</td>
+										<td class = "text-center">73MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.26s</td>
+										<td class = "text-center">73MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (69/69) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">26MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.99s</td>
+										<td class = "text-center">74MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.91s</td>
+										<td class = "text-center">74MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.30s</td>
+										<td class = "text-center">73MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.26s</td>
+										<td class = "text-center">73MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">2.00s</td>
+										<td class = "text-center">1600MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.56s</td>
+										<td class = "text-center">1440MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.91s</td>
+										<td class = "text-center">1560MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">1.91s</td>
+										<td class = "text-center">1549MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">10</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">2.00s</td>
+										<td class = "text-center">1670MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask2" >
+							<h6 style="margin: -2px">Subtask 3: (0/0) </h6>
+						</div>
+						
+						<div id="subtask2" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">26MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

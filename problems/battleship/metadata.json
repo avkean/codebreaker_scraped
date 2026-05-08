@@ -1,0 +1,82 @@
+{
+  "slug": "battleship",
+  "title": "Battleship",
+  "source_text": "HCI-NUSH NOI Selection 2022 ( errorgorn )",
+  "source_contest_link": "hcinushsel2022",
+  "authors": [
+    "errorgorn"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    100
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1IhjgwsAwaB-_lawNfY9d9VWGzLFvhp8QmES2RUTcTp8/edit#slide=id.g10e4846607c_4_36"
+  ],
+  "no_acs": 22,
+  "tags": [
+    "Bitmask",
+    "Constructive Algorithms",
+    "Divide and Conquer"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-50"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 50 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:09:35Z",
+  "troll_flags": []
+}

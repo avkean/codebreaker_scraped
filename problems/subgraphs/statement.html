@@ -1,0 +1,40 @@
+<h2>Problem Description</h2>
+<p>Given a graph of <i>N</i> nodes and <i>E</i> bidirectional edges, determine how many disjoint subgraphs there are in the graph. For this case, a portion of a graph is considered a subgraph if any 2 node in the portion are connected directly or indirectly. A node without any edges are also considered as a subgraph. Two disjoint subgraph will not have any edges in between any node of the first subgraph and any node of the second subgraph.</p>
+<p>The nodes are labelled from 0 to <i>N</i> - 1 and there will not be 2 edges between any 2 pairs of nodes.</p>
+<h2>Input</h2>
+<p>2 integers, <i>N</i> then <i>E</i></p>
+<p><i>E</i> lines consisting of 2 integers each, <i>A</i> and <i>B</i>. 0 ≤ <i>A</i> &lt; <i>B</i> &lt; <i>N</i>.</p>
+<h2>Output</h2>
+<p>A single integer, which is the number of disjoint subgraphs.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (45%): <i>N</i> = 1000, 0 ≤ <i>E</i> ≤ 10000.</p>
+<p>Subtask 2 (55%): <i>N</i> = 1000000, 0 ≤ <i>E</i> ≤ 1000000.</p>
+<p>Subtask 3 (0%): As per sample testcases</p>
+<h2>Sample Testcase 1</h2>
+<p>Input:
+</p><pre>
+5 3
+1 2
+3 4
+4 0
+</pre>
+<p>Output:
+</p><pre>
+2
+</pre>
+<p>Explanation:<br/>
+The graph above contains 2 disjoint subgraphs: {1, 2} and {0, 3, 4}
+</p>
+<h2>Sample Testcase 2</h2>
+<p>Input:
+</p><pre>
+5 4
+0 1
+1 2
+2 3
+3 4
+</pre>
+<p>Output:
+</p><pre>
+1
+</pre>

@@ -1,0 +1,181 @@
+<h2>Problem Description</h2>
+<p>
+Rar the cat has been down on pocket money lately. Therefore, he decided to deliver items in order to earn some extra pocket money. Since Rar the cat has a car capable of holding only up to <i>C</i> items, the delivery company he was working for (Fatdex) has allocated <i>C</i> items for him to deliver for the day.
+The items Fatdex allocated to Rar the cat is described using the following 2 integers, <i>D</i> (destination) and <i>M</i> (money earned). This means that Rar the cat would earn $<i>M</i> if he delivers the item to destination <i>D</i>. Rar the cat will start from location 0 and have to end the day at location 0. Due to this, there will be no 2 item with the same <i>D</i>.
+</p>
+<p>The world Rar the cat lives in can be described using a graph with <i>N</i> interconnected nodes and <i>E</i> edges, with places as nodes and labelled from 0 to <i>N-1</i> (inclusive). Roads will be edges and there will be a total of <i>E</i> edges, each defined as 3 integers, <i>A</i>, <i>B</i> and <i>V</i>, meaning that the distance from place <i>A</i> to place <i>B</i> is <i>V</i>m.</p>
+<p>However, Rar the cat's car also requires fuel to operate (and fuel costs money). The cost of fuel required to travel a road of distance <i>V</i>m would be $<i>V</i>. Therefore, you are supposed to find the greatest amount of money (net profit) Rar the cat can earn for the day by optimally choosing the items he delivers as well as the path taken! (If he makes a loss by delivering any combination of the items, his maximum net profit would be when he doesn't deliver anything, $0).</p>
+<h2>Input</h2>
+<p>You are to input from standard input.</p>
+<p>The first line of input consists of 3 integers, <i>C</i>, <i>N</i>, followed by <i>E</i>.</p>
+<p>The following <i>C</i> lines of input will consist of <i>D</i> and <i>M</i>, with each line describing 1 item for delivery.</p>
+<p>The subsequent <i>E</i> lines of input will consist of <i>A</i>, <i>B</i> followed by <i>V</i>, with each line describing the roads in between places. There will be no 2 roads between A and B (or B and A).</p>
+<h2>Output</h2>
+<p>Output a single integer to standard output, denoting Rar the cat's maximum earning for the day.</p>
+<h2>Limits</h2>
+<p>
+For all subtasks:
+</p><ul>
+<li>0 &lt; <i>C</i> &lt; <i>N</i></li>
+<li>0 ≤ <i>A</i>, <i>B</i> &lt; <i>N</i></li>
+<li>0 &lt; <i>V</i> ≤ 10000</li>
+<li>0 ≤ <i>D</i> &lt; <i>N</i></li>
+<li>0 ≤ <i>M</i> ≤ 1000000</li>
+</ul>
+<p>Subtask 1 (10%): <i>C</i> ≤ 8, N = <i>C</i>+1, 0 &lt; <i>E</i> ≤ 36</p>
+<p>Subtask 2 (18%): <i>C</i> ≤ 8, N ≤ 100, 0 &lt; <i>E</i> ≤ 4950</p>
+<p>Subtask 3 (19%): <i>C</i> ≤ 8, N ≤ 10000, 0 &lt; <i>E</i> ≤ 100000</p>
+<p>Subtask 4 (23%): <i>C</i> ≤ 13, N ≤ <i>C</i>+1, 0 &lt; <i>E</i> ≤ 91</p>
+<p>Subtask 5 (30%): <i>C</i> ≤ 13, N ≤ 10000, 0 &lt; <i>E</i> ≤ 100000</p>
+<p>Subtask 6 (0%): As per sample testcases.</p>
+<h2>Sample Testcase 1</h2>
+<p>Input:
+</p><pre>
+3 5 6
+1 5
+3 5
+4 25
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+<p>Output:
+</p><pre>
+17
+</pre>
+<p>$17 profit is obtained by choosing to deliver all the items optimally. The cheapest route to deliver all the items and return is 0-&gt;1-&gt;2-&gt;3-&gt;4-&gt;3-&gt;0, which costs $18 ($3+$2+$1+$5+$5+$2). The money earned from making those deliveries is $35 ($5+$5+$25) and thus the net profit is $17 ($35-$18).</p>
+<h2>Sample Testcase 2</h2>
+<p>Input:
+</p><pre>
+3 5 6
+1 5
+3 5
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+<p>Output:
+</p><pre>
+2
+</pre>
+<p>$2 profit is obtained by choosing to deliver only the first and second item. The cheapest route to deliver them is 0-&gt;1-&gt;2-&gt;3-&gt;0, which costs $8 ($3+$2+$1+$2). The money earned from making those deliveries is $10 ($5+$5) and thus the net profit is $2 ($10-$8).</p>
+<h2>Sample Testcase 3</h2>
+<p>Input:
+</p><pre>
+3 5 6
+1 3
+3 8
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+<p>Output:
+</p><pre>
+4
+</pre>
+<p>$4 profit is obtained by only delivering the second item. The cost for delivery is $4 and the money earned is $8, resulting in a net profit of $4.</p>
+<h2>Sample Testcase 4</h2>
+<p>Input:
+</p><pre>
+3 5 6
+1 3
+3 3
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+<p>Output:
+</p><pre>
+0
+</pre>
+<p>Making any deliveries will incur a loss to Rar the cat. Therefore, the wisest thing to do is to rest at home and earn $0.</p>
+<h2>Sample Testcase 5</h2>
+<b>This testcase adheres to the limits of subtask 4 and 5 only.</b>
+<p>Input:
+</p><pre>
+11 12 17
+1 3
+2 9
+3 5
+4 3
+5 7
+6 9
+7 10
+8 10
+9 1
+10 5
+11 20
+9 11 1
+9 10 2
+9 8 5
+9 6 5
+8 10 6
+8 7 3
+8 0 5
+8 1 1
+1 4 1
+2 4 4
+2 5 8
+0 5 3
+0 4 2
+5 6 7
+6 3 3
+7 0 8
+7 6 2
+</pre>
+<p>Output:
+</p><pre>
+36
+</pre>
+<p>By selecting to deliver all items except the 3rd item (D=3, M=5), Rar the cat earns $77. He then delivers these items optimally by going in this order: 0 -$3-&gt; 5 -$8-&gt; 2 -$4-&gt; 4 -$1-&gt; 1 -$1-&gt; 8 -$3-&gt; 7 -$2-&gt; 6 -$5-&gt; 9 -$1-&gt; 11 -$1-&gt; 9 -$2-&gt; 10 -$6-&gt; 8 -$1-&gt; 1 -$1-&gt; 4 -$2-&gt; 0. This results in a fuel cost of $41, which translates to a net profit of $36 ($77-$41). This is the most amount of money Rar the cat can earn for this day. Do note that if Rar the cat decides to deliver all the items, he would earn $1 less than optimal ($35) instead.</p>
+<h2>Sample Testcase 6</h2>
+<b>This subtask adheres to the limits of subtask 2, 3 and 5 only.</b>
+<p>Input:
+</p><pre>
+7 12 17
+1 3
+2 9
+4 3
+6 9
+8 10
+9 1
+10 5
+9 11 1
+9 10 2
+9 8 5
+9 6 5
+8 10 6
+8 7 3
+8 0 5
+8 1 1
+1 4 1
+2 4 4
+2 5 8
+0 5 3
+0 4 2
+5 6 7
+6 3 3
+7 0 8
+7 6 2
+</pre>
+<p>Output:
+</p><pre>
+9
+</pre>
+<p>
+One of the most optimal way to earn the most money is to deliver items 1 (D=1, M=3), 2 (D=2, M=9), 3 (D=4, M=3) and 5 (D=8, M=10) in which Rar the cat would earn $25. However, fuel would cost $16 from taking the path 0 -&gt; 4 -&gt; 1 -&gt; 8 -&gt; 1 -&gt; 4 -&gt; 2 -&gt; 4 -&gt; 0, resulting in the net profit of $9.</p>

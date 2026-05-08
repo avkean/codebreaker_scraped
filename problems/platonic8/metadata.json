@@ -1,0 +1,107 @@
+{
+  "slug": "platonic8",
+  "title": "Platonic Array",
+  "source_text": "CatOI 2025 (Public Mirror) ( popperoni , blackscreen1 )",
+  "source_contest_link": "catoi2025",
+  "authors": [
+    "popperoni",
+    "blackscreen1"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    0,
+    12,
+    11,
+    10,
+    9,
+    8,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "editorials": [
+    "https://www.canva.com/design/DAG4q6mJWWA/uFXKzX4a21np_UEoaaI7ZA/edit?utm_content=DAG4q6mJWWA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+  ],
+  "no_acs": 9,
+  "tags": [
+    "Adhoc",
+    "Binary Search",
+    "Brute Force",
+    "Constructive Algorithms",
+    "Divide and Conquer",
+    "Dynamic Programming",
+    "Information Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "227",
+    "1-1",
+    "2-26",
+    "27-51",
+    "52-76",
+    "77-101",
+    "102-126",
+    "127-151",
+    "152-176",
+    "177-201",
+    "202-226"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 227 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:04:05Z",
+  "troll_flags": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "watchmen",
+  "title": "watchmen",
+  "source_text": "BOI 2021",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 4.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    5,
+    10,
+    10,
+    10,
+    25,
+    20,
+    20,
+    0
+  ],
+  "editorials": [
+    "https://www.boi2021.de/wp-content/uploads/2021/04/watchmen-spoiler.pdf"
+  ],
+  "no_acs": 1,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "4-9",
+    "4-15",
+    "4-22",
+    "4-28",
+    "1-15,29-41",
+    "1-22,29-48",
+    "1-55",
+    "1-3"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 55 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:19:40Z",
+  "troll_flags": []
+}

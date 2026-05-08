@@ -1,0 +1,32 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat has a list of <i>N</i> dots on a piece of paper. He asked <i>K</i> other cats to draw lines on the piece of paper such that each cat will connect all the dots once. The cats are known to draw the shortest total distance of lines to achieve their objective (connect all the dots). However, a cat cannot draw another line between a point A and point B directly if a line has been already drawn between point A and point B by a previous cat (or itself). (Each cat must connect all the dots without drawing over another cat's lines in successive order and each cat will always minimize the total distance it draws during its turn.)</p>
+<p>
+Your task is to find the largest number of cats (maximum <i>K</i>) that Rar the Cat can ask to draw in successive order.
+</p><h2>Input</h2>
+<p>The first line of input consists of a single integer, <i>N</i>.</p>
+<p>The following <i>N</i> lines consists of 2 integers each: <i>X</i> followed by <i>Y</i>. They are the X and Y co-ordinates of the point. There will be a total of <i>N</i> points described by <i>N</i> lines. <i>X</i> and <i>Y</i> will both have a difference of not more than 1million from 0.</p>
+<h2>Output</h2>
+<p>Output the maximum <i>K</i>, the maximum number of other cats Rar the Cat can ask.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (10%): 0 &lt; <i>N</i> ≤ 10</p>
+<p>Subtask 2 (21%): 0 &lt; <i>N</i> ≤ 100</p>
+<p>Subtask 3 (22%): 0 &lt; <i>N</i> ≤ 500</p>
+<p>Subtask 4 (47%): 0 &lt; <i>N</i> ≤ 1000</p>
+<p>Subtask 5 (0%): As per Sample Testcases.</p>
+<h2>Sample Testcase 1</h2>
+<p>
+Input: 
+</p><pre>
+4
+0 0
+0 2
+2 0
+1 1
+</pre>
+Output:
+<pre>
+1
+</pre>
+Explanation:<br/>
+Rar the Cat can ask one cat to draw, and the first cat will draw lines between (0, 0) to (1, 1), (0, 2) to (1, 1), (2, 0) to (1, 1). This will 
+However, Rar the Cat cannot ask another cat to draw as no line can be drawn to the point (1, 1) already.

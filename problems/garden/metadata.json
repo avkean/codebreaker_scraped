@@ -1,0 +1,97 @@
+{
+  "slug": "garden",
+  "title": "Garden Cat",
+  "source_text": "RI November Course Stage 2 Selection Test 2022 ( tux , ryangohca )",
+  "source_contest_link": "rinovsel2022",
+  "authors": [
+    "tux",
+    "ryangohca"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    1,
+    2,
+    5,
+    5,
+    13,
+    35,
+    9,
+    30,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1-b4ZTnm_bKa-U4eCwiAnYteF-6XTxYb801eTqVuNIoQ/edit?usp=sharing"
+  ],
+  "no_acs": 56,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-5",
+    "6-10",
+    "11-20",
+    "21-30",
+    "1-2,31-51,6-10",
+    "1-2,31-84,21-30,6-10",
+    "6-10,85-95",
+    "1-2,31-84,96-126,3-30,85-95",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 126 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:46:50Z",
+  "troll_flags": []
+}

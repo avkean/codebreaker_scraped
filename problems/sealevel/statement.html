@@ -1,0 +1,67 @@
+<h2>Problem Description</h2>
+<p>Cats like to sit in high places. It is not uncommon to see cats climbing trees or furniture in order to lie on the top-most area within their feline reach. Rar the Cat is no exception. However, he does not know how high is one area relative to another.</p>
+<p>Height is measured in centimetres (cm) above sea level and Rar the Cat does not know the absolute height of any place. However, he knows that area <i>B<sub>i</sub></i> will be higher than area <i>A<sub>i</sub></i>  by <i>H<sub>i</sub></i> centimetres because he needs to jump <i>H<sub>i</sub></i> to get from area <i>A<sub>i</sub></i> to <i>B<sub>i</sub></i>. There will be <i>N</i> areas in total with <i>N-1</i> such descriptions. Areas are labelled from <i>1</i> to <i>N</i> and 0 &lt; <i>A</i>, <i>B</i> ≤ <i>N</i> where <i>A</i> ≠ <i>B</i>. Also, all <i>H<sub>i</sub></i> will satisfy the following range 0 ≤ <i>H<sub>i</sub></i> ≤ 10<sup>6</sup>.</p>
+<p>Rar the Cat also has <i>Q</i> queries, each consisting 2 integers <i>X</i> and <i>Y</i>. He wants to know the height of area <i>Y</i> with respect to area <i>X</i>. Do note that 0 &lt; <i>X</i>, <i>Y</i> ≤ <i>N</i> but <i>X</i> can be equal to <i>Y</i>. In the event that area <i>Y</i> is lower than area <i>X</i>, please output a negative number. Otherwise, output a positive number.</p>
+<p>It is guaranteed that the relative heights of all pairs of areas can be computed from the data provided in the input. To be precise, the graph provided will be connected and has <i>N-1</i> edges connecting <i>N</i> nodes in total.</p>
+<h2>Input</h2>
+<p>The first line of input will contain 1 integer, <i>N</i>.</p>
+<p>The following <i>N-1</i> lines of input will contain 3 integers each, with the <i>i<sup>th</sup></i> line containing <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> and <i>H<sub>i</sub></i>.</p>
+<p>The next line will contain a single integer, <i>Q</i>.</p>
+<p>The following <i>Q</i> lines will contain 2 integers each, <i>X</i> and <i>Y</i>.</p>
+<h2>Output</h2>
+<p>For each line of queries, you are supposed to output the relative heights of area <i>Y</i> compared to area <i>X</i>, in centimetres, one line per query.</p>
+<h2>Subtasks</h2>
+<p>For all subtasks, <i>Q</i> ≤ 100000.</p>
+<p>Subtask 1 (7%): 0 &lt; <i>N</i> ≤ 500. 
+</p><p>Subtask 2 (27%): 0 &lt; <i>N</i> ≤ 2000. No further restrictions.</p>
+<p>Subtask 3 (19%): 0 &lt; <i>N</i> ≤ 100000. However, for each description, <i>A</i> = <i>B-1</i> and the descriptions will be provided in increasing order of <i>A</i>. Refer to Sample Input 1 for more clarity.</p>
+<p>Subtask 4 (47%): 0 &lt; <i>N</i> ≤ 100000. No further restrictions.</p>
+<p>Subtask 5 (0%): Sample Testcases </p>
+<h2>Sample Input 1</h2>
+<pre>
+5
+1 2 1
+2 3 2
+3 4 3
+4 5 4
+8
+1 1
+1 2
+1 3
+3 1
+1 5
+5 1
+5 3
+3 5
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+0
+1
+3
+-3
+10
+-10
+-7
+7
+</pre>
+<h2>Note for Sample Testcase 1</h2>
+<p>The input for subtask 2 will be similar in structure to sample testcase 1.</p>
+<h2>Sample Input 2</h2>
+<pre>
+5
+2 3 5
+4 2 2
+4 1 3
+5 2 10
+3
+1 2
+3 5
+1 3
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+-1
+-15
+4
+</pre>

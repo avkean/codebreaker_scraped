@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/hld"> hld </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/Hengweezy"> Hengweezy </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2026-03-13 21:40:58 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.29 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>38.1 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+#define int long long
+
+// ─── Lazy segment tree: range add, range sum ───────────────────────────────
+struct Node {
+    int start, end, m;
+    int val = 0, lazy = 0;
+    Node *l, *r;
+
+    Node(int _s, int _e) : start(_s), end(_e), m((_s+_e)/2), val(0), lazy(0) {
+        if (start != end) {
+            l = new Node(start, m);
+            r = new Node(m+1, end);
+        }
+    }
+
+    void prop() {
+        if (!lazy) return;
+        val += lazy * (end - start + 1);
+        if (start != end) { l-&gt;lazy += lazy; r-&gt;lazy += lazy; }
+        lazy = 0;
+    }
+
+    void update(int i, int j, int k) {
+        prop();
+        if (i &gt; j) return;
+        if (start == i &amp;&amp; end == j) { lazy += k; return; }
+        if (j &lt;= m)       l-&gt;update(i, j, k);
+        else if (i &gt; m)   r-&gt;update(i, j, k);
+        else { l-&gt;update(i, m, k); r-&gt;update(m+1, j, k); }
+        l-&gt;prop(); r-&gt;prop();
+        val = l-&gt;val + r-&gt;val;
+    }
+
+    int query(int i, int j) {
+        prop();
+        if (i &gt; j) return 0;
+        if (start == i &amp;&amp; end == j) return val;
+        if (j &lt;= m)     return l-&gt;query(i, j);
+        if (i &gt; m)      return r-&gt;query(i, j);
+        return l-&gt;query(i, m) + r-&gt;query(m+1, j);
+    }
+};
+
+// ─── Tree globals ──────────────────────────────────────────────────────────
+const int MAXN = 100005;
+const int LOG  = 17;
+
+int n, m;
+int a[MAXN];
+vector&lt;int&gt; adj[MAXN];
+
+int depth[MAXN];
+int subtreesize[MAXN];
+int directpar[MAXN];
+int heavypar[MAXN];   // head of heavy chain
+int pre[MAXN];        // DFS entry (1-indexed counter)
+int post[MAXN];       // DFS exit
+int up[MAXN][LOG];    // binary lifting table
+int counter_dfs = 0;
+
+int currentRoot = 1;
+Node *seg;
+
+// ─── DFS 1: subtree sizes, heavy child ordering ───────────────────────────
+void dfs_ss(int node, int par) {
+    if (adj[node].size() &gt;= 2 &amp;&amp; adj[node][0] == par)
+        swap(adj[node][0], adj[node][1]);
+    subtreesize[node] = 1;
+    for (auto &amp;child : adj[node]) {
+        if (child == par) continue;
+        depth[child] = depth[node] + 1;
+        directpar[child] = node;
+        dfs_ss(child, node);
+        subtreesize[node] += subtreesize[child];
+        if (subtreesize[child] &gt; subtreesize[adj[node][0]])
+            swap(adj[node][0], child);
+    }
+}
+
+// ─── DFS 2: HLD preorder labels ───────────────────────────────────────────
+void dfs_hld(int node, int par) {
+    pre[node] = ++counter_dfs;
+    for (auto child : adj[node]) {
+        if (child == par) continue;
+        heavypar[child] = (child == adj[node][0]) ? heavypar[node] : child;
+        dfs_hld(child, node);
+    }
+    post[node] = counter_dfs;
+}
+
+// ─── Binary lifting setup ─────────────────────────────────────────────────
+void build_lifting() {
+    up[1][0] = 1;
+    for (int v = 2; v &lt;= n; v++) up[v][0] = directpar[v];
+    for (int j = 1; j &lt; LOG; j++)
+        for (int v = 1; v &lt;= n; v++)
+            up[v][j] = up[up[v][j-1]][j-1];
+}
+
+// ─── LCA in the ORIGINAL rooted tree (root=1) ────────────────────────────
+int lca(int u, int v) {
+    if (depth[u] &lt; depth[v]) swap(u, v);
+    int diff = depth[u] - depth[v];
+    for (int j = 0; j &lt; LOG; j++)
+        if ((diff &gt;&gt; j) &amp; 1) u = up[u][j];
+    if (u == v) return u;
+    for (int j = LOG-1; j &gt;= 0; j--)
+        if (up[u][j] != up[v][j]) { u = up[u][j]; v = up[v][j]; }
+    return up[u][0];
+}
+
+// ─── Ancestor check (O(1)) ───────────────────────────────────────────────
+bool isAncestor(int u, int v) {
+    // Is u an ancestor of v in the ORIGINAL tree?
+    return pre[u] &lt;= pre[v] &amp;&amp; post[v] &lt;= post[u];
+}
+
+// ─── Lift k steps from v ─────────────────────────────────────────────────
+int kthAncestor(int v, int k) {
+    for (int j = 0; j &lt; LOG; j++)
+        if ((k &gt;&gt; j) &amp; 1) v = up[v][j];
+    return v;
+}
+
+// ─── LCA in the VIRTUAL rerooted tree ─────────────────────────────────────
+// The virtual LCA of u,v when root = r is:
+//   one of: lca(u,v), lca(u,r), lca(v,r)  — whichever is deepest
+int virtualLCA(int u, int v) {
+    int r = currentRoot;
+    int l1 = lca(u, v);
+    int l2 = lca(u, r);
+    int l3 = lca(v, r);
+    // pick the deepest one
+    int ans = l1;
+    if (depth[l2] &gt; depth[ans]) ans = l2;
+    if (depth[l3] &gt; depth[ans]) ans = l3;
+    return ans;
+}
+
+// ─── HLD path update / query in original tree ────────────────────────────
+// Operates on NODE values (nodes, not edges)
+// Includes both endpoints.
+void hldUpdate(int u, int v, int k) {
+    while (heavypar[u] != heavypar[v]) {
+        if (depth[heavypar[u]] &lt; depth[heavypar[v]]) swap(u, v);
+        seg-&gt;update(pre[heavypar[u]], pre[u], k);
+        u = directpar[heavypar[u]];
+    }
+    if (depth[u] &gt; depth[v]) swap(u, v);
+    seg-&gt;update(pre[u], pre[v], k);   // include both endpoints
+}
+
+int hldQuery(int u, int v) {
+    int sum = 0;
+    while (heavypar[u] != heavypar[v]) {
+        if (depth[heavypar[u]] &lt; depth[heavypar[v]]) swap(u, v);
+        sum += seg-&gt;query(pre[heavypar[u]], pre[u]);
+        u = directpar[heavypar[u]];
+    }
+    if (depth[u] &gt; depth[v]) swap(u, v);
+    sum += seg-&gt;query(pre[u], pre[v]);
+    return sum;
+}
+
+// ─── Subtree update/query with virtual rerooting ─────────────────────────
+// &#34;Subtree of u&#34; in the rerooted tree = all nodes of the rerooted tree
+// whose path to the virtual root passes through u after leaving u.
+//
+// Case A: u is NOT an ancestor of currentRoot in original tree
+//         → subtree(u) = original subtree = [pre[u], post[u]]
+//
+// Case B: u IS an ancestor of currentRoot (or u == currentRoot)
+//         → subtree(u) = entire tree MINUS the original subtree of
+//           the child of u that contains currentRoot
+//           child c = kthAncestor(currentRoot, depth[currentRoot]-depth[u]-1)
+
+// Returns the &#34;child of u toward currentRoot&#34; — the node just below u
+// on the path from u to currentRoot in original tree.
+int childTowardRoot(int u) {
+    // lift currentRoot up by (depth[currentRoot] - depth[u] - 1) steps
+    return kthAncestor(currentRoot, depth[currentRoot] - depth[u] - 1);
+}
+
+void subtreeUpdate(int u, int k) {
+    if (!isAncestor(u, currentRoot)) {
+        // Case A: normal subtree
+        seg-&gt;update(pre[u], post[u], k);
+    } else {
+        // Case B: whole tree minus the child-subtree containing currentRoot
+        // whole tree = [pre[1], post[1]] = [1, n]  (always true for root=1 original)
+        seg-&gt;update(1, n, k);
+        if (u != currentRoot) {
+            int c = childTowardRoot(u);
+            seg-&gt;update(pre[c], post[c], -k);
+        }
+    }
+}
+
+int subtreeQuery(int u) {
+    if (!isAncestor(u, currentRoot)) {
+        return seg-&gt;query(pre[u], post[u]);
+    } else {
+        int total = seg-&gt;query(1, n);
+        if (u == currentRoot) return total;
+        int c = childTowardRoot(u);
+        return total - seg-&gt;query(pre[c], post[c]);
+    }
+}
+
+// ─── Path update/query with virtual rerooting ─────────────────────────────
+// Path u→v passes through virtualLCA(u,v) = l.
+// We decompose into original-tree paths: u→l and v→l.
+// IMPORTANT: hldUpdate/hldQuery climb from a node UP toward the original root.
+// They work correctly when both endpoints are in an ancestor-descendant relationship
+// OR when the HLD chain-climbing naturally handles arbitrary pairs.
+// The existing hldUpdate/hldQuery already handles arbitrary u,v by climbing
+// until same chain — this works as long as we pass the ORIGINAL-tree LCA, not virtual.
+//
+// For virtual rerooting: we split the path at virtualLCA l.
+// To query u→l in original tree: l must be original ancestor of u.
+// If l = virtualLCA(u,v,r) and l is NOT original ancestor of u, we need to rethink.
+//
+// Actually the correct decomposition:
+// The path u→v in the virtual tree = u→l + l→v (l = virtualLCA).
+// In original tree terms:
+//   if l is original ancestor of u: path u→l goes &#34;up&#34; in original tree ✓
+//   if l is NOT original ancestor of u (impossible! virtualLCA is always original ancestor
+//      of at least one endpoint, and IS the deepest node on path u→v)
+// 
+// Wait: virtualLCA(u,v,r) is one of lca(u,v), lca(u,r), lca(v,r).
+// It IS always an original-tree ancestor of both u and v? NO.
+// e.g. lca(u,r) is original ancestor of u but not necessarily v.
+// So we cannot just do hldPath(u,l) + hldPath(v,l).
+//
+// CORRECT approach: just do a plain path u→v in the virtual tree by finding
+// virtual LCA l, then:
+//   path(u→v) = path(u → original_lca(u,v)) UNION adjusted segments.
+//
+// SIMPLEST correct approach: use the fact that the path u→v in ANY rooting
+// of the same tree has the same NODE SET. The nodes on path u→v are fixed
+// regardless of root. Only the direction/root changes.
+// So: just use the original hldUpdate/hldQuery directly on u and v!
+// The original hld functions already find the path between ANY two nodes.
+
+void pathUpdate(int u, int v, int k) {
+    hldUpdate(u, v, k);
+}
+
+int pathQuery(int u, int v) {
+    return hldQuery(u, v);
+}
+
+// ─── Main ─────────────────────────────────────────────────────────────────
+signed main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+
+    cin &gt;&gt; n;
+    for (int i = 1; i &lt;= n; i++) cin &gt;&gt; a[i];
+
+    for (int i = 2; i &lt;= n; i++) {
+        int p; cin &gt;&gt; p;
+        adj[p].push_back(i);
+        adj[i].push_back(p);
+    }
+
+    depth[1] = 0;
+    directpar[1] = 1;
+    dfs_ss(1, -1);
+    heavypar[1] = 1;
+    dfs_hld(1, -1);
+    build_lifting();
+
+    seg = new Node(1, n);
+
+    // Load initial weights
+    for (int i = 1; i &lt;= n; i++)
+        seg-&gt;update(pre[i], pre[i], a[i]);
+
+    cin &gt;&gt; m;
+    while (m--) {
+        int type; cin &gt;&gt; type;
+        if (type == 1) {
+            int u; cin &gt;&gt; u;
+            currentRoot = u;
+        } else if (type == 2) {
+            int u, v, k; cin &gt;&gt; u &gt;&gt; v &gt;&gt; k;
+            pathUpdate(u, v, k);
+        } else if (type == 3) {
+            int u, k; cin &gt;&gt; u &gt;&gt; k;
+            subtreeUpdate(u, k);
+        } else if (type == 4) {
+            int u, v; cin &gt;&gt; u &gt;&gt; v;
+            cout &lt;&lt; pathQuery(u, v) &lt;&lt; &#39;\n&#39;;
+        } else {
+            int u; cin &gt;&gt; u;
+            cout &lt;&lt; subtreeQuery(u) &lt;&lt; &#39;\n&#39;;
+        }
+    }
+}</textarea> 
+							<p id="codestorage" hidden>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+#define int long long
+
+// ─── Lazy segment tree: range add, range sum ───────────────────────────────
+struct Node {
+    int start, end, m;
+    int val = 0, lazy = 0;
+    Node *l, *r;
+
+    Node(int _s, int _e) : start(_s), end(_e), m((_s+_e)/2), val(0), lazy(0) {
+        if (start != end) {
+            l = new Node(start, m);
+            r = new Node(m+1, end);
+        }
+    }
+
+    void prop() {
+        if (!lazy) return;
+        val += lazy * (end - start + 1);
+        if (start != end) { l-&gt;lazy += lazy; r-&gt;lazy += lazy; }
+        lazy = 0;
+    }
+
+    void update(int i, int j, int k) {
+        prop();
+        if (i &gt; j) return;
+        if (start == i &amp;&amp; end == j) { lazy += k; return; }
+        if (j &lt;= m)       l-&gt;update(i, j, k);
+        else if (i &gt; m)   r-&gt;update(i, j, k);
+        else { l-&gt;update(i, m, k); r-&gt;update(m+1, j, k); }
+        l-&gt;prop(); r-&gt;prop();
+        val = l-&gt;val + r-&gt;val;
+    }
+
+    int query(int i, int j) {
+        prop();
+        if (i &gt; j) return 0;
+        if (start == i &amp;&amp; end == j) return val;
+        if (j &lt;= m)     return l-&gt;query(i, j);
+        if (i &gt; m)      return r-&gt;query(i, j);
+        return l-&gt;query(i, m) + r-&gt;query(m+1, j);
+    }
+};
+
+// ─── Tree globals ──────────────────────────────────────────────────────────
+const int MAXN = 100005;
+const int LOG  = 17;
+
+int n, m;
+int a[MAXN];
+vector&lt;int&gt; adj[MAXN];
+
+int depth[MAXN];
+int subtreesize[MAXN];
+int directpar[MAXN];
+int heavypar[MAXN];   // head of heavy chain
+int pre[MAXN];        // DFS entry (1-indexed counter)
+int post[MAXN];       // DFS exit
+int up[MAXN][LOG];    // binary lifting table
+int counter_dfs = 0;
+
+int currentRoot = 1;
+Node *seg;
+
+// ─── DFS 1: subtree sizes, heavy child ordering ───────────────────────────
+void dfs_ss(int node, int par) {
+    if (adj[node].size() &gt;= 2 &amp;&amp; adj[node][0] == par)
+        swap(adj[node][0], adj[node][1]);
+    subtreesize[node] = 1;
+    for (auto &amp;child : adj[node]) {
+        if (child == par) continue;
+        depth[child] = depth[node] + 1;
+        directpar[child] = node;
+        dfs_ss(child, node);
+        subtreesize[node] += subtreesize[child];
+        if (subtreesize[child] &gt; subtreesize[adj[node][0]])
+            swap(adj[node][0], child);
+    }
+}
+
+// ─── DFS 2: HLD preorder labels ───────────────────────────────────────────
+void dfs_hld(int node, int par) {
+    pre[node] = ++counter_dfs;
+    for (auto child : adj[node]) {
+        if (child == par) continue;
+        heavypar[child] = (child == adj[node][0]) ? heavypar[node] : child;
+        dfs_hld(child, node);
+    }
+    post[node] = counter_dfs;
+}
+
+// ─── Binary lifting setup ─────────────────────────────────────────────────
+void build_lifting() {
+    up[1][0] = 1;
+    for (int v = 2; v &lt;= n; v++) up[v][0] = directpar[v];
+    for (int j = 1; j &lt; LOG; j++)
+        for (int v = 1; v &lt;= n; v++)
+            up[v][j] = up[up[v][j-1]][j-1];
+}
+
+// ─── LCA in the ORIGINAL rooted tree (root=1) ────────────────────────────
+int lca(int u, int v) {
+    if (depth[u] &lt; depth[v]) swap(u, v);
+    int diff = depth[u] - depth[v];
+    for (int j = 0; j &lt; LOG; j++)
+        if ((diff &gt;&gt; j) &amp; 1) u = up[u][j];
+    if (u == v) return u;
+    for (int j = LOG-1; j &gt;= 0; j--)
+        if (up[u][j] != up[v][j]) { u = up[u][j]; v = up[v][j]; }
+    return up[u][0];
+}
+
+// ─── Ancestor check (O(1)) ───────────────────────────────────────────────
+bool isAncestor(int u, int v) {
+    // Is u an ancestor of v in the ORIGINAL tree?
+    return pre[u] &lt;= pre[v] &amp;&amp; post[v] &lt;= post[u];
+}
+
+// ─── Lift k steps from v ─────────────────────────────────────────────────
+int kthAncestor(int v, int k) {
+    for (int j = 0; j &lt; LOG; j++)
+        if ((k &gt;&gt; j) &amp; 1) v = up[v][j];
+    return v;
+}
+
+// ─── LCA in the VIRTUAL rerooted tree ─────────────────────────────────────
+// The virtual LCA of u,v when root = r is:
+//   one of: lca(u,v), lca(u,r), lca(v,r)  — whichever is deepest
+int virtualLCA(int u, int v) {
+    int r = currentRoot;
+    int l1 = lca(u, v);
+    int l2 = lca(u, r);
+    int l3 = lca(v, r);
+    // pick the deepest one
+    int ans = l1;
+    if (depth[l2] &gt; depth[ans]) ans = l2;
+    if (depth[l3] &gt; depth[ans]) ans = l3;
+    return ans;
+}
+
+// ─── HLD path update / query in original tree ────────────────────────────
+// Operates on NODE values (nodes, not edges)
+// Includes both endpoints.
+void hldUpdate(int u, int v, int k) {
+    while (heavypar[u] != heavypar[v]) {
+        if (depth[heavypar[u]] &lt; depth[heavypar[v]]) swap(u, v);
+        seg-&gt;update(pre[heavypar[u]], pre[u], k);
+        u = directpar[heavypar[u]];
+    }
+    if (depth[u] &gt; depth[v]) swap(u, v);
+    seg-&gt;update(pre[u], pre[v], k);   // include both endpoints
+}
+
+int hldQuery(int u, int v) {
+    int sum = 0;
+    while (heavypar[u] != heavypar[v]) {
+        if (depth[heavypar[u]] &lt; depth[heavypar[v]]) swap(u, v);
+        sum += seg-&gt;query(pre[heavypar[u]], pre[u]);
+        u = directpar[heavypar[u]];
+    }
+    if (depth[u] &gt; depth[v]) swap(u, v);
+    sum += seg-&gt;query(pre[u], pre[v]);
+    return sum;
+}
+
+// ─── Subtree update/query with virtual rerooting ─────────────────────────
+// &#34;Subtree of u&#34; in the rerooted tree = all nodes of the rerooted tree
+// whose path to the virtual root passes through u after leaving u.
+//
+// Case A: u is NOT an ancestor of currentRoot in original tree
+//         → subtree(u) = original subtree = [pre[u], post[u]]
+//
+// Case B: u IS an ancestor of currentRoot (or u == currentRoot)
+//         → subtree(u) = entire tree MINUS the original subtree of
+//           the child of u that contains currentRoot
+//           child c = kthAncestor(currentRoot, depth[currentRoot]-depth[u]-1)
+
+// Returns the &#34;child of u toward currentRoot&#34; — the node just below u
+// on the path from u to currentRoot in original tree.
+int childTowardRoot(int u) {
+    // lift currentRoot up by (depth[currentRoot] - depth[u] - 1) steps
+    return kthAncestor(currentRoot, depth[currentRoot] - depth[u] - 1);
+}
+
+void subtreeUpdate(int u, int k) {
+    if (!isAncestor(u, currentRoot)) {
+        // Case A: normal subtree
+        seg-&gt;update(pre[u], post[u], k);
+    } else {
+        // Case B: whole tree minus the child-subtree containing currentRoot
+        // whole tree = [pre[1], post[1]] = [1, n]  (always true for root=1 original)
+        seg-&gt;update(1, n, k);
+        if (u != currentRoot) {
+            int c = childTowardRoot(u);
+            seg-&gt;update(pre[c], post[c], -k);
+        }
+    }
+}
+
+int subtreeQuery(int u) {
+    if (!isAncestor(u, currentRoot)) {
+        return seg-&gt;query(pre[u], post[u]);
+    } else {
+        int total = seg-&gt;query(1, n);
+        if (u == currentRoot) return total;
+        int c = childTowardRoot(u);
+        return total - seg-&gt;query(pre[c], post[c]);
+    }
+}
+
+// ─── Path update/query with virtual rerooting ─────────────────────────────
+// Path u→v passes through virtualLCA(u,v) = l.
+// We decompose into original-tree paths: u→l and v→l.
+// IMPORTANT: hldUpdate/hldQuery climb from a node UP toward the original root.
+// They work correctly when both endpoints are in an ancestor-descendant relationship
+// OR when the HLD chain-climbing naturally handles arbitrary pairs.
+// The existing hldUpdate/hldQuery already handles arbitrary u,v by climbing
+// until same chain — this works as long as we pass the ORIGINAL-tree LCA, not virtual.
+//
+// For virtual rerooting: we split the path at virtualLCA l.
+// To query u→l in original tree: l must be original ancestor of u.
+// If l = virtualLCA(u,v,r) and l is NOT original ancestor of u, we need to rethink.
+//
+// Actually the correct decomposition:
+// The path u→v in the virtual tree = u→l + l→v (l = virtualLCA).
+// In original tree terms:
+//   if l is original ancestor of u: path u→l goes &#34;up&#34; in original tree ✓
+//   if l is NOT original ancestor of u (impossible! virtualLCA is always original ancestor
+//      of at least one endpoint, and IS the deepest node on path u→v)
+// 
+// Wait: virtualLCA(u,v,r) is one of lca(u,v), lca(u,r), lca(v,r).
+// It IS always an original-tree ancestor of both u and v? NO.
+// e.g. lca(u,r) is original ancestor of u but not necessarily v.
+// So we cannot just do hldPath(u,l) + hldPath(v,l).
+//
+// CORRECT approach: just do a plain path u→v in the virtual tree by finding
+// virtual LCA l, then:
+//   path(u→v) = path(u → original_lca(u,v)) UNION adjusted segments.
+//
+// SIMPLEST correct approach: use the fact that the path u→v in ANY rooting
+// of the same tree has the same NODE SET. The nodes on path u→v are fixed
+// regardless of root. Only the direction/root changes.
+// So: just use the original hldUpdate/hldQuery directly on u and v!
+// The original hld functions already find the path between ANY two nodes.
+
+void pathUpdate(int u, int v, int k) {
+    hldUpdate(u, v, k);
+}
+
+int pathQuery(int u, int v) {
+    return hldQuery(u, v);
+}
+
+// ─── Main ─────────────────────────────────────────────────────────────────
+signed main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+
+    cin &gt;&gt; n;
+    for (int i = 1; i &lt;= n; i++) cin &gt;&gt; a[i];
+
+    for (int i = 2; i &lt;= n; i++) {
+        int p; cin &gt;&gt; p;
+        adj[p].push_back(i);
+        adj[i].push_back(p);
+    }
+
+    depth[1] = 0;
+    directpar[1] = 1;
+    dfs_ss(1, -1);
+    heavypar[1] = 1;
+    dfs_hld(1, -1);
+    build_lifting();
+
+    seg = new Node(1, n);
+
+    // Load initial weights
+    for (int i = 1; i &lt;= n; i++)
+        seg-&gt;update(pre[i], pre[i], a[i]);
+
+    cin &gt;&gt; m;
+    while (m--) {
+        int type; cin &gt;&gt; type;
+        if (type == 1) {
+            int u; cin &gt;&gt; u;
+            currentRoot = u;
+        } else if (type == 2) {
+            int u, v, k; cin &gt;&gt; u &gt;&gt; v &gt;&gt; k;
+            pathUpdate(u, v, k);
+        } else if (type == 3) {
+            int u, k; cin &gt;&gt; u &gt;&gt; k;
+            subtreeUpdate(u, k);
+        } else if (type == 4) {
+            int u, v; cin &gt;&gt; u &gt;&gt; v;
+            cout &lt;&lt; pathQuery(u, v) &lt;&lt; &#39;\n&#39;;
+        } else {
+            int u; cin &gt;&gt; u;
+            cout &lt;&lt; subtreeQuery(u) &lt;&lt; &#39;\n&#39;;
+        }
+    }
+}</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (0/0) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (100/100) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">4MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">7MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.02s</td>
+										<td class = "text-center">11MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.08s</td>
+										<td class = "text-center">17MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.15s</td>
+										<td class = "text-center">24MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.23s</td>
+										<td class = "text-center">31MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">10</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.26s</td>
+										<td class = "text-center">38MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">11</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.29s</td>
+										<td class = "text-center">38MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

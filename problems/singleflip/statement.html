@@ -1,0 +1,50 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+
+<p>Given two permutations \(A\) and \(B\) of length \(N\). You have to select an index \(x\) (\(1 \le x \le N\)) and swap the values of \(A_x\) and \(B_x\). Count the number of indices \(x\) that allows \(A\) and \(B\) to remain as permutations after swapping the index.</p>
+<p>Note: A permutation of length \(N\) is a sequence of \(N\) integers from \(1\) to \(N\) such that each element appears exactly once in the sequence.</p>
+
+<ul>
+<li>\(1 \le N \le 100\)</li>
+<li>\(1 \le A_i \le N\)</li>
+<li>\(1 \le B_i \le N\)</li>
+<li>\(A\) and \(B\) are permutations.</li>
+</ul>
+
+<pre>
+N
+A<sub>1</sub> A<sub>2</sub> … A<sub>N</sub>
+B<sub>1</sub> B<sub>2</sub> … B<sub>N</sub>
+</pre>
+
+<p>A single integer representing the number of indices such that \(A\) and \(B\) remain as permutations after swapping.</p>
+
+<pre>
+<code>5
+1 2 3 4 5
+5 2 3 1 4</code></pre>
+
+<pre>
+<code>2</code></pre>
+
+<p>We can select indices \(2\) or \(3\), and both \(A\) and \(B\) will remain as permutations after swapping.</p>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

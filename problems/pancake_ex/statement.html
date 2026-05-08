@@ -1,0 +1,74 @@
+<h2>Problem Description</h2>
+<p>Time Limit: 1s<br/>
+Memory Limit: 256 MB</p>
+<p>This problem has been posed in Singapore NOI 2012, but wait... there is an (EXTREME) tag in this problem title :O.
+</p>
+<p>You are given a stack of <b>N</b> pancakes, where 1 ≤ <b>N</b> ≤ <font color="red">10</font>.<br/> 
+The pancake at the bottom and at the top of the stack has index 0 and index <b>N-1</b>, respectively.<br/>
+The size of a pancake is its diameter which is a positive integer.<br/>
+All pancakes in the stack have different sizes.<br/>
+A stack <b>A</b> of <b>N = 5</b> pancakes with size 3, 8, 7, 6, and 10 can be visualized as:</p>
+<pre>4 (top)       10
+3             6
+2             7
+1             8
+0 (bottom)    3
+-----------------------
+index         A
+</pre>
+<p>We want to sort the stack in <i>descending order</i>, that is, the largest pancake is at the bottom and the smallest pancake is at the top.<br/>
+To make the problem more real-life like, sorting a stack of pancakes can only be done by a sequence of pancake 'flips', denoted by <b>flip(i)</b>.<br/>
+The <b>flip(i)</b> operation inserts a spatula into the stack, lifts up pancakes from index <b>i</b> to index <b>N-1</b> and flips them.<br/>
+As a result, the position of the pancakes from index <b>i</b> to <b>N-1</b> are reversed.
+</p>
+<p>For example, stack <b>A</b> can be transformed to stack B via <b>flip(0)</b>, i.e. inserting a spatula and flipping the pancakes from index 0 to 4.<br/>
+Stack <b>B</b> can be transformed to stack <b>C</b> via <b>flip(3)</b>.<br/>
+Stack <b>C</b> can be transformed to stack <b>D</b> via <b>flip(1)</b>, and so on.<br/>
+Our target is to make the stack sorted in <i>descending order</i>, i.e. we want the stack to be like stack <b>E</b>.</p>
+<pre>4 (top)       10 &lt;--    3  &lt;--    8  &lt;--    6                 3
+3             6         8  &lt;--    3         7        ...      6
+2             7         7         7         3                 7
+1             8         6         6  &lt;--    8                 8
+0 (bottom)    3  &lt;--    10        10        10                10
+-----------------------------------------------------------------
+index         A         B         C         D        ...      D
+</pre>
+<p>Bill Gates (Microsoft founder, former CEO, and current chairman) wrote only one research paper so far, and it is about this pancake sorting.<br/>
+Gates, W. and Papadimitriou, C. Bounds for Sorting by Prefix Reversal, Discrete Mathematics, 27, 47-57, 1979.
+</p>
+<p>In this question, given the starting configuration of <b>N</b> pancakes, you task is to compute the minimum number of flips required to sort them.
+</p>
+<h2>Input</h2>
+<p>The first line of input contains an integer <b>TC</b> which is the number of test cases (1 ≤ <b>TC</b> ≤ 10000).<br/>
+Each of the next <b>TC</b> lines corresponding to a test case.<br/>
+Each test case starts with the number of pancakes <b>N</b>, three blank spaces, and then followed by <b>N</b> 32-bit signed integers corresponding to the size of each pancake.<br/>
+The bottom pancake (i.e. the pancake with index 0) appears first in the sequence.
+</p>
+<h2>Output</h2>
+<p>For each test case, output in one line the minimum number of flips required to sort the test case.
+</p>
+<h2>Limits</h2>
+<p>Subtask 1 (1%): The minimum number of flips is not constrained. The pancake sizes ranges from 1 to 1000000 and we have 1 ≤ TC ≤ 10000. However, N ≤ 8.</p>
+<p>Subtask 2 (1%): The minimum number of flips is not constrained. The pancake sizes ranges from 1 to 1000000 and we have 1 ≤ TC ≤ 10000. However, N ≤ 10.</p>
+<p>Subtask 3 (98%): Killer testcase. Good luck!</p>
+<h2>Sample Input</h2>
+<pre>3
+5    555555 111111 222222 444444 333333
+8    1000000 999999 999998 999997 999996 999995 999994 999993
+5    3 8 7 6 10
+</pre>
+<h2>Sample Output</h2>
+<pre>2
+0
+4
+</pre>
+<h2>Explanation</h2>
+<p>The first input stack can be sorted in descending order by 2 flips: flip(3) then flip(1).
+</p>
+<p>The second input stack is already sorted in descending order, so no flip is needed.
+</p>
+<p>The third input stack (which is the example given in the task description) can be sorted in 4 flips by the following two possible sequences:<br/>
+Solution 1: flip(0), flip(1), flip(2), flip(1): 4 flips.<br/>
+Solution 2: flip(1), flip(2), flip(1), flip(0): also 4 flips.<br/>
+There is no way to sort using less than 4 flips, and thus 4 is the minimum possible.
+</p>

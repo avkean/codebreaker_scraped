@@ -1,0 +1,26 @@
+<p>Shiwei city is a connected undirected graph with N cities and M roads, with cities numbered 1 to N and roads numbered from 1 to M. City i has a value of X<sub>i</sub> and edge i has a values of Y<sub>i</sub> connecting node A<sub>i</sub> and B<sub>i</sub>.</p>
+<p>Zane the (redacted) wants to remove some edges to make Shiwei happy. Specifically, Shiwei hopes that for each roads not removed, the sum of the values of the cities in the connected component containing that road is greater than or equal to the value of that roads.</p>
+<p>Zane is lazy. Find the minimum number of edges that need to be removed.</p>
+
+1 &amp;leq; N &amp;leq; 10<sup>5</sup> <br/>
+N-1 &amp;leq; M &amp;leq; 10<sup>5</sup> <br/>
+1 &amp;leq; X<sub>i</sub>, Y<sub>i</sub> &amp;leq; 10<sup>9</sup> <br/>
+The given graph is connected.
+
+
+<p>First line of input contains 2 integers N and M </p>
+<p> Next line contains N integers representing X</p>
+<p> Next M lines contain 3 integers, A<sub>i</sub>, B<sub>i</sub>, Y<sub>i</sub>
+</p>
+<p> Output the minimum number of roads Zane needs to destroy </p>
+
+Input:<br/>
+4 4<br/>
+2 3 5 7 <br/>
+1 2 7<br/>
+1 3 9<br/>
+2 3 12<br/>
+3 4 18<br/>
+
+Output:<br/>
+2<br/>

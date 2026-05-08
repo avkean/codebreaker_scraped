@@ -1,0 +1,96 @@
+{
+  "sub_id": 818735,
+  "slug": "catbot",
+  "username": "ffgtfgh",
+  "submission_time_sgt": "2026-01-31 15:29:28",
+  "score": 100,
+  "language": "py",
+  "code_branch": "privileged",
+  "is_two_file": false,
+  "verdict_tree": {
+    "score": 100,
+    "max_time": 0.01,
+    "max_memory": 7.7,
+    "compile_error": false,
+    "compile_error_message": null,
+    "subtasks": [
+      {
+        "index": 0,
+        "score": 10,
+        "max_score": 10,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.00s 8MB"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "score": 80,
+        "max_score": 80,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.01s 8MB"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "score": 10,
+        "max_score": 10,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 0.01s 8MB"
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "score": 0,
+        "max_score": 0,
+        "verdict": "WA",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "WA",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-danger"
+            ],
+            "row_text": "1 0 WA 0.01s 8MB"
+          }
+        ]
+      }
+    ]
+  },
+  "scraped_at": "2026-05-08T00:29:17Z"
+}

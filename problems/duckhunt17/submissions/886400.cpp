@@ -1,0 +1,2 @@
+#include<bits/stdc++.h>
+using namespace std;int main(){ios::sync_with_stdio(0);cin.tie(0);int a,b,q;cin>>a>>b>>q;vector<unordered_set<int>>v(a);unordered_set<int>w;int x,y,z;while(q--){cin>>x>>y;if(x==1){cin>>z;v[y-1].insert(z);}else if(x==2)w.insert(y);else{if(w.find(y)!=w.end())cout<<b<<'\n';else cout<<v[y-1].size()<<'\n';}}}

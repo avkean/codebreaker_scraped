@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+            This summer, NOI celebrates her 30th birthday in the city of SZ. OIers will travel in from cities all across the country to attend this event in SZ.
+            <br/><br/>
+The cities of the country form a rooted tree with the city of SZ as its root, and each city is connected to its parent by road. For convenience, we number the \(n\) cities with integers from \(1\) to \(n\). SZ will be city 1, and every other city \(v\) is connected to its parent \(f_v\) by a road of length \(s_v\).
+            <br/><br/>
+To travel from city \(v\) to city SZ, one can choose an ancestor \(a\) of city \(v\), pay for the ticket, and take the transit to \(a\). Then, choose an ancestor \(b\) of city \(a\), pay for the ticket, arrive at \(b\), and so on until you arrive at city SZ.
+            <br/><br/>
+Each city \(v\) also has a distance limit \(l_v\) for its transit system. For each ancestor \(a\) of city \(v\), city \(a\) can be reached directly from city \(v\) if and only if the total length of all roads between them does not exceed \(l_v\). Each city \(v\) also has two non-negative integers \(p_v\), \(q_v\) as fare parameters. If the total length of roads in the path from city \(v\) to city \(a\) is \(d\), then the ticket cost of going directly from city \(v\) to city \(a\) is \(p_{v}d + q_v\).
+            <br/><br/>
+The OIer in each city wants to arrive in SZ while minimising their spending on tickets. Your task is to tell the OIers in each city what is the minimum amount of money they have to spend.
+        </p>
+
+        \(2 \leq n \leq 2 * 10^5\), \(0 \leq p_v \leq 10^6\), \(0 \leq q_v \leq 10^{12}\), \(1 \leq f_v &lt; v\), \(0 &lt; s_v \leq l_v \leq 2 * 10^{11}\).<br/>
+        The distance from any one city to city SZ will not exceed \(2 * 10^{11}\).<br/>
+        Input \(t\) represents the data type. \(0 \leq t \leq 3\), where:
+            <ul>
+<li>When \(t = 0\) or \(t = 2\), all \(f_v = v - 1\), that is, the cities form a line rooted at SZ.</li>
+<li>When \(t = 0\) or \(t = 1\), all \(l_v = 2 * 10^{11}\), that is, there is no distance limit imposed on the cities.</li>
+<li>When \(t = 3\), none of the above constraints apply.</li>
+</ul>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>\(n \leq 20\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>20</td>
+<td>\(n \leq 2000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>10</td>
+<td>\(t = 0\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>30</td>
+<td>\(t = 1\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10</td>
+<td>\(t = 2\)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>20</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+
+<p>
+The first line of input contains two integers \(n\), \(t\), indicating the number of cities and the data type respectively. (The Data Type is explained under Limits.)
+<br/><br/>
+The next \(n - 1\) lines of input respectively describe cities 2 through \(n\). The line describing city \(v\) contain 5 non-negative integers \(f_v, s_v, p_v, q_v, l_v\), respectively representing the parent of city \(v\), the length of the road from \(v\) to its parent, the two fare parameters of \(v\), and the transit distance limit from \(v\).
+        </p>
+
+<p>
+            Output \(n - 1\) lines each containing a single integer. Line \(v\) must contain the minimum cost of tickets to get from city \(v + 1\) to SZ.
+        </p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>7 3<br/>
+                    1 2 20 0 3<br/>
+                    1 5 10 100 5<br/>
+                    2 4 10 10 10<br/>
+                    2 9 1 100 10<br/>
+                    3 5 20 100 10<br/>
+                    4 4 20 0 10</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>40<br/>150<br/>70<br/>149<br/>300<br/>150</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

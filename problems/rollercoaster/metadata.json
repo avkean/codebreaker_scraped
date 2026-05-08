@@ -1,0 +1,96 @@
+{
+  "slug": "rollercoaster",
+  "title": "rollercoaster",
+  "source_text": "CPIC 2025 Final Contest ( shoryu386 )",
+  "source_contest_link": "cpic2025final",
+  "authors": [
+    "shoryu386"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    7,
+    13,
+    6,
+    14,
+    19,
+    11,
+    25,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1udsxwHIjVrTuZeI6ERUPdsLNXNevmOi8Gi-I-zNswBo/edit?usp=sharing"
+  ],
+  "no_acs": 102,
+  "tags": [
+    "Data Structures"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-5",
+    "6-10",
+    "11-15",
+    "16-21",
+    "22-27",
+    "28-33,22-27",
+    "34-39",
+    "1-49",
+    "46-49"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 49 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:08:31Z",
+  "troll_flags": []
+}

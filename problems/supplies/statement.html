@@ -1,0 +1,73 @@
+<h2>Problem Description</h2>
+<p>Ranald the cat wants to get some supplies from some faraway land and return back home. Since the 'faraway land' is so far away, there might or might not be direct transportation services/routes to that location from Ranald's house.</p>
+<p>Ranald has investigated the bus routes from his house to the faraway land and has counted a total of <i>N</i> bus stops/interchanges labelled from <i>0</i> to <i>N-1</i> and <i>E</i> bus routes. Each bus route costs a certain amount of money (<i>C</i>) and ferries people from bus stop <i>A</i> to bus stop <i>B</i></p>
+<p>A person (or cat) can get from one bus stop to another via buses (you don't say) but since some routes aren't bi-directional, the cost of travelling from bus stop 1 to bus stop 2 could be different from travelling from bus stop 2 to bus stop 1.</p>
+<p>Ranald wants to know how much money would he need to spend on transportation if he decides to get the supplies and return back home. (If it costs too much, he can order it from Ebay ^^)</p>
+<p>No 2 routes will have the same <i>A</i> and <i>B</i>.</p>
+<h2>Input</h2>
+<p>The first line of input consists of 4 integers: <i>N</i>, <i>E</i>, <i>H</i> and <i>T</i>. <i>H</i> represents which bus stop Ranald the cat will be starting in and <i>T</i> represents which bus stop the supplies Ranald wants would be located at.</p>
+<p>Subsequently, <i>E</i> lines follow with 3 integers each: <i>A</i>, <i>B</i> and <i>C</i>. Each line describes a bus route, meaning there is a bus service that services from bus stop <i>A</i> to bus stop <i>B</i> and requires $<i>C</i>.</p>
+<h2>Output</h2>
+<p>Output a single integer, the amount of money Ranald would spend on transportation if he decides to go get the supplies and returns home.</p>
+<p>If it is impossible (no route) to get the supplies and return home, output -1 instead.</p>
+<h2>Limits</h2>
+<p>0 ≤ <i>A</i>, <i>B</i>, <i>H</i>, <i>T</i> &lt; <i>N</i></p>
+<p>0 ≤ <i>C</i> ≤ 10000</p>
+<p>Subtask 1 (20%): 0 &lt; <i>N</i> ≤ 5 </p>
+<p>Subtask 2 (30%): 0 &lt; <i>N</i> ≤ 100 </p>
+<p>Subtask 3 (50%): 0 &lt; <i>N</i> ≤ 1000 </p>
+<p>Subtask 4 (0%): Sample Testcases </p>
+<h2>Sample Input 1</h2>
+<pre>
+4 8 0 3
+0 1 1
+1 0 4
+1 3 5
+1 2 3
+2 0 3
+2 3 1
+2 1 8
+3 2 6
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+14
+</pre>
+<h2>Explanation for Sample Output 1</h2>
+<p>
+It takes $5 to get from bus stop 0 to bus stop 3. It takes $9 to get from bus stop 3 to bus stop 0.
+</p>
+<h2>Sample Input 2</h2>
+<pre>
+4 8 1 3
+0 1 1
+1 0 4
+1 3 5
+1 2 3
+2 0 3
+2 3 1
+2 1 8
+3 2 6
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+14
+</pre>
+<h2>Explanation for Sample Output 2</h2>
+<p>
+It takes $4 to get from bus stop 1 to bus stop 3. It takes $10 to get from bus stop 3 to bus stop 1.</p>
+<h2>Sample Input 3</h2>
+<pre>
+5 5 1 3
+0 1 5
+1 2 3
+2 3 2
+3 4 1
+4 2 4
+</pre>
+<h2>Sample Output 3</h2>
+<pre>
+-1
+</pre>
+<h2>Explanation for Sample Output 3</h2>
+<p>Although it is possible to get from bus stop 1 to bus stop 3 using $5, there is no way to get from bus stop 3 to bus stop 1.</p>

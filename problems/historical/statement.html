@@ -1,0 +1,86 @@
+<p>Professor JOI is the first ever researcher of the history of IOI country. Today, a diary written by the ancient citizens of IOI country has arrived. To study the living conditions in ancient IOI, professor JOI has decided to investigate the events written in the diary.</p>
+<p>Within the <strong>N</strong> days recorded in the diary, events are recorded one day at a time. Events are classified into several types. The event that happened on the <strong>i</strong><sup>th</sup> day (1 ≤ <strong>i</strong> ≤ <strong>N</strong>) is represented by an integer <strong>X<sub>i</sub></strong>. You can consider events with high <strong>X<sub>i</sub></strong> to be bigger events.</p>
+<p>Professor JOI has decided to analyse the diary in the following manner:</p>
+<ul>
+<li>We will analyse a certain period of time. The period of time will be a consecutive set of days within the <strong>N</strong> days recorded in the diary.</li>
+<li>The importance of event type <strong>t</strong> in the period is defined as <strong>t</strong> * (the number of time an event of type <strong>t</strong> occurred in the research period).</li>
+<li>Of all the types of events, we want to find the importance of the type of event with the maximum importance.</li>
+</ul>
+<p>You have been ordered to write a program to help Professor JOI with his analysis. Given the <strong>N</strong> days recorded in the diary and <strong>Q</strong> research periods Professor JOI wants to analyse, find the maximum importance in each of the research periods.</p>
+
+<p>Read from standard input.</p>
+<ul>
+<li>On the first line, there are two integers <strong>N</strong> and <strong>Q</strong>. <strong>N</strong> is the number of days recorded in the diary and <strong>Q</strong> is the number of research periods you are to analyse.</li>
+<li>On the next line, there are <strong>N</strong> integers <strong>X<sub>i</sub></strong>, ..., <strong>X<sub>N</sub></strong>. <strong>X<sub>i</sub></strong> (1 ≤ <strong>i</strong> ≤ <strong>N</strong>) is the type of the event that occured on the <strong>i</strong><sup>th</sup> day.</li>
+<li>Of the next <strong>Q</strong> lines, the <strong>j</strong><sup>th</sup> line (1 ≤ <strong>j</strong> ≤ <strong>Q</strong>) contains two integers <strong>A<sub>j</sub></strong> and <strong>B<sub>j</sub></strong> (1 ≤ <strong>A<sub>j</sub></strong> ≤ <strong>B<sub>j</sub></strong> ≤ <strong>N</strong>). This means the <strong>j</strong><sup>th</sup> research period is from the <strong>A<sub>j</sub></strong><sup>th</sup> to the <strong>B<sub>j</sub></strong><sup>th</sup> day.</li>
+</ul>
+
+<p>Output to standard output.</p>
+<ul>
+<li>On the <strong>j</strong><sup>th</sup> line, print the one integer representing the maximum importance in the <strong>j</strong><sup>th</sup> research period.</li>
+</ul>
+
+<p>All test cases satisfy the following constraints.</p>
+<ul>
+<li>1 ≤ <strong>N</strong> ≤ 100 000.</li>
+<li>1 ≤ <strong>Q</strong> ≤ 100 000.</li>
+<li>1 ≤ <strong>X<sub>i</sub></strong> ≤ 1 000 000 000. (1 ≤ <strong>i</strong> ≤ <strong>N</strong>).</li>
+</ul>
+
+<p>Subtask 1 (5 points):</p>
+<p>The following constraints are satisfied.</p>
+<ul>
+<li><strong>N</strong> ≤ 100.</li>
+<li><strong>Q</strong> ≤ 100.</li>
+</ul>
+<p>Subtask 2 (10 points):</p>
+<p>The following constraints are satisfied.</p>
+<ul>
+<li><strong>N</strong> ≤ 5000.</li>
+<li><strong>Q</strong> ≤ 5000.</li>
+</ul>
+<p>Subtask 3 (25 points):</p>
+<p><strong>i</strong> and <strong>j</strong> such that <strong>A<sub>i</sub></strong> ≤ <strong>A<sub>j</sub></strong> ≤ <strong>B<sub>j</sub></strong> ≤ <strong>B<sub>i</sub></strong> (1 ≤ <strong>i</strong> ≤ <strong>Q</strong>, 1 ≤ <strong>j</strong> ≤ <strong>Q</strong>, <strong>i</strong> ≠ <strong>j</strong>) do not exist in the input.</p>
+<p>Subtask 4 (60 points):</p>
+<p>No further constraints.</p>
+
+<pre><code>5 5
+9 8 7 8 9
+1 2
+3 4
+4 4
+1 4
+2 4
+</code></pre>
+
+<pre><code>9
+8
+8
+16
+16
+</code></pre>
+
+<p>The diary is 5 days long and contains only events of type 7, 8 and 9.</p>
+<ul>
+<li>From days 1 to 2, event type 7 is of importance 7 * 0 = 0, event type 8 is of importance 8 * 1 = 8, and event type 9 is of importance 9 * 1 = 9. The maximum importance event type has importance 9.</li>
+<li>From days 3 to 4, event type 7 is of importance 7 * 1 = 7, event type 8 is of importance 8 * 1 = 8, and event type 9 is of importance 9 * 0 = 0. The maximum importance event type has importance 8.</li>
+<li>From days 4 to 4, event type 7 is of importance 7 * 0 = 0, event type 8 is of importance 8 * 1 = 8, and event type 9 is of importance 9 * 0 = 0. The maximum importance event type has importance 8.</li>
+<li>From days 1 to 4, event type 7 is of importance 7 * 1 = 7, event type 8 is of importance 8 * 2 = 16, and event type 9 is of importance 9 * 1 = 9. The maximum importance event type has importance 16.</li>
+<li>From days 2 to 4, event type 7 is of importance 7 * 1 = 7, event type 8 is of importance 8 * 2 = 16, and event type 9 is of importance 9 * 0 = 0. The maximum importance event type has importance 16.</li>
+</ul>
+
+<pre><code>8 4
+9 9 19 9 9 15 9 19
+1 4
+4 6
+3 5
+5 8
+</code></pre>
+
+<pre><code>27
+18
+19
+19
+</code></pre>
+
+<p>This test case satisfies the conditions in subtask 3.</p>

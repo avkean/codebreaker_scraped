@@ -1,0 +1,41 @@
+<h2>Problem Description</h2>
+<p>
+	Guan has just recently bought a new HDB flat in Bishan, and currently lives there with his "best friend" Jiahai. One day, you decide to go visit them in their new HDB flat. This HDB flat has <i>N</i> floors, numbered 1 to <i>N</i>. The HDB flat also has <i>L</i> units each floor arranged from left to right in a row, and a corridor connecting all <i>L</i> units of that floor, numbered 1 to <i>L</i>. However, the staircases are designed very oddly in this new, experimental HDB block. On each floor <i>i</i>, <i>T<sub>i</sub></i> random staircases are placed in front of certain units that bring you up to the next floor.
+</p>
+<p>
+	As if this problem was not confusing enough, there are also weird coefficients you have to deal with. In particular, due to random obstructions and flower pots here and there, each floor has a "speed coefficient", labelled <i>S<sub>i</sub></i> for each floor <i>i</i>. Travelling a certain distance on each floor <i>i</i> requires <i>S<sub>i</sub></i> * (number of units travelled) units of time. It is guaranteed to be possible to reach Jiahai and Guan's unit.
+</p>
+<p>
+	Jiahai and Guan live on the rightmost unit of the top floor, aka unit <i>L</i> of floor <i>N</i>. You start off at unit 1 of floor 1. Help calculate the amount of time it will take to reach their unit.
+</p>
+<h2>Input</h2>
+The first line of input will contain two integers, <i>N</i> and <i>L</i>.<br/>
+The next <i>N</i> lines of input will contain <i>T<sub>i</sub></i> + 2 integers, with the first two integers representing <i>S<sub>i</sub></i> and <i>T<sub>i</sub></i> and the next <i>T<sub>i</sub></i> integers representing the units on that floor that have staircases in front of them. (floor <i>N</i> will always have 0 staircases.)
+
+<h2>Output</h2>
+The output should contain one line with one integer, the minimum amount of time it takes to reach Jiahai and Guan's house.
+
+<h2>Limits</h2>
+<i>S<sub>i</sub></i> will not exceed 100.<br/>
+Subtask 1 (16%): 1 ≤ N, L ≤ 100. There will be a total of at most 100 staircases.<br/>
+Subtask 2 (19%): 1 ≤ N, L ≤ 1 000. There will be at most 50 staircases on each floor.<br/>
+Subtask 3 (21%): 1 ≤ N, L ≤ 1 000. There will be a total of at most 1 000 staircases.<br/>
+Subtask 4 (44%): 1 ≤ N, L ≤ 100 000. There will be a total of at most 500 000 staircases.<br/>
+Subtask 5 (0%): Sample testcases.
+
+<h2>Sample Input 1</h2>
+<pre>4 7
+2 2 3 6
+9 1 5
+3 1 3
+5 0</pre>
+<h2>Sample Output 1</h2>
+<pre>45</pre>
+<h2>Sample Input 2</h2>
+<pre>4 8
+5 2 3 6
+7 2 2 4
+9 3 3 4 5
+2 0</pre>
+<h2>Sample Output 2</h2>
+<pre>25</pre>

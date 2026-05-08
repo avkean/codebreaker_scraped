@@ -1,0 +1,82 @@
+{
+  "slug": "chess",
+  "title": "chess",
+  "source_text": "NUSH ISC 2018",
+  "source_contest_link": "nushisc2018",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    18,
+    82,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 10,
+  "tags": [
+    "Adhoc",
+    "Bitmask",
+    "Data Structures"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "21-23,1-5",
+    "21-23,1-20",
+    "21-23"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 23 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:13:30Z",
+  "troll_flags": []
+}

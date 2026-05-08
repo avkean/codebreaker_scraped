@@ -1,0 +1,86 @@
+{
+  "slug": "friend",
+  "title": "friend",
+  "source_text": "IOI 2014",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    11,
+    8,
+    8,
+    19,
+    23,
+    31
+  ],
+  "editorials": [],
+  "no_acs": 11,
+  "tags": [
+    "Adhoc"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-17",
+    "18-27",
+    "28-37",
+    "38-52",
+    "53-73",
+    "1-88"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 88 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:46:09Z",
+  "troll_flags": []
+}

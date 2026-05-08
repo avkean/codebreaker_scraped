@@ -1,0 +1,35 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is lazy to get out of his house, so he has tasked his AI to go grocery shopping for him. At the store, the AI has found a row of <i>N</i> mushrooms lined up in a row, numbered 0 to <i>N</i>-1 from left to right. The <i>i</i>th mushroom has deliciousness <i>D<sub>i</sub></i>, and weight <i>W<sub>i</sub></i> grams. Some mushrooms can be rotten, and so can have negative deliciousness.
+</p>
+<p>
+	Gug wishes to buy a consecutive segment of mushrooms (or no mushrooms at all). Unlike Gug, his AI is weak, and so can only carry a maximum of <i>X</i> grams of mushrooms before it collapses and dies. Help Gug choose a consecutive segment of mushrooms to buy such that the sum of their deliciousness is maximised.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>X</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>D</i>.</p>
+<p>The third line of input will contain <i>N</i> integers, representing the array <i>W</i>.</p>
+<h2>Output</h2>
+<p>The output should contain one line with exactly one integer, the maximum sum of deliciousness of any valid segment of mushrooms the AI can buy.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ X ≤ sum of W<sub>i</sub>, |D<sub>i</sub>| ≤ 10<sup>6</sup>, 1 ≤ W<sub>i</sub> ≤ 10<sup>6</sup>.</p>
+<p>Subtask 1 (8%): 1 ≤ N ≤ 300.</p>
+<p>Subtask 2 (24%): 1 ≤ N ≤ 2000.</p>
+<p>Subtask 3 (17%): 1 ≤ N ≤ 200000, X = sum of W<sub>i</sub>.</p>
+<p>Subtask 4 (19%): 1 ≤ N ≤ 200000, D<sub>i</sub> ≥ 0.</p>
+<p>Subtask 5 (18%): 1 ≤ N ≤ 200000.</p>
+<p>Subtask 6 (14%): 1 ≤ N ≤ 3000000.</p>
+<p>Subtask 7 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>6 20
+5 -1 2 -4 6 7
+3 1 4 1 9 15
+</pre>
+<h2>Sample Output 1</h2>
+<pre>8</pre>
+<h2>Sample Input 2</h2>
+<pre>2 4
+-1 -2
+1 3</pre>
+<h2>Sample Output 2</h2>
+<pre>0</pre>

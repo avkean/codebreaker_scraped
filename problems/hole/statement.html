@@ -1,0 +1,55 @@
+A group of scientists want to monitor a huge forest. They plan to airdrop
+small sensors to the forest. Due to many unpredictable conditions during airdropping,
+each sensor will land in a random location in the forest. After all sensors have
+landed, there will be square regions in the forest that do not contain any sensor. Let us
+call such a region a hole. It is desirable that all holes are small. This can be achieved
+by airdropping very large number of sensors. On the other hand, those sensors are
+expensive. Hence, the scientists want to conduct a computer simulation to determine
+how many sensors should be airdropped, so that the chances of having a large hole are
+small. To conduct this simulation, a subroutine is required that, given the locations of
+the sensors, outputs the size of the largest hole. This subroutine has to be very efficient
+(i.e. fast) since the simulation will be repeated many times with different parameters.
+You are tasked to write this efficient subroutine.
+<h2>Task</h2>
+<p>Consider an <i>n</i> by <i>n</i> array <i>A</i> of 0 and 1's. We say that there is
+a hole in <i>A</i> at (<i>x</i>, <i>y</i>) with width <i>d</i> if the value of <i>A</i>[<i>i</i>, <i>j</i>] is 0, where</p>
+<p><i>i</i> = <i>x</i>, (<i>x</i> + 1), (<i>x</i> + 2), . . . , (<i>x</i> + <i>d</i> - 1)<br/>
+<i>j</i> = <i>y</i>, (<i>y</i> + 1), (<i>y</i> + 2), . . . , (<i>y</i> + <i>d</i> - 1),</p>
+<p>and (<i>x</i> + <i>d</i> - 1) &lt; <i>n</i>, (<i>y</i> + <i>d</i> - 1) &lt; <i>n</i>. That is, all values within the "square" at (<i>x</i>, <i>y</i>) with width <i>d</i> are 0's. Note that the indices of the array start from 0.</p>
+<p>Given the array <i>A</i>, we want to find the width of the largest hole.</p>
+<h2>Example</h2>
+<p>The following figure shows an array where the entry <i>A</i>[<i>i</i>, <i>j</i>] is at the <i>i</i>-th row and <i>j</i>-th
+column.</p>
+<p>In this array, there is a hole of width 3 at (0,0), and it is not possible to have a hole
+of width 4 at (0,0). The largest hole has width 5 and it is at (1,2), which is highlighted in the figure.</p>
+<table align="center" class="listing">
+<col width="30"/><col width="30"/><col width="30"/><col width="30"/><col width="30"/><col width="30"/><col width="30"/><col width="30"/><col width="30"/>
+<tr><th></th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th></tr>
+<tr><th>0</th><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+<tr><th>1</th><td>0</td><td>0</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td>0</td></tr>
+<tr><th>2</th><td>0</td><td>0</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td>0</td></tr>
+<tr><th>3</th><td>0</td><td>1</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td>0</td></tr>
+<tr><th>4</th><td>0</td><td>0</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td>0</td></tr>
+<tr><th>5</th><td>0</td><td>0</td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td><strong>0</strong></td><td>1</td></tr>
+<tr><th>6</th><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><th>7</th><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+</table>
+<h2>Input</h2>
+<p>The input represents the input array <i>A</i>. The following is the input for the array shown above.</p>
+<p></p><pre>8
+5
+3 1
+7 0
+6 4
+0 5
+5 7</pre>
+<p>The first line contains a positive integer <i>n</i> ≤ 1,024 which is the width of the array.
+The second line contains an integer <i>k</i>, which is the number of 1's in the array. Next, it
+is followed by <i>k</i> more lines which specify the entries with value 1. Each line contains
+two integers <i>x</i> and <i>y</i>, which indicates that <i>A</i>[<i>x</i>, <i>y</i>] = 1.</p>
+<p>Since the value of <i>n</i> may be as large as 1,024, your program has to run fast enough
+to handle arrays of that size.</p>
+<h2>Output</h2>
+<p>The output file consists of an integer, which is the width of the largest hole. If there is
+no hole in the array, the output is 0. The following is the output of our example.</p>
+<p></p><pre>5</pre>

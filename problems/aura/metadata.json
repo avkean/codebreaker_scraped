@@ -1,0 +1,96 @@
+{
+  "slug": "aura",
+  "title": "Aura Plant",
+  "source_text": "CatOI 2025 (Public Mirror) ( HighLithop , popperoni )",
+  "source_contest_link": "catoi2025",
+  "authors": [
+    "HighLithop",
+    "popperoni"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    0,
+    4,
+    5,
+    40,
+    12,
+    13,
+    13,
+    13
+  ],
+  "editorials": [
+    "https://www.canva.com/design/DAG4q6mJWWA/uFXKzX4a21np_UEoaaI7ZA/edit?utm_content=DAG4q6mJWWA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton"
+  ],
+  "no_acs": 44,
+  "tags": [
+    "Adhoc",
+    "Greedy"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "67",
+    "1-7",
+    "8-14",
+    "15-30",
+    "31-39",
+    "15-30,40-55",
+    "15-30,40-61",
+    "1-67"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 67 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:08:49Z",
+  "troll_flags": []
+}

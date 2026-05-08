@@ -1,0 +1,29 @@
+<h2>Problem Description</h2>
+<p>Jianzhi was walking around in a garden one day, when he found a line of <i>N</i> ladybugs, each with a mysterious integer written onto it (what?). The <i>i</i>th ladybug from the front has the integer <i>A<sub>i</sub></i>. Through the use of his high-level experimental techniques, he managed to deduce that two ladybugs can only communicate with one another if the integers they carry have a bitwise <b>AND</b> of 0.</p>
+<p>He notices that if he randomly removes one ladybug from the line, the two ladybugs in front and behind it will come together and make the line complete again. Jianzhi would like to remove some ladybugs, such that any two adjacent ladybugs are able to communicate with one another, and he also wants to leave the maximum possible number of ladybugs in the line. Help Jianzhi find out what is the maximum number of ladybugs he can leave in the line.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (26%): 1 ≤ N ≤ 20, 0 ≤ A<sub>i</sub> ≤ 10<sup>9</sup>.</p>
+<p>Subtask 2 (22%): 1 ≤ N ≤ 2000, 0 ≤ A<sub>i</sub> ≤ 10<sup>9</sup>. All A<sub>i</sub> will be equal.</p>
+<p>Subtask 3 (52%): 1 ≤ N ≤ 2000, 0 ≤ A<sub>i</sub> ≤ 10<sup>9</sup>.</p>
+<p>Subtask 4 (0%): Sample Testcases</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>A</i>.</p>
+<h2>Output</h2>
+<p>The output should contain exactly one integer, the maximum number of ladybugs Jianzhi can leave in the line.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>5
+2 1 3 4 6</pre>
+
+<pre>3</pre>
+
+<p>Jianzhi can leave the line [2, 1, 4].</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>7
+2 4 3 2 0 3 4</pre>
+
+<pre>6</pre>
+
+<p>Jianzhi can leave the line [2, 4, 2, 0, 3, 4].</p>

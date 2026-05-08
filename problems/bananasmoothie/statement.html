@@ -1,0 +1,26 @@
+<h2>Problem Statement</h2>
+<p>As some of his students are not eating their fruits, Rabbit had to bring them home. Thus, he now has <i>N</i> bananas.</p>
+<p>Rabbit likes banana smoothies. Thus, he has decided to make them into banana smoothies. It takes <i>K</i> bananas to make a banana smoothie.</p>
+<p>Bananas have different quality, which affect the banana smoothie. Each banana has quality <i>Q<sub>i</sub></i>, and as Rabbit has very sensitive taste buds, the quality of a smoothie is given by the minimum quality of all bananas used to make the smoothie.</p>
+<p>Rabbit wants to make some smoothies such that the sum of their quality is maximised. Help him find the maximum sum of the quality of the smoothies!</p>
+<h2>Input</h2>
+<p>The first line of input contains two integers, <i>N</i> and <i>K</i>.</p>
+<p>The next line of input contains <i>N</i> integers, representing the array <i>Q</i>.</p>
+<h2>Output</h2>
+<p>The first and only line of output should contain a single integer denoting the maximum sum of the quality of the smoothies.</p>
+<h2>Limits</h2>
+<p>For all subtasks, 1 ≤ <i>K</i> ≤ <i>N</i> ≤ 100000 and -10<sup>9</sup> ≤ <i>Q<sub>i</sub></i> ≤ 10<sup>9</sup>.</p>
+<p>Subtask 1 (10%): <i>K</i> = 1</p>
+<p>Subtask 2 (30%): 0 ≤ <i>Q<sub>i</sub></i></p>
+<p>Subtask 3 (60%): There are no more constraints.</p>
+<h2>Sample Input</h2>
+<pre>
+8 3
+9 2 3 4 2 3 -1 6
+</pre>
+<h2>Sample Output</h2>
+<pre>
+6
+</pre>
+<h2>Explanation</h2>
+We can make a smoothie using bananas 1, 4 and 8 (1-indexed) with quality 4 and another smoothie using bananas 2, 3 and 5 with quality 2. This adds up to 6, which is the maximum possible.

@@ -1,0 +1,91 @@
+{
+  "slug": "boardvision",
+  "title": "Board Vision",
+  "source_text": "RI Novcourse Final Contest 2023 ( zixuan , nianhe )",
+  "source_contest_link": "ri2023decsel",
+  "authors": [
+    "zixuan",
+    "nianhe"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 32,
+  "subtask_scores": [
+    3,
+    30,
+    15,
+    48,
+    4,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1v_Mzvpg25nEcVEzGaFhtMMKMD7v1u0wDQhEMATX1AuA/edit?usp=sharing"
+  ],
+  "no_acs": 42,
+  "tags": [
+    "Syntax"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-3,95",
+    "1-23,94-95",
+    "24-35",
+    "36-57,24-35,94-95",
+    "1-95",
+    "94"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 95 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:10:32Z",
+  "troll_flags": []
+}

@@ -1,0 +1,64 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+
+  //we want to use $x$ when using latex
+  window.MathJax.Extension.tex2jax["config"]["inlineMath"]=[["\\(","\\)"],["$","$"]];
+</script>
+<h2 id="description">Description</h2>
+<p>You are given a tree with $N$ vertices where the $i^\text{th}$ edge connects vertices $u_i$ and $v_i$. Each edge on this tree is either a <strong>light</strong> or a <strong>heavy</strong> edge. Initially, all edges are light.</p>
+<p>You should process the following $Q$ operation of $2$ types:</p>
+<ul>
+<li>$\texttt{1 a b}$, for all edges<ul>
+<li>if two of the endpoints of the edge are contained in the path from $a$ to $b$, then the edge becomes heavy</li>
+<li>if one of the endpoints of the edge are contained in the path from $a$ to $b$, the edge becomes light</li>
+</ul>
+</li>
+<li>$\texttt{2 a b}$ count the number of heavy edges on the path from $a$ to $b$</li>
+</ul>
+<h2 id="input">Input</h2>
+<p>Each test contains multiple test cases. The first line of input contains a single integer $T$, the number of test cases. The description of the test cases follows.</p>
+<p>The first line of each test case contains two integer $N$ and $Q$, the size of the tree and the number of operations you need to process.</p>
+<p>The following $N-1$ lines of each test case contains two integer $u_i$ and $v_i$, describing the vertices that the $i^\text{th}$ edge connects.</p>
+<p>The following $Q$ lines of each test case contains three integers $op_i$, $a_i$ and $b_i$, describing an operation.</p>
+<h2 id="output">Output</h2>
+<p>For each operation of type $2$, print the answer in a separate line.</p>
+<h2 id="constraints">Constraints</h2>
+<ul>
+<li>$1 \leq T \leq 3$</li>
+<li>$1 \leq N,Q \leq 10^5$</li>
+<li>$1 \leq u_i,v_i \leq N$</li>
+<li>It is guaranteed that the given edges form a tree.</li>
+<li>$op_i \in {1,2}$</li>
+<li>$1 \leq a_i, b_i \leq N$</li>
+<li>$a_i \neq b_i$</li>
+</ul>
+<h2 id="subtasks">Subtasks</h2>
+<ul>
+<li>$N,Q \leq 5~000$ ($10$ points) </li>
+<li>each vertex is directly connected to at most $2$ other vertices and for the second type of operation, $a_i$ and $b_i$ are directly connected by an edge ($10$ points)</li>
+<li>each vertex is directly connected to at most $2$ other vertices ($20$ points)</li>
+<li>for the second type of operation, $a_i$ and $b_i$ are directly connected by an edge ($20$ points)</li>
+<li>$N,Q \leq 20~000$ ($20$ points)</li>
+<li>No additional constraints ($20$ points)</li>
+</ul>
+<h2 id="sample-input">Sample Input</h2>
+<pre><code><span class="hljs-number">1</span>
+<span class="hljs-symbol">7 </span><span class="hljs-number">7</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">2</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">3</span>
+<span class="hljs-symbol">3 </span><span class="hljs-number">4</span>
+<span class="hljs-symbol">3 </span><span class="hljs-number">5</span>
+<span class="hljs-symbol">3 </span><span class="hljs-number">6</span>
+<span class="hljs-symbol">6 </span><span class="hljs-number">7</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">1</span> <span class="hljs-number">7</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">1</span> <span class="hljs-number">4</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">2</span> <span class="hljs-number">7</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">1</span> <span class="hljs-number">5</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">2</span> <span class="hljs-number">7</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">2</span> <span class="hljs-number">1</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">1</span> <span class="hljs-number">7</span>
+</code></pre><h2 id="sample-output">Sample Output</h2>
+<pre><code><span class="hljs-number">1</span>
+<span class="hljs-number">3</span>
+<span class="hljs-number">2</span>
+<span class="hljs-number">1</span>
+</code></pre>

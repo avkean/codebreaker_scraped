@@ -1,0 +1,64 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+
+<p>There is a binary string \(S\) of length \(N\). In one operation, you choose an index \(i\) (\(1 \le i \le N\)) and flip \(S_i\). More formally:</p>
+<ul>
+<li>If \(S_i\) was initially \(\texttt{0}\), then set \(S_i\) to \(\texttt{1}\).</li>
+<li>If \(S_i\) was initially \(\texttt{1}\), then set \(S_i\) to \(\texttt{0}\).</li>
+</ul>
+<p>Define the inversion count of a binary string as the number of pairs \((i,j)\) such that \(1 \le i &lt; j \le N\), \(S_i=\texttt{1}\) and \(S_j=\texttt{0}\).</p>
+<p>Find the minimum inversion count of \(S\) after performing <strong>at most</strong> \(K\) operations.</p>
+
+<ul>
+<li>\(1 \leq K \leq N \leq 2000\)</li>
+</ul>
+
+<pre>
+N K
+S<sub>1</sub>S<sub>2</sub>…S<sub>N</sub>
+</pre>
+
+<p>An integer representing the minimum inversion count of \(S\)after performing <strong>at most</strong> \(K\)operations.</p>
+
+<pre>
+10 2
+1111010001</pre>
+
+<pre>
+9</pre>
+
+<pre>
+3 3
+011</pre>
+
+<pre>
+0</pre>
+
+<pre>
+3 1
+100</pre>
+
+<pre>
+0</pre>
+
+<p>In the first sample, we use \(2\) operations with \(i=8\) then \(i=9\) so that \(S\) becomes \(\texttt{1111010111}\). The inversion count here is \(9\) and we can show that it is the minimum inversion count.</p>
+<p>In the second sample, we use \(2\) operations with \(i=3\) then \(i=3\) so that \(S\) becomes \(\texttt{011}\). The inversion count here is \(0\) and it is clearly the minimum inversion count.</p>

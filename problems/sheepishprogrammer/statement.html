@@ -1,0 +1,11 @@
+<script id="uhhhelp">
+    window.addEventListener('load', function(){
+        var sthlong = document.getElementsByName("form_name");
+        for (var elem of sthlong){
+            if (elem.value == "download_attachment"){
+                elem.parentElement.parentElement.remove();
+            }
+        }
+        document.getElementById("uhhhelp").remove();
+    });
+</script>

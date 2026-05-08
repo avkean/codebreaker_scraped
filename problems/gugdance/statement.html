@@ -1,0 +1,27 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is having fun with a dance. In Gug Dance, there are a total of <i>N</i> dancing mats, numbered from 0 to <i>N</i>-1. There are <i>N</i> minions, with minion <i>i</i> standing on dance mat <i>i</i>. Each dance mat <i>i</i> has a number <i>A<sub>i</sub></i> written on it, between 0 to <i>N</i>-1 and the number on each dance mat is unique.
+</p>
+<p>
+	When Gug shouts 'banana', the minion standing on dance mat <i>i</i> will move to dance mat <i>A<sub>i</sub></i>. Peanut finds himself watching this Gug Dance, after Gug shouts 'banana' twice. The minion standing at dance mat <i>i</i> originally is at dance mat <i>B<sub>i</sub></i> after the two shouts of 'banana'. However, Peanut cannot see the numbers on the dance mats. Given <i>B</i>, construct the array <i>A</i>. It is guaranteed that there is at least one possible array.
+</p>
+<h2>Input</h2>
+<p>The first line of input will consist of one integer, <i>N</i>.</p>
+<p>The second line of input will consist of <i>N</i> integers, representing the array <i>B</i>. <i>B</i> will be a permutation of 0...<i>N</i>-1.</p>
+<h2>Output</h2>
+<p>The output should contain one line with <i>N</i> integers, the array <i>A</i> satisfying the above conditions. <i>A</i> should also be a permutation of 0...<i>N</i>-1.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (26%): 1 ≤ N ≤ 8.</p>
+<p>Subtask 2 (30%): 1 ≤ N ≤ 500000, B<sub>i</sub> = (i + 1) % N.</p>
+<p>Subtask 3 (44%): 1 ≤ N ≤ 500000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>4
+1 0 3 2</pre>
+<h2>Sample Output 1</h2>
+<pre>2 3 1 0</pre>
+<h2>Sample Input 2</h2>
+<pre>5
+1 2 3 4 0</pre>
+<h2>Sample Output 2</h2>
+<pre>3 4 0 1 2</pre>

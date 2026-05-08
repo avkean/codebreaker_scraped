@@ -1,0 +1,33 @@
+<p>Watson gives to Sherlock an array of <var>N</var> integers denoted by <var>A<sub>1</sub>, A<sub>2</sub> ... A<sub>N</sub></var>.<br/>
+Now he gives him <var>Q</var> queries of form <var>L<sub>i</sub>, R<sub>i</sub></var>. For each such query Sherlock has to report the number of inversions in subarray denoted by <var>[L<sub>i</sub>, R<sub>i</sub>]</var>.</p>
+<p>Inversions in a subarray denoted by <var>[a, b]</var> are number of pairs <var>(i, j)</var> such that <var>a</var> ≤ <var>i</var> &lt; <var>j</var> ≤ <var>b</var> and <var>A<sub>i</sub></var> &gt; <var>A<sub>j</sub></var>.</p>
+
+<p>First line contains <var>N</var> and <var>Q</var>. Next line contains <var>N</var> space separated integers denoting array <var>A</var>.<br/>
+Each of the next <var>Q</var> lines contain two space separated integers denoting <var>L<sub>i</sub>, R<sub>i</sub></var>.</p>
+
+<p>For each query, print the required answer in one line.</p>
+
+<ul>
+<li>1 ≤ <var>A<sub>i</sub></var> ≤ 10<sup>9</sup></li>
+<li>1 ≤ <var>L<sub>i</sub></var> ≤ <var>R<sub>i</sub></var> ≤ <var>N</var></li>
+</ul>
+<p>Subtask 1 (20%): 1 ≤ <var>N</var>, <var>Q</var> ≤ 10<sup>3</sup> </p>
+<p>Subtask 2 (20%): 1 ≤ <var>N</var> ≤ 10<sup>3</sup> and 1 ≤ <var>Q</var> ≤ 10<sup>5</sup></p>
+<p>Subtask 3 (60%): 1 ≤ <var>N</var>, <var>Q</var> ≤ 10<sup>5</sup></p>
+<p>Subtask 4 (0%): Sample</p>
+
+<pre>5 3
+1 4 2 3 1
+1 2
+3 5
+1 5
+</pre>
+
+<pre>0
+2
+5
+</pre>
+
+<p>query1: Number of inversions in B = [1, 4] is 0.</p>
+<p>query2: Number of inversions in B = [2, 3, 1] is 2 since B[0]&gt;B[2] and B[1]&gt;B[2].</p>
+<p>query3: Number of inversions in original array is 5.</p>

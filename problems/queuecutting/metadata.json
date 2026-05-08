@@ -1,0 +1,88 @@
+{
+  "slug": "queuecutting",
+  "title": "Queue Cutting",
+  "source_text": "CPIC 2024 Final Contest ( Pan )",
+  "source_contest_link": "cpic24final",
+  "authors": [
+    "Pan"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    0,
+    20,
+    49,
+    12,
+    19
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1Pay6bN2L7ig5I4R8gYh-EFLXtxFztVTGhaECnJgVhKM/"
+  ],
+  "no_acs": 49,
+  "tags": [
+    "Data Structures"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "51,52",
+    "41-50,53-56",
+    "31-40,53-56",
+    "1-20",
+    "1-56"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 56 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:05:52Z",
+  "troll_flags": []
+}

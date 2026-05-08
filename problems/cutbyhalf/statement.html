@@ -1,0 +1,26 @@
+<p>Pasit wants to eat an apple, so he goes to his garden to collect apples from his trees.</p>
+<p>There are a total of <i>N</i> apple trees labeled from 1 to <i>N</i>, and each tree produces exactly one apple. Initially, none of the trees have grown any apples. Each tree requires a certain number of days to grow its apple.</p>
+<p>Pasit has <i>M</i> units of fertilizer. Each unit of fertilizer can be applied to any tree at any time, and a tree can receive any number of fertilizer units. Applying one unit of fertilizer to a tree reduces its remaining growth time from <i>t</i> to ⌈<i>t</i> / 2⌉ (i.e., the value is rounded up).</p>
+<p>All trees grow simultaneously.</p>
+<p>Pasit wants to know the minimum number of days he must wait until all <i>N</i> apples are ready, assuming he uses the fertilizer optimally.</p>
+
+<p>The first line contains two integers, <i>N</i> and <i>M</i>.</p>
+<p>The second line contains <i>N</i> non-negative integers. The <i>i<sup>th</sup></i> integer represents the number of days required for the <i>i<sup>th</sup></i> tree to grow its apple.</p>
+<p>It can be assumed that each tree requires less than 10<sup>9</sup> days to grow.</p>
+
+<p>Output a single integer: the minimum number of days required for all apples to be ready.</p>
+
+<ul>
+<li>Subtask 1: Sample test cases (0 points)</li>
+<li>Subtask 2: <i>N</i> ≤ 1000, <i>M</i> ≤ 10000 (40 points)</li>
+<li>Subtask 3: <i>N</i> ≤ 10<sup>6</sup>, <i>M</i> ≤ 10<sup>7</sup> (60 points)</li>
+</ul>
+
+<p>
+Input:<br/>
+6 7<br/>
+6 7 6 7 6 7<br/>
+<br/>
+Output:<br/>
+19
+</p>

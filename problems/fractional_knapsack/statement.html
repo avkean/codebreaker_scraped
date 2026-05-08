@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+
+<h2>Problem Statement</h2>
+<p>The supermarket has <em>N</em> items, numbered from 1 to <em>N</em>. Item <em>i</em> has a weight of <em>w<sub>i</sub></em> and a value of <em>v<sub>i</sub></em>.</p>
+<p>You decided to go to the supermarket with a knapsack that can hold up to a weight of <em>S</em>. Unlike other supermarkets, this is a special one. It allows all customers to split split their food in however way they want based on weight. So if someone splits an apple of weight 5 and value 3 to an apple of weight 2 and 3, the values of the split apples will be 3/5 * 2 and 3/5 * 3 respectively.</p>
+<p>You do not care what type of item uou take, only the value. Calculate the maximum value of items you can take with your knapsack.</p>
+<h2>Constraints</h2>
+<ul>
+<li>All values in input are integers, but output may be a long double</li>
+<li>1 ≤ <em>N</em> ≤ 10<sup>6</sup></li>
+<li>1 ≤ <em>w<sub>i</sub> , v<sub>i</sub></em> ≤ 10<sup>9</sup></li>
+<li>1 ≤ <em>S</em> ≤ 10<sup>15</sup></li>
+</ul>
+<h2>Input</h2>
+<p>Input in given in the following way</p>
+<p><em>N S</em></p>
+<p><em>w<sub>1</sub> v<sub>1</sub></em></p>
+<p><em>w<sub>2</sub> v<sub>2</sub></em></p>
+<p><em>w<sub>3</sub> v<sub>3</sub></em></p>
+<p>. .</p>
+<p>. .</p>
+<p><em>w<sub>n</sub> v<sub>n</sub></em></p>
+<h2>Output</h2>
+    Print the highest possible sum of values of the items you can take. (10 decimal places)
+    <h2>Sample input 1</h2>
+<p>5 10</p>
+<p>2 3</p>
+<p>3 2</p>
+<p>1 4</p>
+<p>5 4</p>
+<p>3 3</p>
+<h2>Sample output 1</h2>
+13.2000000000
+    <h2>Sample testcase 1 explanation</h2>
+    You can take the 1st item fully, 3rd time fully, 4th item partially and the 5th item fully.
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

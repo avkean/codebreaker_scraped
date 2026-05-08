@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> New Lottery </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=newlottery&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=newlottery">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/newlottery">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> New Lottery </b> </h3>
+								 <h2>Problem Statement</h2>
+<p>
+The Lottery is changing! The Lottery used to have a machine to generate a random winning number. But due to cheating problems, the Lottery has decided to add another machine. The new winning number will be the result of the bitwise-AND operation between the two random numbers generated by the two machines.
+
+</p><p>
+To find the bitwise-AND of X and Y, write them both in binary; then a bit in the result in binary has a 1 if the corresponding bits of X and Y were both 1, and a 0 otherwise. In most programming languages, the bitwise-AND of X and Y is written X&amp;Y.
+
+</p><p>
+For example:<br>
+&nbsp;&nbsp;&nbsp;The old machine generates the number 7 = 0111.<br>
+&nbsp;&nbsp;&nbsp;The new machine generates the number 11 = 1011.<br>
+&nbsp;&nbsp;&nbsp;The winning number will be (7 AND 11) = (0111 AND 1011) = 0011 = 3.<br>
+<br>
+
+With this measure, the Lottery expects to reduce the cases of fraudulent claims, but unfortunately an employee from the Lottery company has leaked the following information: the old machine will always generate a non-negative integer less than <b>A</b> and the new one will always generate a non-negative integer less than <b>B</b>.
+<br><br>
+ Catalina wants to win this lottery and to give it a try she decided to buy all non-negative integers less than <b>K</b>.
+<br><br>
+ Given <b>A</b>, <b>B</b> and <b>K</b>, Catalina would like to know in how many different ways the machines can generate a pair of numbers that will make her a winner.
+<br><br>
+Could you help her?
+</p>
+
+<h2>Input</h2>
+<p>
+The first line of the input gives the number of test cases, <b>T</b>.  <b>T</b> lines follow, each line with three numbers <b>A</b> <b>B</b> <b>K</b>.
+</p>
+
+<h2>Output</h2>
+<p>
+For each test case, output one line containing "Case #x: y", where x is the test case number (starting from 1) and y is the number of possible pairs that the machines can generate to make Catalina a winner.
+</p>
+
+
+<h2>Limits</h2>
+<p>
+1 &le; <b>T</b> &le; 100.<br>
+</p>
+
+<h4>Small dataset</h4>
+<p>
+
+1 &le; <b>A</b> &le; 1000.<br>
+1 &le; <b>B</b> &le; 1000.<br>
+1 &le; <b>K</b> &le; 1000.<br>
+</p>
+
+<h4>Large dataset</h4>
+<p>
+1 &le; <b>A</b> &le; 10<sup>9</sup>.<br>
+1 &le; <b>B</b> &le; 10<sup>9</sup>.<br>
+1 &le; <b>K</b> &le; 10<sup>9</sup>.<br>
+</p>
+
+
+<h2>Sample Input</h2>
+<pre>
+5
+3 4 2
+4 5 2
+7 8 5
+45 56 35
+103 143 88
+</pre>
+<h2>Sample Output</h2>
+<pre>
+Case #1: 10
+Case #2: 16
+Case #3: 52
+Case #4: 2411
+Case #5: 14377
+</pre>
+<h2>Sample Explanation</h2>
+
+In the first test case, these are the 10 possible pairs generated by the old and new machine respectively that will make her a winner: &lt;0,0&gt;, &lt;0,1&gt;, &lt;0,2&gt;, &lt;0,3&gt;, &lt;1,0&gt;, &lt;1,1&gt;, &lt;1,2&gt;, &lt;1,3&gt;, &lt;2,0&gt; and &lt;2,1&gt;. Notice that &lt;0,1&gt; is not the same as &lt;1,0&gt;. Also, although the pair &lt;2, 2&gt; could be generated by the machines it wouldn't make Catalina win since (2 AND 2) = 2 and she only bought the numbers 0 and 1. 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'New Lottery' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'New Lottery' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'New Lottery' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 1024MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 6 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								Google Code Jam 2014
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">25</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">75</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

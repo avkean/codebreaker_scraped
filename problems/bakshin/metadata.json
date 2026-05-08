@@ -1,0 +1,88 @@
+{
+  "slug": "bakshin",
+  "title": "Bakshin",
+  "source_text": "TOI22 Day 1",
+  "source_contest_link": "toi22d1",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    3,
+    8,
+    11,
+    13,
+    15,
+    15,
+    35
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/13qhNRaIT_N24dxncS14FoDFX1JznFP2Y/view?usp=sharing"
+  ],
+  "no_acs": 1,
+  "tags": [],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-3",
+    "4-14",
+    "15-33",
+    "34-50",
+    "51-62",
+    "63-79",
+    "80-101"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 101 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, Both PDF and HTML statements found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": "statement.html",
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:09:12Z",
+  "troll_flags": []
+}

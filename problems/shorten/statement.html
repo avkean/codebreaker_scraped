@@ -1,0 +1,50 @@
+<p>Given an undirected tree, let the distance between vertices <var>u</var> and <var>v</var> be the
+number of edges on the simple path from <var>u</var> to <var>v</var>.
+The diameter of a tree is the maximum among the distances between any two vertices.
+We will call a tree <em>good</em> if and only if its diameter is at most <var>K</var>.</p>
+<p>You are given an undirected tree with <var>N</var> vertices numbered <var>1</var> through <var>N</var>.
+For each <var>i (1≦i≦N-1)</var>, there is an edge connecting vertices <var>A<sub>i</sub></var> and <var>B<sub>i</sub></var>.</p>
+<p>You want to remove zero or more vertices from the tree, so that the resulting tree is good.
+When a vertex is removed, all incident edges will also be removed.
+The resulting graph must be connected.</p>
+<p>Find the minimum number of vertices that you need to remove in order to produce a good tree.</p>
+<ul>
+<li><var>2≦N≦2000</var></li>
+<li><var>1≦K≦N-1</var></li>
+<li><var>1≦A<sub>i</sub>≦N, 1≦B<sub>i</sub>≦N</var></li>
+<li>The graph defined by <var>A<sub>i</sub></var> and <var>B<sub>i</sub></var> is a tree.</li>
+</ul>
+
+<ul>
+<li>Subtask 1: N &lt; 11 (17 Points)</li>
+<li>Subtask 2: Limits as constraits (83 Points) </li>
+</ul>
+<p>The input is given from Standard Input in the following format:</p>
+<pre><var>N</var> <var>K</var>
+<var>A<sub>1</sub></var> <var>B<sub>1</sub></var>
+<var>A<sub>2</sub></var> <var>B<sub>2</sub></var>
+:
+<var>A<sub>N-1</sub></var> <var>B<sub>N-1</sub></var>
+</pre>
+<p>Print the minimum number of vertices that you need to remove in order to produce a good tree.</p>
+<pre>6 2
+1 2
+3 2
+4 2
+1 6
+5 6
+</pre>
+<pre>2
+</pre>
+<p>The tree is shown below. Removing vertices <var>5</var> and <var>6</var> will result in a good tree with the diameter of <var>2</var>.</p>
+<img alt="ctree.png" src="https://agc001.contest.atcoder.jp/img/agc/001/Gg9pvPKw/ctree.png"/>
+<pre>6 5
+1 2
+3 2
+4 2
+1 6
+5 6
+</pre>
+<pre>0
+</pre>
+<p>Since the given tree is already good, you do not need to remove any vertex.</p>

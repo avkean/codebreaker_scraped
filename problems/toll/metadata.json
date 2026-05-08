@@ -1,0 +1,87 @@
+{
+  "slug": "toll",
+  "title": "toll",
+  "source_text": "BOI 2017",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    7,
+    10,
+    8,
+    31,
+    44,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 39,
+  "tags": [
+    "Data Structures",
+    "Dynamic Programming"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-10",
+    "11-26",
+    "27-42",
+    "27-55",
+    "1-59",
+    "59"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 59 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:16:28Z",
+  "troll_flags": []
+}

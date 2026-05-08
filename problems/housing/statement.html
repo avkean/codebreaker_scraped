@@ -1,0 +1,26 @@
+<p>For the Youth Olympic Games in Singapore, the administration is considering to house each
+team in several units with at least 5 people per unit. A team can have from 5 to 100 members,
+depending on the sport they do. For example, if there are 16 team members, there are 6 ways to
+distribute the team members into units: (1) one unit with 16 team members; (2) two units with
+5 and 11 team members, respectively; (3) two units with 6 and 10 team members, respectively;
+(4) two units with 7 and 9 team members, respectively; (5) two units with 8 team members each;
+(6) two units with 5 team members each plus a third unit with 6 team members. This list might
+become quite lengthy for a large team size.</p>
+<p>In order to see how many choices to distribute the team members there are, the administration
+would like to have a computer program that computes for a number <i>n</i> the number <i>m</i>(<i>n</i>) of
+possible ways to distribute the team members into the units allocated, with at least 5 people per
+unit. Note that equivalent distributions like 5 + 5 + 6, 5 + 6 + 5 and 6 + 5 + 5 are counted only
+once. So <i>m</i>(16) = 6 (as seen above), <i>m</i>(17) = 7 (namely 17, 5 + 12, 6 + 11, 7 + 10, 8 + 9,
+5 + 5 + 7, 5 + 6 + 6) and <i>m</i>(20) = 13.</p>
+<p>The computer program should read the number <i>n</i> and compute <i>m</i>(<i>n</i>).</p>
+<h2>Input</h2>
+The input contains just one number which is the number <i>n</i> as described above, where 5 ≤ <i>n</i> ≤
+100.
+<h2>Output</h2>
+The output file consists of a single integer that is the number <i>m</i>(<i>n</i>) as specified above. As <i>n</i> is
+at most 100, one can estimate that <i>m</i>(<i>n</i>) has at most 7 decimal digits.
+
+<h2>Sample Input 1</h2>
+<pre>20</pre>
+<h2>Sample Output 1</h2>
+<pre>13</pre>

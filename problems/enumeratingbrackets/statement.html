@@ -1,0 +1,32 @@
+<p>A balanced bracket sequence is a string consisting only of the characters “<tt>(</tt>” (opening brackets) and “<tt>)</tt>” (closing brackets) such that each opening bracket has a “matching” closing bracket, and vice versa. For example, “<tt>(())()</tt>” is a balanced bracket sequence, whereas “<tt>(())(()</tt>” and “<tt>())(()</tt>” are not.</p>
+<p>Given two bracket sequences <var>A</var> and <var>B</var> of the same length, we say that <var>A</var> is lexicographically smaller than <var>B</var> (and write <var>A &lt; B</var>) if:
+</p><ol>
+<li><var>A</var> and <var>B</var> differ in at least one position, and</li>
+<li><var>A</var> has a “<tt>(</tt>”, and <var>B</var> has a “<tt>)</tt>” in the left-most position in which <var>A</var> and <var>B</var> differ</li>
+</ol>
+
+For example “<tt>(())()</tt>” &lt; “<tt>()()()</tt>” because they first differ in the second position from the left, and the first string has an “<tt>(</tt>” in that position, whereas the second string has a “<tt>)</tt>”. For a given length <var>N</var>, the “&lt;” operator defines an ordering on all balanced bracket sequences of length <var>N</var>. For example, the ordering of the sequences of length 6 is:
+<ol>
+<li><tt>((()))</tt></li>
+<li><tt>(()())</tt></li>
+<li><tt>(())()</tt></li>
+<li><tt>()(())</tt></li>
+<li><tt>()()()</tt></li>
+</ol>
+<p>
+Given a length <var>N</var> and a positive integer <var>M</var>, your task is to find the <var>M</var>-th balanced bracket sequence in the ordering.
+</p>
+
+<p>You will be given an even integer <var>N</var>, and a positive integer <var>M</var>. It is guaranteed that <var>M</var> will be no more than the number of balanced bracket sequences of length <var>N</var>.</p>
+
+<p>Output the <var>M</var>-th balanced bracket sequence of length <var>N</var>, when ordered lexicographically.</p>
+
+<ul>
+<li><var>2 ≤ N ≤ 2000</var></li>
+<li><var>1 ≤ M ≤ 10<sup>18</sup></var></li>
+<li><var>M</var> ≤ number of balanced bracket sequences of length <var>N</var></li>
+</ul>
+
+<pre>6 4</pre>
+
+<pre>()(())</pre>

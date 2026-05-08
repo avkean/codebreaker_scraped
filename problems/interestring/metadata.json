@@ -1,0 +1,95 @@
+{
+  "slug": "interestring",
+  "title": "interestring",
+  "source_text": "RI-HCI December Course Selection 2020 ( cstuart )",
+  "source_contest_link": "ridecsel2020",
+  "authors": [
+    "cstuart"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    5,
+    5,
+    18,
+    10,
+    20,
+    10,
+    32,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1adNu9mzp2wVBXapAlIkhoEwNf-EsMUqYqIGTQt-Pi70/edit"
+  ],
+  "no_acs": 21,
+  "tags": [
+    "Dynamic Programming",
+    "Math"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-8",
+    "9-14",
+    "1-2,9-14,15-17",
+    "18-21",
+    "1-2,9-14,15-17,18-21,22-24",
+    "18-21,25-27",
+    "1-2,3-8,9-14,15-17,18-21,22-24,25-27,28-32",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 32 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:51:02Z",
+  "troll_flags": []
+}

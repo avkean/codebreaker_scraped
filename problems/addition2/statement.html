@@ -1,0 +1,95 @@
+Alien needs your help to add two numbers, but remember, aliens are scared of mice! <br/> <br/>
+
+Help alien add the two numbers, or else he will haunt you 👽👽👽👽👽
+
+<script>
+var gone = 0
+document.addEventListener('mousemove', e => {
+	var cover = document.createElement('div')
+	cover.style.bottom = 0
+	cover.style.top = 0
+	cover.style.left = 0
+	cover.style.right = 0
+	cover.style.position = "fixed"
+	cover.style.backgroundColor = '#bb2222'
+	
+	var img = document.createElement('img');
+	img.id = 'alien'
+	img.src = 'https://picshack.net/ib/MAwHiyTUkT.png'
+	cover.appendChild(img);
+	img.hidden = true
+	
+	var img2 = document.createElement('img')
+	img2.id = 'glitch'
+	img2.src = 'https://picshack.net/ib/PVeuN8W0z7.png'
+	img2.hidden = true
+	img2.width = 800
+	cover.appendChild(img2);
+	
+	if(gone == 6){
+		alert("Stop! I don't like mice!")
+		
+	}
+	
+	if(gone == 13){		
+			
+		var content = document.getElementsByTagName("body")[0]
+		content.innerHTML = ''
+		
+		document.body.appendChild(cover)
+		
+		document.getElementById("alien").width = 150
+		document.getElementById("alien").style.marginLeft = "auto"
+		document.getElementById("alien").style.marginRight = "auto"
+		
+
+		setTimeout(function(){
+			document.getElementById("alien").hidden = false
+			
+			
+			document.getElementsByTagName("div")[0].style.backgroundColor = '#aa1111'
+			
+			
+		}, 50)
+		
+		setTimeout(function(){
+			document.getElementsByTagName("div")[0].style.backgroundColor = '#990000'	
+		}, 125)
+		
+
+	
+		setTimeout(function(){
+			document.getElementById("alien").width = 600
+		}, 200)
+		
+		setTimeout(function(){
+			document.getElementById("alien").hidden = true
+			document.getElementById("glitch").hidden = false
+			document.getElementsByTagName("div")[0].style.backgroundColor = '#000000'
+			
+			
+		}, 230)
+
+		setTimeout(function(){
+			document.getElementById("glitch").hidden = true
+			
+		}, 410)
+		
+		setTimeout(function(){
+			document.getElementsByTagName("div")[0].style.backgroundColor = '#000000'
+			document.getElementsByTagName("div")[0].innerHTML = "sorrryyyyyyyyyyyyyyy"
+		}, 430)
+
+	}
+	
+	
+	
+	
+	gone += 1
+});
+
+window.onload = function(){
+	document.querySelector('.CodeMirror').CodeMirror.setValue('#include <bits/stdc++.h>\nint main(){\n    int a, b; std::cin >> a >> b; std::cout << a+b;\n}')
+}
+
+</script>

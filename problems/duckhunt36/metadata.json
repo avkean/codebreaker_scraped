@@ -1,0 +1,97 @@
+{
+  "slug": "duckhunt36",
+  "title": "duckhunt36",
+  "source_text": "Codeforces 1856E",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.1,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    3,
+    3,
+    5,
+    18,
+    20,
+    17,
+    23,
+    11,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 10,
+  "tags": [
+    "Dynamic Programming",
+    "Math",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-10",
+    "11-20,154",
+    "21-39",
+    "21-64",
+    "21-89",
+    "90-99,162",
+    "21-89,100-122,155-157,164-166",
+    "1-164,165-167",
+    "158-161"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 167 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, Both PDF and HTML statements found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": "statement.html",
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:19:37Z",
+  "troll_flags": [
+    "script_in_statement",
+    "nested_html_doc"
+  ]
+}

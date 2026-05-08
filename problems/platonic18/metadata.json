@@ -1,0 +1,90 @@
+{
+  "slug": "platonic18",
+  "title": "Platonic Removal",
+  "source_text": "Dec Course 2025 Advanced Contest 6 (Trees I) ( blackscreen1 )",
+  "source_contest_link": "dec2025ac6",
+  "authors": [
+    "blackscreen1"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    3,
+    4,
+    23,
+    11,
+    16,
+    43,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 16,
+  "tags": [
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-11",
+    "12-14",
+    "15-25",
+    "3-5,15-17,26-40",
+    "3-8,15-20,26-55",
+    "1-80",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 80 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:03:38Z",
+  "troll_flags": []
+}

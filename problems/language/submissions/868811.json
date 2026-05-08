@@ -1,0 +1,77 @@
+{
+  "sub_id": 868811,
+  "slug": "language",
+  "username": "popperoni",
+  "submission_time_sgt": "2026-04-04 13:27:31",
+  "score": 100,
+  "language": "cpp",
+  "code_branch": "privileged",
+  "is_two_file": false,
+  "verdict_tree": {
+    "score": 100,
+    "max_time": 2.09,
+    "max_memory": 124.8,
+    "compile_error": false,
+    "compile_error_message": null,
+    "subtasks": [
+      {
+        "index": 0,
+        "score": 100,
+        "max_score": 100,
+        "verdict": "AC",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "AC",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-success"
+            ],
+            "row_text": "1 100 AC 1.96s 125MB"
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "score": 0,
+        "max_score": 0,
+        "verdict": "PS",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "PS",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-warning"
+            ],
+            "row_text": "1 1 PS 2.09s 125MB"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "score": 0,
+        "max_score": 0,
+        "verdict": "WA",
+        "done": true,
+        "testcases": [
+          {
+            "verdict": "RTE(1)",
+            "badge_classes": [
+              "text-white",
+              "text-center",
+              "badge",
+              "badge-danger"
+            ],
+            "row_text": "1 0 RTE(1) 0.00s 5MB"
+          }
+        ]
+      }
+    ]
+  },
+  "scraped_at": "2026-05-08T01:53:04Z"
+}

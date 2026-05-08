@@ -1,0 +1,3068 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/shuffle"> shuffle </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/coinunderscore"> coinunderscore </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2026-04-17 00:18:02 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>1.7 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &#34;shuffle.h&#34;
+#include &lt;bits/stdc++.h&gt;
+#define fi first
+#define se second
+using namespace std;
+
+void flatten(vector&lt;vector&lt;int&gt;&gt; &amp;ans){
+    for (vector&lt;int&gt; &amp;v: ans){
+        sort(v.begin(), v.end());
+    }
+}
+
+bool cmp(const vector&lt;int&gt; &amp;a, const vector&lt;int&gt; &amp;b){
+    return (a[0] == b[0]) &amp;&amp; (a[1] == b[1]);
+}
+
+vector&lt;int&gt; intersection(vector&lt;int&gt; &amp;a, vector&lt;int&gt; &amp;b){
+    vector&lt;int&gt; ret;
+    for (int &amp;adef: a){
+        for (int &amp;a1: b){
+            if (a1 == adef){
+                ret.push_back(a1);
+            }
+        }
+    }
+    return ret;
+}
+
+vector&lt;int&gt; sub4(int n){
+    // k == 2
+    /*
+    (1, 2), (3, 4), (5, 6), ...., (n-1, n)
+    (1, 3), (2, 4), (5, 6), ...., (n-1, n)
+    (1, 5), (3, 4), (2, 6), ...., (n-1, n)
+    (1, 3), (4, 5), (6, 7), ...., (n, 2)
+    */
+    vector&lt;vector&lt;int&gt;&gt; askArr(n/2, vector&lt;int&gt;()), ans1, ans2, ans3, ans4;
+    for (int i = 0; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans1 = shuffle(askArr);
+    flatten(ans1);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 3};
+    askArr[1] = {2, 4};
+    askArr[2] = {5, 6};
+    for (int i = 3; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans2 = shuffle(askArr);
+    flatten(ans2);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 5};
+    askArr[1] = {3, 4};
+    askArr[2] = {2, 6};
+    for (int i = 3; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans3 = shuffle(askArr);
+    flatten(ans3);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 3};
+    askArr[n/2-1] = {n, 2};
+    for (int i = 1; i &lt; n/2-1; i++){
+        askArr[i].push_back(i*2 + 2);
+        askArr[i].push_back(i*2 + 3);
+    }
+    ans4 = shuffle(askArr);
+    flatten(ans4);
+
+    // find common query of 2, 4 -&gt; (1, 3)
+    // find common query of 1, 3 not in 2 -&gt; (3, 4)
+    // find 3 -&gt; find 1, find everything else
+    vector&lt;int&gt; oneThree, threeFour, ans(n);
+    bool found1 = false;
+    for (vector&lt;int&gt; &amp;v1: ans2){
+        for (vector&lt;int&gt; &amp;v2: ans4){
+            if (cmp(v1, v2)){
+                oneThree = v1;
+                found1 = true;
+                break;
+            }
+        }
+        if (found1){
+            break;
+        }
+    }
+    vector&lt;vector&lt;int&gt;&gt; cand;
+    for (vector&lt;int&gt; &amp;v1: ans1){
+        for (vector&lt;int&gt; &amp;v2: ans3){
+            if (cmp(v1, v2)){
+                cand.push_back(v1);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;v: cand){
+        bool can = true;
+        for (vector&lt;int&gt; &amp;vNot: ans2){
+            if (cmp(v, vNot)){
+                can = false;
+                break;
+            }
+        }
+        if (can){
+            threeFour = v;
+            break;
+        }
+    }
+    // find common element in oneThree and threeFour
+    map&lt;int, int&gt; tot;
+    tot[oneThree[0]]++;
+    tot[oneThree[1]]++;
+    tot[threeFour[0]]++;
+    tot[threeFour[1]]++;
+    // cout &lt;&lt; oneThree[0] &lt;&lt; &#39; &#39; &lt;&lt; oneThree[1] &lt;&lt; endl;
+    // cout &lt;&lt; threeFour[0] &lt;&lt; &#39; &#39; &lt;&lt; threeFour[1] &lt;&lt; endl;
+    for (auto &amp;pa: tot){
+        if (pa.second == 2){
+            ans[2] = pa.first;
+            break;
+        }
+    }
+    if (ans[2] == oneThree[0]){
+        ans[0] = oneThree[1];
+    }
+    else ans[0] = oneThree[0];
+
+    // scale
+    for (int i = 2; i &lt;= n; i++){
+        if (i == 3){
+            continue;
+        }
+        if (i % 2 == 0){
+            for (vector&lt;int&gt; &amp;v: ans1){
+                if (v[0] == ans[i-2] || v[1] == ans[i-2]){
+                    if (v[0] == ans[i-2]){
+                        ans[i-1] = v[1]; 
+                    }
+                    else ans[i-1] = v[0];
+                }
+            }
+        }
+        else{
+            for (vector&lt;int&gt; &amp;v: ans4){
+                if (v[0] == ans[i-2] || v[1] == ans[i-2]){
+                    if (v[0] == ans[i-2]){
+                        ans[i-1] = v[1]; 
+                    }
+                    else ans[i-1] = v[0];
+                }
+            }
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+// log sub 6
+// small B first
+// find head of each box =&gt; turn in to sub3 =&gt; b + log(b)
+// now do small k
+
+vector&lt;int&gt; sub6(int n, int b, int k){
+    // query (1, 2, 3, ..., k), ... (..., n-1, n)
+    // query (n, 2, 3, ..., k), ... (..., n-1, 1)
+    // query (n-1, 2, 3, ..., k), ... (..., 1, n)
+    // find diff elements, get (1, n) pair and (1, n-1 pair)
+    // get 1, n, n-1
+    vector&lt;int&gt; ans(n), head(b);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1;
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+    
+    vector&lt;vector&lt;int&gt;&gt; ret2, ret3;
+    swap(askQuery[0][0], askQuery[1][0]);
+    ret2 = shuffle(askQuery);
+    flatten(ret2);
+    swap(askQuery[0][0], askQuery[1][0]);
+
+    swap(askQuery[0][0], askQuery[2][0]);
+    ret3 = shuffle(askQuery);
+    flatten(ret3);
+    swap(askQuery[0][0], askQuery[2][0]);
+
+    vector&lt;int&gt; oneCand;
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret2){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret3){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+    map&lt;int, int&gt; mp;
+    for (int &amp;ai: oneCand){
+        mp[ai]++;
+    }
+
+    for (auto &amp;pa: mp){
+        if (pa.se == 2){
+            head[0] = pa.fi;
+            break;
+        }
+    }
+
+    if (head[0] == oneCand[0]){
+        head[1] = oneCand[1];
+    }
+    else head[1] = oneCand[0];
+
+    if (head[0] == oneCand[2]){
+        head[2] = oneCand[3];
+    }
+    else head[2] = oneCand[2];
+
+    // cout &lt;&lt; head[0] &lt;&lt; &#39; &#39; &lt;&lt; head[1] &lt;&lt; &#39; &#39; &lt;&lt; head[2] &lt;&lt; endl;
+
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;pair&lt;int, int&gt;, pair&lt;int, int&gt;&gt;&gt; segs(1);
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {{0, 0}, {0, k-1}};
+    }
+
+    // prevRet is ordered, ordering takes place upon next query asked
+    int queryNum = 0;
+    vector&lt;vector&lt;int&gt;&gt; firstSegments(b, vector&lt;int&gt;()), prevBox(b, vector&lt;int&gt;());
+    while(true){
+        // cout &lt;&lt; &#34;query &#34; &lt;&lt; queryNum &lt;&lt; &#34;: --------------------------------------&#34; &lt;&lt; endl;
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi.fi;
+            int seg = segs[i].fi.se;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            // case 1: l + 1 = r
+            if (l + 1 == r){
+                int mid = (l + r)/2;
+                segs[i].se = {l, mid};
+                segs.push_back({{1, i}, {mid+1, r}});
+                for (int bi = 0; bi &lt; b; bi++){
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                }
+                // cyclic shift the second seg on askQuery
+                vector&lt;int&gt; tmp = askQuery[0], tmp2;
+                for (int i = mid+1; i &lt;= r; i++){
+                    askQuery[0][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-1; i++){
+                    // paste it in 
+                    tmp2 = askQuery[i+1];
+                    for (int j = mid+1; j &lt;= r; j++){
+                        askQuery[i+1][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                }
+            }
+            else{
+                // case 2: split by 3
+                int len = (r - l + 1)/3;
+                int mid1 = l + len - 1;
+                int mid2 = l + 2*len - 1;
+                segs[i].se = {l, mid1};
+                segs.push_back({{1, i}, {mid1+1, mid2}});
+                segs.push_back({{2, i}, {mid2+1, r}});
+                for (int bi = 0; bi &lt; b; bi++){
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                }
+                // cyclic shift the second seg on askQuery
+                vector&lt;int&gt; tmp = askQuery[0], tmp2;
+                for (int i = mid1 + 1; i &lt;= mid2; i++){
+                    askQuery[0][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-1; i++){
+                    // paste it in 
+                    tmp2 = askQuery[i+1];
+                    for (int j = mid1+1; j &lt;= mid2; j++){
+                        askQuery[i+1][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                }
+
+                // cyclic shift by 2
+                vector&lt;int&gt; tmp3;
+                tmp = askQuery[0];
+                tmp2 = askQuery[1];
+                for (int i = mid2+1; i &lt;= r; i++){
+                    askQuery[0][i] = askQuery[b-2][i];
+                    askQuery[1][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-2; i++){
+                    // paste it in 
+                    tmp3 = askQuery[i+2];
+                    for (int j = mid2+1; j &lt;= r; j++){
+                        askQuery[i+2][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                    tmp2 = tmp3;
+                }
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            // just before break, save some ans
+            break;
+        }
+
+        // cout &lt;&lt; &#34;query and ans\n&#34;;
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        vector&lt;vector&lt;int&gt;&gt; retMid = shuffle(askQuery), boxAns(b);
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; retMid[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        // know: head 0, 1, 2
+
+        // now that we have extra information from the 2nd query
+        // identify box 0, 1, 2
+        // for i, consider box i-1, i-2, i-3
+        // box i would consist of (i-1, i-2) and not i-3, this box is unique
+        // let box i = that box
+        // we can sort the boxes in the 1st query
+        // thus, firstSegments of box bi -&gt; the entire array
+        if (queryNum == 0){
+            for (int bi = 0; bi &lt;= 2; bi++){
+                int found = false;
+                vector&lt;int&gt; setAns;
+                for (vector&lt;int&gt; v: ret1){
+                    for (int &amp;aDef: v){
+                        if (aDef == head[bi]){
+                            found = 1;
+                            setAns = v;
+                            break;
+                        }
+                    }
+                    if (found){
+                        break;
+                    }
+                }
+                ansSeg[bi][0] = setAns;
+                prevBox[bi] = setAns;
+                firstSegments[bi] = setAns;
+            }
+
+            for (int bi = 3; bi &lt; b; bi++){
+                for (vector&lt;int&gt; v: retMid){
+                    vector&lt;int&gt; seg0 = intersection(v, prevBox[bi-1]);
+                    vector&lt;int&gt; seg1 = intersection(v, prevBox[bi-2]);
+                    vector&lt;int&gt; seg2 = intersection(v, prevBox[bi-3]);
+                    if (seg2.size() == 0 &amp;&amp; seg0.size() &gt; 0 &amp;&amp; seg1.size() &gt; 0){
+                        // take the unknown part then search for it in original array
+                        vector&lt;int&gt; unknown;
+                        for (int ai: v){
+                            bool ignored = false;
+                            for (int ignore: seg0){
+                                if (ai == ignore){
+                                    ignored = true;
+                                    break;
+                                }
+                            }
+                            for (int ignore: seg1){
+                                if (ai == ignore){
+                                    ignored = true;
+                                    break;
+                                }
+                            }
+                            if (!ignored) unknown.push_back(ai);
+                        }
+                        for (vector&lt;int&gt; vDef: ret1){
+                            if (intersection(unknown, vDef).size() &gt; 0){
+                                ansSeg[bi][0] = vDef;
+                                prevBox[bi] = vDef;
+                                firstSegments[bi] = vDef;
+                                break;
+                            }
+                        }
+                        break;
+                    }
+                }
+            }
+        }
+
+        // given the previous box in order, 
+        // find boxes 0, 1, 2, then take intersection with last query to get firstSegments
+        // cout &lt;&lt; &#34;prev firstSegment:&#34; &lt;&lt; endl;
+        // for(int bi = 0; bi &lt; b; bi++){
+        //     for (int ai: firstSegments[bi]){
+        //         cout &lt;&lt; ai &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        vector&lt;vector&lt;int&gt;&gt; newFirstSegments(b);
+        for (int bi = 0; bi &lt;= 2; bi++){
+            int found = false;
+            vector&lt;int&gt; setAns;
+            for (vector&lt;int&gt; v: retMid){
+                for (int &amp;aDef: v){
+                    if (aDef == head[bi]){
+                        found = 1;
+                        setAns = v;
+                        break;
+                    }
+                }
+                if (found){
+                    break;
+                }
+            }
+            // setAns is the box
+            boxAns[bi] = setAns;
+            newFirstSegments[bi] = intersection(setAns, firstSegments[bi]);
+        }
+
+        for (int bi = b-1; bi &gt; 2; bi--){
+            int idx1 = (bi + 2 + b)%b;
+            int idx2 = (bi + 1 + b)%b;
+            if (firstSegments[bi].size() == 1){
+                newFirstSegments[bi] = firstSegments[bi];
+            }
+            else{
+                for (int ai: firstSegments[bi]){
+                    auto it1 = find(boxAns[idx1].begin(), boxAns[idx1].end(), ai);
+                    auto it2 = find(boxAns[idx2].begin(), boxAns[idx2].end(), ai);
+                    if (it1 == boxAns[idx1].end() &amp;&amp; it2 == boxAns[idx2].end()){
+                        newFirstSegments[bi].push_back(ai);
+                    }
+                }
+            }
+
+            for (vector&lt;int&gt; vFind: retMid){
+                if (intersection(newFirstSegments[bi], vFind).size() &gt; 0){
+                    boxAns[bi] = vFind;
+                    break;
+                }
+            }
+        }
+        firstSegments = newFirstSegments;
+
+        // cout &lt;&lt; &#34;aft firstSegment:&#34; &lt;&lt; endl;
+        // for(int bi = 0; bi &lt; b; bi++){
+        //     for (int ai: firstSegments[bi]){
+        //         cout &lt;&lt; ai &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        // cout &lt;&lt; &#34;boxes: \n&#34;;
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi.fi;
+            int seg = segs[i].fi.se;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = seg;
+                int oldBox = (bi-shift+b)%b;
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = {0, i};
+        }
+        prevBox = boxAns;
+        queryNum++;
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            if (askQuery[bi][l]-1 % k == 0) continue;
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    for (int bi = 0; bi &lt; b; bi++){
+        ans[bi*k] = firstSegments[bi][0];
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    return ans;
+}
+
+// sub 5
+// query (b1, b2), swap query 1, n/2+1, 1, n
+// find 1
+// then do dnc
+
+vector&lt;int&gt; sub5(int n, int b, int k){
+    // query (1, 2, 3, ..., k), ... (..., n-1, n)
+    // query (n, 2, 3, ..., k), ... (..., n-1, 1)
+    // query (n-1, 2, 3, ..., k), ... (..., 1, n)
+    // find diff elements, get (1, n) pair and (1, n-1 pair)
+    // get 1, n, n-1
+    vector&lt;int&gt; ans(n);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1, ret2, ret3;
+    
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+
+    swap(askQuery[0][0], askQuery[b-1][k-1]);
+    ret2 = shuffle(askQuery);
+    flatten(ret2);
+    swap(askQuery[0][0], askQuery[b-1][k-1]);
+
+    swap(askQuery[0][0], askQuery[b-1][k-2]);
+    ret3 = shuffle(askQuery);
+    flatten(ret3);
+    swap(askQuery[0][0], askQuery[b-1][k-2]);
+
+    vector&lt;int&gt; oneCand;
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret2){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret3){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    // oneCand now has 4 entry, most common entry is 1
+    map&lt;int, int&gt; mp;
+    for (int &amp;ai: oneCand){
+        mp[ai]++;
+    }
+
+    for (auto &amp;pa: mp){
+        if (pa.se == 2){
+            ans[0] = pa.fi;
+            break;
+        }
+    }
+
+    if (ans[0] == oneCand[0]){
+        ans[n-1] = oneCand[1];
+    }
+    else ans[n-1] = oneCand[0];
+
+    if (ans[0] == oneCand[2]){
+        ans[n-2] = oneCand[3];
+    }
+    else ans[n-2] = oneCand[2];
+
+    // cout &lt;&lt; ans[0] &lt;&lt; &#39; &#39; &lt;&lt; ans[n-1] &lt;&lt; &#39; &#39; &lt;&lt; ans[n-2] &lt;&lt; endl;
+    // found 1, n
+    // do segment dnc, segs[bi] = elements of segs[bi] in askQuery
+    // ansSeg[bi] = possible number sets in segs[bi]
+    // segs -&gt; all segments in a box
+    // stop dividing when r == l
+    int head = ans[0];
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;int, pair&lt;int, int&gt;&gt;&gt; segs(1);
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {-1, {0, k-1}};
+    }
+    int has = false;
+    for (int &amp;ai: ret1[0]){
+        if (ai == head){
+            has = true;
+            break;
+        }
+    }
+    if (has){
+        ansSeg[0][0] = ret1[0];
+        ansSeg[1][0] = ret1[1];
+    }
+    else{
+        ansSeg[0][0] = ret1[1];
+        ansSeg[1][0] = ret1[0];
+    }
+
+    while(true){
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            int mid = (l + r)/2;
+            segs[i].se = {l, mid};
+            segs.push_back({i, {mid+1, r}});
+            for (int bi = 0; bi &lt; b; bi++){
+                ansSeg[bi].push_back(vector&lt;int&gt;());
+            }
+            // cyclic shift the second seg on askQuery
+            vector&lt;int&gt; tmp = askQuery[0], tmp2;
+            for (int i = mid+1; i &lt;= r; i++){
+                askQuery[0][i] = askQuery[b-1][i];
+            }
+            for (int i = 0; i &lt; b-1; i++){
+                // paste it in 
+                tmp2 = askQuery[i+1];
+                for (int j = mid+1; j &lt;= r; j++){
+                    askQuery[i+1][j] = tmp[j];
+                }
+                tmp = tmp2;
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            break;
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+
+        vector&lt;vector&lt;int&gt;&gt; retMid = shuffle(askQuery), boxAns(b);
+        // rebuild ansSeg
+        int hasHead = false;
+        for (int &amp;ai: retMid[0]){
+            if (ai == head){
+                hasHead = true;
+                break;
+            }
+        }
+        if (hasHead){
+            boxAns[0] = retMid[0];
+            boxAns[1] = retMid[1];
+        }
+        else{
+            boxAns[0] = retMid[1];
+            boxAns[1] = retMid[0];
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = (shift == -1 ? i : shift);
+                int oldBox = (shift == -1 ? bi : (bi-1+b)%b);
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = -1;
+        }
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+// sub3
+// same thing as sub5 but no need to find first ans
+vector&lt;int&gt; sub3(int n, int b, int k){
+    vector&lt;int&gt; ans(n);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1, ret2, ret3;
+    
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;int, pair&lt;int, int&gt;&gt;&gt; segs(1);
+
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {-1, {0, k-1}};
+    }
+
+    for (int bi = 0; bi &lt; b; bi++){
+        ansSeg[bi][0] = ret1[bi];
+    }
+
+    while(true){
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            int mid = (l + r)/2;
+            segs[i].se = {l, mid};
+            segs.push_back({i, {mid+1, r}});
+            for (int bi = 0; bi &lt; b; bi++){
+                ansSeg[bi].push_back(vector&lt;int&gt;());
+            }
+            // cyclic shift the second seg on askQuery
+            vector&lt;int&gt; tmp = askQuery[0], tmp2;
+            for (int i = mid+1; i &lt;= r; i++){
+                askQuery[0][i] = askQuery[b-1][i];
+            }
+            for (int i = 0; i &lt; b-1; i++){
+                // paste it in 
+                tmp2 = askQuery[i+1];
+                for (int j = mid+1; j &lt;= r; j++){
+                    askQuery[i+1][j] = tmp[j];
+                }
+                tmp = tmp2;
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            break;
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+
+        vector&lt;vector&lt;int&gt;&gt; boxAns = shuffle(askQuery);
+        // rebuild ansSeg
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = (shift == -1 ? i : shift);
+                int oldBox = (shift == -1 ? bi : (bi-1+b)%b);
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = -1;
+        }
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+vector&lt;int&gt; solve(int N, int B, int K, int Q, int ST) {
+    if (ST == 2 || ST == 4){
+        return sub4(N);
+    }
+    else if (ST == 3){
+        return sub3(N, B, K);
+    }
+    else if (ST == 1 || ST == 5){
+        return sub5(N, B, K);
+    }
+    return sub6(N, B, K);
+}</textarea> 
+							<p id="codestorage" hidden>#include &#34;shuffle.h&#34;
+#include &lt;bits/stdc++.h&gt;
+#define fi first
+#define se second
+using namespace std;
+
+void flatten(vector&lt;vector&lt;int&gt;&gt; &amp;ans){
+    for (vector&lt;int&gt; &amp;v: ans){
+        sort(v.begin(), v.end());
+    }
+}
+
+bool cmp(const vector&lt;int&gt; &amp;a, const vector&lt;int&gt; &amp;b){
+    return (a[0] == b[0]) &amp;&amp; (a[1] == b[1]);
+}
+
+vector&lt;int&gt; intersection(vector&lt;int&gt; &amp;a, vector&lt;int&gt; &amp;b){
+    vector&lt;int&gt; ret;
+    for (int &amp;adef: a){
+        for (int &amp;a1: b){
+            if (a1 == adef){
+                ret.push_back(a1);
+            }
+        }
+    }
+    return ret;
+}
+
+vector&lt;int&gt; sub4(int n){
+    // k == 2
+    /*
+    (1, 2), (3, 4), (5, 6), ...., (n-1, n)
+    (1, 3), (2, 4), (5, 6), ...., (n-1, n)
+    (1, 5), (3, 4), (2, 6), ...., (n-1, n)
+    (1, 3), (4, 5), (6, 7), ...., (n, 2)
+    */
+    vector&lt;vector&lt;int&gt;&gt; askArr(n/2, vector&lt;int&gt;()), ans1, ans2, ans3, ans4;
+    for (int i = 0; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans1 = shuffle(askArr);
+    flatten(ans1);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 3};
+    askArr[1] = {2, 4};
+    askArr[2] = {5, 6};
+    for (int i = 3; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans2 = shuffle(askArr);
+    flatten(ans2);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 5};
+    askArr[1] = {3, 4};
+    askArr[2] = {2, 6};
+    for (int i = 3; i &lt; n/2; i++){
+        askArr[i].push_back(i*2 + 1);
+        askArr[i].push_back(i*2 + 2);
+    }
+    ans3 = shuffle(askArr);
+    flatten(ans3);
+
+    askArr.assign(n/2, vector&lt;int&gt;());
+    askArr[0] = {1, 3};
+    askArr[n/2-1] = {n, 2};
+    for (int i = 1; i &lt; n/2-1; i++){
+        askArr[i].push_back(i*2 + 2);
+        askArr[i].push_back(i*2 + 3);
+    }
+    ans4 = shuffle(askArr);
+    flatten(ans4);
+
+    // find common query of 2, 4 -&gt; (1, 3)
+    // find common query of 1, 3 not in 2 -&gt; (3, 4)
+    // find 3 -&gt; find 1, find everything else
+    vector&lt;int&gt; oneThree, threeFour, ans(n);
+    bool found1 = false;
+    for (vector&lt;int&gt; &amp;v1: ans2){
+        for (vector&lt;int&gt; &amp;v2: ans4){
+            if (cmp(v1, v2)){
+                oneThree = v1;
+                found1 = true;
+                break;
+            }
+        }
+        if (found1){
+            break;
+        }
+    }
+    vector&lt;vector&lt;int&gt;&gt; cand;
+    for (vector&lt;int&gt; &amp;v1: ans1){
+        for (vector&lt;int&gt; &amp;v2: ans3){
+            if (cmp(v1, v2)){
+                cand.push_back(v1);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;v: cand){
+        bool can = true;
+        for (vector&lt;int&gt; &amp;vNot: ans2){
+            if (cmp(v, vNot)){
+                can = false;
+                break;
+            }
+        }
+        if (can){
+            threeFour = v;
+            break;
+        }
+    }
+    // find common element in oneThree and threeFour
+    map&lt;int, int&gt; tot;
+    tot[oneThree[0]]++;
+    tot[oneThree[1]]++;
+    tot[threeFour[0]]++;
+    tot[threeFour[1]]++;
+    // cout &lt;&lt; oneThree[0] &lt;&lt; &#39; &#39; &lt;&lt; oneThree[1] &lt;&lt; endl;
+    // cout &lt;&lt; threeFour[0] &lt;&lt; &#39; &#39; &lt;&lt; threeFour[1] &lt;&lt; endl;
+    for (auto &amp;pa: tot){
+        if (pa.second == 2){
+            ans[2] = pa.first;
+            break;
+        }
+    }
+    if (ans[2] == oneThree[0]){
+        ans[0] = oneThree[1];
+    }
+    else ans[0] = oneThree[0];
+
+    // scale
+    for (int i = 2; i &lt;= n; i++){
+        if (i == 3){
+            continue;
+        }
+        if (i % 2 == 0){
+            for (vector&lt;int&gt; &amp;v: ans1){
+                if (v[0] == ans[i-2] || v[1] == ans[i-2]){
+                    if (v[0] == ans[i-2]){
+                        ans[i-1] = v[1]; 
+                    }
+                    else ans[i-1] = v[0];
+                }
+            }
+        }
+        else{
+            for (vector&lt;int&gt; &amp;v: ans4){
+                if (v[0] == ans[i-2] || v[1] == ans[i-2]){
+                    if (v[0] == ans[i-2]){
+                        ans[i-1] = v[1]; 
+                    }
+                    else ans[i-1] = v[0];
+                }
+            }
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+// log sub 6
+// small B first
+// find head of each box =&gt; turn in to sub3 =&gt; b + log(b)
+// now do small k
+
+vector&lt;int&gt; sub6(int n, int b, int k){
+    // query (1, 2, 3, ..., k), ... (..., n-1, n)
+    // query (n, 2, 3, ..., k), ... (..., n-1, 1)
+    // query (n-1, 2, 3, ..., k), ... (..., 1, n)
+    // find diff elements, get (1, n) pair and (1, n-1 pair)
+    // get 1, n, n-1
+    vector&lt;int&gt; ans(n), head(b);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1;
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+    
+    vector&lt;vector&lt;int&gt;&gt; ret2, ret3;
+    swap(askQuery[0][0], askQuery[1][0]);
+    ret2 = shuffle(askQuery);
+    flatten(ret2);
+    swap(askQuery[0][0], askQuery[1][0]);
+
+    swap(askQuery[0][0], askQuery[2][0]);
+    ret3 = shuffle(askQuery);
+    flatten(ret3);
+    swap(askQuery[0][0], askQuery[2][0]);
+
+    vector&lt;int&gt; oneCand;
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret2){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret3){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+    map&lt;int, int&gt; mp;
+    for (int &amp;ai: oneCand){
+        mp[ai]++;
+    }
+
+    for (auto &amp;pa: mp){
+        if (pa.se == 2){
+            head[0] = pa.fi;
+            break;
+        }
+    }
+
+    if (head[0] == oneCand[0]){
+        head[1] = oneCand[1];
+    }
+    else head[1] = oneCand[0];
+
+    if (head[0] == oneCand[2]){
+        head[2] = oneCand[3];
+    }
+    else head[2] = oneCand[2];
+
+    // cout &lt;&lt; head[0] &lt;&lt; &#39; &#39; &lt;&lt; head[1] &lt;&lt; &#39; &#39; &lt;&lt; head[2] &lt;&lt; endl;
+
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;pair&lt;int, int&gt;, pair&lt;int, int&gt;&gt;&gt; segs(1);
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {{0, 0}, {0, k-1}};
+    }
+
+    // prevRet is ordered, ordering takes place upon next query asked
+    int queryNum = 0;
+    vector&lt;vector&lt;int&gt;&gt; firstSegments(b, vector&lt;int&gt;()), prevBox(b, vector&lt;int&gt;());
+    while(true){
+        // cout &lt;&lt; &#34;query &#34; &lt;&lt; queryNum &lt;&lt; &#34;: --------------------------------------&#34; &lt;&lt; endl;
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi.fi;
+            int seg = segs[i].fi.se;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            // case 1: l + 1 = r
+            if (l + 1 == r){
+                int mid = (l + r)/2;
+                segs[i].se = {l, mid};
+                segs.push_back({{1, i}, {mid+1, r}});
+                for (int bi = 0; bi &lt; b; bi++){
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                }
+                // cyclic shift the second seg on askQuery
+                vector&lt;int&gt; tmp = askQuery[0], tmp2;
+                for (int i = mid+1; i &lt;= r; i++){
+                    askQuery[0][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-1; i++){
+                    // paste it in 
+                    tmp2 = askQuery[i+1];
+                    for (int j = mid+1; j &lt;= r; j++){
+                        askQuery[i+1][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                }
+            }
+            else{
+                // case 2: split by 3
+                int len = (r - l + 1)/3;
+                int mid1 = l + len - 1;
+                int mid2 = l + 2*len - 1;
+                segs[i].se = {l, mid1};
+                segs.push_back({{1, i}, {mid1+1, mid2}});
+                segs.push_back({{2, i}, {mid2+1, r}});
+                for (int bi = 0; bi &lt; b; bi++){
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                    ansSeg[bi].push_back(vector&lt;int&gt;());
+                }
+                // cyclic shift the second seg on askQuery
+                vector&lt;int&gt; tmp = askQuery[0], tmp2;
+                for (int i = mid1 + 1; i &lt;= mid2; i++){
+                    askQuery[0][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-1; i++){
+                    // paste it in 
+                    tmp2 = askQuery[i+1];
+                    for (int j = mid1+1; j &lt;= mid2; j++){
+                        askQuery[i+1][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                }
+
+                // cyclic shift by 2
+                vector&lt;int&gt; tmp3;
+                tmp = askQuery[0];
+                tmp2 = askQuery[1];
+                for (int i = mid2+1; i &lt;= r; i++){
+                    askQuery[0][i] = askQuery[b-2][i];
+                    askQuery[1][i] = askQuery[b-1][i];
+                }
+                for (int i = 0; i &lt; b-2; i++){
+                    // paste it in 
+                    tmp3 = askQuery[i+2];
+                    for (int j = mid2+1; j &lt;= r; j++){
+                        askQuery[i+2][j] = tmp[j];
+                    }
+                    tmp = tmp2;
+                    tmp2 = tmp3;
+                }
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            // just before break, save some ans
+            break;
+        }
+
+        // cout &lt;&lt; &#34;query and ans\n&#34;;
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        vector&lt;vector&lt;int&gt;&gt; retMid = shuffle(askQuery), boxAns(b);
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; retMid[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        // know: head 0, 1, 2
+
+        // now that we have extra information from the 2nd query
+        // identify box 0, 1, 2
+        // for i, consider box i-1, i-2, i-3
+        // box i would consist of (i-1, i-2) and not i-3, this box is unique
+        // let box i = that box
+        // we can sort the boxes in the 1st query
+        // thus, firstSegments of box bi -&gt; the entire array
+        if (queryNum == 0){
+            for (int bi = 0; bi &lt;= 2; bi++){
+                int found = false;
+                vector&lt;int&gt; setAns;
+                for (vector&lt;int&gt; v: ret1){
+                    for (int &amp;aDef: v){
+                        if (aDef == head[bi]){
+                            found = 1;
+                            setAns = v;
+                            break;
+                        }
+                    }
+                    if (found){
+                        break;
+                    }
+                }
+                ansSeg[bi][0] = setAns;
+                prevBox[bi] = setAns;
+                firstSegments[bi] = setAns;
+            }
+
+            for (int bi = 3; bi &lt; b; bi++){
+                for (vector&lt;int&gt; v: retMid){
+                    vector&lt;int&gt; seg0 = intersection(v, prevBox[bi-1]);
+                    vector&lt;int&gt; seg1 = intersection(v, prevBox[bi-2]);
+                    vector&lt;int&gt; seg2 = intersection(v, prevBox[bi-3]);
+                    if (seg2.size() == 0 &amp;&amp; seg0.size() &gt; 0 &amp;&amp; seg1.size() &gt; 0){
+                        // take the unknown part then search for it in original array
+                        vector&lt;int&gt; unknown;
+                        for (int ai: v){
+                            bool ignored = false;
+                            for (int ignore: seg0){
+                                if (ai == ignore){
+                                    ignored = true;
+                                    break;
+                                }
+                            }
+                            for (int ignore: seg1){
+                                if (ai == ignore){
+                                    ignored = true;
+                                    break;
+                                }
+                            }
+                            if (!ignored) unknown.push_back(ai);
+                        }
+                        for (vector&lt;int&gt; vDef: ret1){
+                            if (intersection(unknown, vDef).size() &gt; 0){
+                                ansSeg[bi][0] = vDef;
+                                prevBox[bi] = vDef;
+                                firstSegments[bi] = vDef;
+                                break;
+                            }
+                        }
+                        break;
+                    }
+                }
+            }
+        }
+
+        // given the previous box in order, 
+        // find boxes 0, 1, 2, then take intersection with last query to get firstSegments
+        // cout &lt;&lt; &#34;prev firstSegment:&#34; &lt;&lt; endl;
+        // for(int bi = 0; bi &lt; b; bi++){
+        //     for (int ai: firstSegments[bi]){
+        //         cout &lt;&lt; ai &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        vector&lt;vector&lt;int&gt;&gt; newFirstSegments(b);
+        for (int bi = 0; bi &lt;= 2; bi++){
+            int found = false;
+            vector&lt;int&gt; setAns;
+            for (vector&lt;int&gt; v: retMid){
+                for (int &amp;aDef: v){
+                    if (aDef == head[bi]){
+                        found = 1;
+                        setAns = v;
+                        break;
+                    }
+                }
+                if (found){
+                    break;
+                }
+            }
+            // setAns is the box
+            boxAns[bi] = setAns;
+            newFirstSegments[bi] = intersection(setAns, firstSegments[bi]);
+        }
+
+        for (int bi = b-1; bi &gt; 2; bi--){
+            int idx1 = (bi + 2 + b)%b;
+            int idx2 = (bi + 1 + b)%b;
+            if (firstSegments[bi].size() == 1){
+                newFirstSegments[bi] = firstSegments[bi];
+            }
+            else{
+                for (int ai: firstSegments[bi]){
+                    auto it1 = find(boxAns[idx1].begin(), boxAns[idx1].end(), ai);
+                    auto it2 = find(boxAns[idx2].begin(), boxAns[idx2].end(), ai);
+                    if (it1 == boxAns[idx1].end() &amp;&amp; it2 == boxAns[idx2].end()){
+                        newFirstSegments[bi].push_back(ai);
+                    }
+                }
+            }
+
+            for (vector&lt;int&gt; vFind: retMid){
+                if (intersection(newFirstSegments[bi], vFind).size() &gt; 0){
+                    boxAns[bi] = vFind;
+                    break;
+                }
+            }
+        }
+        firstSegments = newFirstSegments;
+
+        // cout &lt;&lt; &#34;aft firstSegment:&#34; &lt;&lt; endl;
+        // for(int bi = 0; bi &lt; b; bi++){
+        //     for (int ai: firstSegments[bi]){
+        //         cout &lt;&lt; ai &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+
+        // cout &lt;&lt; &#34;boxes: \n&#34;;
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi.fi;
+            int seg = segs[i].fi.se;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = seg;
+                int oldBox = (bi-shift+b)%b;
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = {0, i};
+        }
+        prevBox = boxAns;
+        queryNum++;
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            if (askQuery[bi][l]-1 % k == 0) continue;
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    for (int bi = 0; bi &lt; b; bi++){
+        ans[bi*k] = firstSegments[bi][0];
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    return ans;
+}
+
+// sub 5
+// query (b1, b2), swap query 1, n/2+1, 1, n
+// find 1
+// then do dnc
+
+vector&lt;int&gt; sub5(int n, int b, int k){
+    // query (1, 2, 3, ..., k), ... (..., n-1, n)
+    // query (n, 2, 3, ..., k), ... (..., n-1, 1)
+    // query (n-1, 2, 3, ..., k), ... (..., 1, n)
+    // find diff elements, get (1, n) pair and (1, n-1 pair)
+    // get 1, n, n-1
+    vector&lt;int&gt; ans(n);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1, ret2, ret3;
+    
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+
+    swap(askQuery[0][0], askQuery[b-1][k-1]);
+    ret2 = shuffle(askQuery);
+    flatten(ret2);
+    swap(askQuery[0][0], askQuery[b-1][k-1]);
+
+    swap(askQuery[0][0], askQuery[b-1][k-2]);
+    ret3 = shuffle(askQuery);
+    flatten(ret3);
+    swap(askQuery[0][0], askQuery[b-1][k-2]);
+
+    vector&lt;int&gt; oneCand;
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret2){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    for (vector&lt;int&gt; &amp;vdef: ret1){
+        for (vector&lt;int&gt; &amp;v1: ret3){
+            int match = 0, elem = 0;
+            for (int &amp;adef: vdef){
+                for (int &amp;a1: v1){
+                    if (a1 == adef){
+                        match++;
+                        elem = a1;
+                    }
+                }
+            }
+            if (match == 1){
+                oneCand.push_back(elem);
+            }
+        }
+    }
+
+    // oneCand now has 4 entry, most common entry is 1
+    map&lt;int, int&gt; mp;
+    for (int &amp;ai: oneCand){
+        mp[ai]++;
+    }
+
+    for (auto &amp;pa: mp){
+        if (pa.se == 2){
+            ans[0] = pa.fi;
+            break;
+        }
+    }
+
+    if (ans[0] == oneCand[0]){
+        ans[n-1] = oneCand[1];
+    }
+    else ans[n-1] = oneCand[0];
+
+    if (ans[0] == oneCand[2]){
+        ans[n-2] = oneCand[3];
+    }
+    else ans[n-2] = oneCand[2];
+
+    // cout &lt;&lt; ans[0] &lt;&lt; &#39; &#39; &lt;&lt; ans[n-1] &lt;&lt; &#39; &#39; &lt;&lt; ans[n-2] &lt;&lt; endl;
+    // found 1, n
+    // do segment dnc, segs[bi] = elements of segs[bi] in askQuery
+    // ansSeg[bi] = possible number sets in segs[bi]
+    // segs -&gt; all segments in a box
+    // stop dividing when r == l
+    int head = ans[0];
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;int, pair&lt;int, int&gt;&gt;&gt; segs(1);
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {-1, {0, k-1}};
+    }
+    int has = false;
+    for (int &amp;ai: ret1[0]){
+        if (ai == head){
+            has = true;
+            break;
+        }
+    }
+    if (has){
+        ansSeg[0][0] = ret1[0];
+        ansSeg[1][0] = ret1[1];
+    }
+    else{
+        ansSeg[0][0] = ret1[1];
+        ansSeg[1][0] = ret1[0];
+    }
+
+    while(true){
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            int mid = (l + r)/2;
+            segs[i].se = {l, mid};
+            segs.push_back({i, {mid+1, r}});
+            for (int bi = 0; bi &lt; b; bi++){
+                ansSeg[bi].push_back(vector&lt;int&gt;());
+            }
+            // cyclic shift the second seg on askQuery
+            vector&lt;int&gt; tmp = askQuery[0], tmp2;
+            for (int i = mid+1; i &lt;= r; i++){
+                askQuery[0][i] = askQuery[b-1][i];
+            }
+            for (int i = 0; i &lt; b-1; i++){
+                // paste it in 
+                tmp2 = askQuery[i+1];
+                for (int j = mid+1; j &lt;= r; j++){
+                    askQuery[i+1][j] = tmp[j];
+                }
+                tmp = tmp2;
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            break;
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+
+        vector&lt;vector&lt;int&gt;&gt; retMid = shuffle(askQuery), boxAns(b);
+        // rebuild ansSeg
+        int hasHead = false;
+        for (int &amp;ai: retMid[0]){
+            if (ai == head){
+                hasHead = true;
+                break;
+            }
+        }
+        if (hasHead){
+            boxAns[0] = retMid[0];
+            boxAns[1] = retMid[1];
+        }
+        else{
+            boxAns[0] = retMid[1];
+            boxAns[1] = retMid[0];
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = (shift == -1 ? i : shift);
+                int oldBox = (shift == -1 ? bi : (bi-1+b)%b);
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = -1;
+        }
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+// sub3
+// same thing as sub5 but no need to find first ans
+vector&lt;int&gt; sub3(int n, int b, int k){
+    vector&lt;int&gt; ans(n);
+    vector&lt;vector&lt;int&gt;&gt; askQuery(b, vector&lt;int&gt;(k, 0)), ret1, ret2, ret3;
+    
+    int cnt = 1;
+    for (int bi = 0; bi &lt; b; bi++){
+        for(int i = 0; i &lt; k; i++){
+            askQuery[bi][i] = cnt++;
+        }
+    }
+    ret1 = shuffle(askQuery);
+    flatten(ret1);
+
+    vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; ansSeg(b, vector&lt;vector&lt;int&gt;&gt;(1, vector&lt;int&gt;()));
+    vector&lt;pair&lt;int, pair&lt;int, int&gt;&gt;&gt; segs(1);
+
+    for (int bi = 0; bi &lt; b; bi++){
+        segs[0] = {-1, {0, k-1}};
+    }
+
+    for (int bi = 0; bi &lt; b; bi++){
+        ansSeg[bi][0] = ret1[bi];
+    }
+
+    while(true){
+        int conditionToBreak = true;
+        // decompose each part into half, then cyclic shift
+        int len = segs.size();
+        for (int i = 0; i &lt; len; i++){
+            int shift = segs[i].fi;
+            int l = segs[i].se.fi, r = segs[i].se.se;
+            if (l == r){
+                continue;
+            }
+            else{
+                conditionToBreak = false;
+            }
+            int mid = (l + r)/2;
+            segs[i].se = {l, mid};
+            segs.push_back({i, {mid+1, r}});
+            for (int bi = 0; bi &lt; b; bi++){
+                ansSeg[bi].push_back(vector&lt;int&gt;());
+            }
+            // cyclic shift the second seg on askQuery
+            vector&lt;int&gt; tmp = askQuery[0], tmp2;
+            for (int i = mid+1; i &lt;= r; i++){
+                askQuery[0][i] = askQuery[b-1][i];
+            }
+            for (int i = 0; i &lt; b-1; i++){
+                // paste it in 
+                tmp2 = askQuery[i+1];
+                for (int j = mid+1; j &lt;= r; j++){
+                    askQuery[i+1][j] = tmp[j];
+                }
+                tmp = tmp2;
+            }
+        }
+        
+        // cannot decompose anymore, keep current answer
+        if (conditionToBreak){
+            break;
+        }
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; askQuery[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+
+        vector&lt;vector&lt;int&gt;&gt; boxAns = shuffle(askQuery);
+        // rebuild ansSeg
+
+        // for (int bi = 0; bi &lt; b; bi++){
+        //     for (int i = 0; i &lt; k; i++){
+        //         cout &lt;&lt; boxAns[bi][i] &lt;&lt; &#39; &#39;;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        
+        // now that order of box is sorted, we will rebuild ansSeg
+        vector&lt;vector&lt;vector&lt;int&gt;&gt;&gt; newAnsSeg(b, vector&lt;vector&lt;int&gt;&gt;(segs.size(), vector&lt;int&gt;()));
+        for (int i = 0; i &lt; segs.size(); i++){
+            int shift = segs[i].fi;
+            for (int bi = 0; bi &lt; b; bi++){
+                // shift = 
+                int oldSeg = (shift == -1 ? i : shift);
+                int oldBox = (shift == -1 ? bi : (bi-1+b)%b);
+                for (int aOld: ansSeg[oldBox][oldSeg]){
+                    for (int aAns: boxAns[bi]){
+                        if (aOld == aAns){
+                            newAnsSeg[bi][i].push_back(aOld);
+                        }
+                    }
+                }
+            }
+        }
+
+        ansSeg = newAnsSeg;
+        // for (int i = 0; i &lt; segs.size(); i++){
+        //     cout &lt;&lt; &#34;segments: &#34; &lt;&lt; i &lt;&lt; endl;
+        //     for (int bi = 0; bi &lt; b; bi++){
+        //         cout &lt;&lt; &#34;box &#34; &lt;&lt; bi &lt;&lt; &#34;: &#34; &lt;&lt; endl;
+        //         for (int &amp;a: ansSeg[bi][i]){
+        //             cout &lt;&lt; a &lt;&lt; &#39; &#39;;
+        //         }
+        //         cout &lt;&lt; endl;
+        //     }
+        //     cout &lt;&lt; endl;
+        // }
+        // cout &lt;&lt; endl;
+        // reset all shifts, as each one is stored in the correct ansSegs
+        for (int i = 0; i &lt; segs.size(); i++){
+            segs[i].fi = -1;
+        }
+    }
+    // build ans from askQuery, ansSeg and segs
+    int len = segs.size();
+    for (int i = 0; i &lt; len; i++){
+        // all segs are 1 len
+        int l = segs[i].se.fi;
+        for (int bi = 0; bi &lt; b; bi++){
+            ans[askQuery[bi][l]-1] = ansSeg[bi][i][0];
+        }
+    }
+    // for (int i = 0; i &lt; n; i++){
+    //     cout &lt;&lt; ans[i] &lt;&lt; &#39; &#39;;
+    // }
+    // cout &lt;&lt; endl;
+    return ans;
+}
+
+vector&lt;int&gt; solve(int N, int B, int K, int Q, int ST) {
+    if (ST == 2 || ST == 4){
+        return sub4(N);
+    }
+    else if (ST == 3){
+        return sub3(N, B, K);
+    }
+    else if (ST == 1 || ST == 5){
+        return sub5(N, B, K);
+    }
+    return sub6(N, B, K);
+}</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (2/2) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (3/3) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask2" >
+							<h6 style="margin: -2px">Subtask 3: (12/12) </h6>
+						</div>
+						
+						<div id="subtask2" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask3" >
+							<h6 style="margin: -2px">Subtask 4: (16/16) </h6>
+						</div>
+						
+						<div id="subtask3" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask4" >
+							<h6 style="margin: -2px">Subtask 5: (15/15) </h6>
+						</div>
+						
+						<div id="subtask4" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask5" >
+							<h6 style="margin: -2px">Subtask 6: (52/52) </h6>
+						</div>
+						
+						<div id="subtask5" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">10</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">11</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">12</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">13</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">14</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">15</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">16</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">17</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">18</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">19</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">20</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

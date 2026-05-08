@@ -1,0 +1,89 @@
+{
+  "slug": "rabbitgifts",
+  "title": "rabbitgifts",
+  "source_text": "December Course 2018 Advanced Final Contest",
+  "source_contest_link": "dec2018advancedfinal",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 4.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    3,
+    7,
+    23,
+    16,
+    24,
+    27,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 4,
+  "tags": [
+    "Data Structures",
+    "Math"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-15",
+    "16-50,381-382",
+    "51-100",
+    "101-165",
+    "16-50,166-255,381-382",
+    "1-382",
+    "381-382"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 382 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:06:00Z",
+  "troll_flags": []
+}

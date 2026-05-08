@@ -1,0 +1,57 @@
+<h2>Problem Description</h2>
+<p>The <a href="https://en.wikipedia.org/wiki/Pigeonhole_principle">pigeonhole principle</a> states that given n+1 pigeons and n holes and that all pigeons are put into a hole, there must exist some hole that contains at least 2 pigeons.</p>
+<p>More generally, given p pigeons and n holes, there must exist some hole with ceil(p/n) pigeons.</p>
+<p>Guan is not convinced and wants to run a program to prove this.</p>
+<p>Each run of the program will simulate <b>p</b> pigeons leaving or entering holes. There will be <b>h</b> holes, numbered from <b>0</b> to <b>h-1</b>.</p>
+<p>Each pigeon has a number <b>p<sub>i</sub></b> and will enter the hole <b>(p<sub>i</sub> mod h)</b> (i.e. p<sub>i</sub>%h) when it enters.</p>
+<p>Two pigeons may not have the same number.</p>
+<p>For each operation, you need to output an integer on each line, the <b>maximum number of pigeons</b> in one hole.</p>
+<h2>Input</h2>
+<p>The first line of the input contains two integers, the number of operations <b>n</b>, and the number of holes <b>h</b>.</p>
+<p>For the next n lines, each line consists of an integer, either 0 or 1, 1 indicating entry and 0 indicating leaving of a pigeon. This integer is followed by another integer p<sub>i</sub>, indicating the number of the pigeon entering/leaving.</p>
+<p>No pigeon will leave before it has entered.</p>
+<h2>Constraints</h2>
+<p>1&lt;=p<sub>i</sub>&lt;=1,000,000,000</p>
+<h2>Output</h2>
+<p>For each operation, output an integer on each line, the <b>maximum number of pigeons</b> in one hole.</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (30%) n,h&lt;=2000</p>
+<p>Subtask 2 (70%) n,h&lt;=2000000</p>
+<h2>Sample Testcase 1</h2>
+<p>Input
+</p><pre>
+5 3
+1 1
+1 9001
+0 9001
+1 2
+0 2
+</pre>
+Output
+<pre>
+1
+2
+1
+1
+1
+</pre>
+<h2>Explanation</h2>
+<p>Pigeon 9001 shares the same hole as pigeon 1 (hole 1) (9001%3=1), but pigeon 2 does not share the same hole as pigeon 1, hence after operation two, there are two pigeons in the same hole, but not after operation three.</p>
+<h2>Sample Testcase 2</h2>
+<p>Input
+</p><pre>
+5 3
+1 1
+1 9001
+1 2
+0 2
+0 9001
+</pre>
+Output
+<pre>
+1
+2
+2
+2
+1
+</pre>

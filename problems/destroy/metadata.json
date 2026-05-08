@@ -1,0 +1,94 @@
+{
+  "slug": "destroy",
+  "title": "Destroy",
+  "source_text": "RI-HCI NOI Selection Test 2019",
+  "source_contest_link": "noisel2019",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 3.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    5,
+    7,
+    2,
+    13,
+    19,
+    21,
+    33,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1M0O25bdDDNCPamANX6dDrXvnXlkQ7YwvPkf2FAln0Ag/edit#slide=id.p"
+  ],
+  "no_acs": 18,
+  "tags": [
+    "Dynamic Programming",
+    "Graph Theory",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-20,254",
+    "1-60,254-255",
+    "61-70",
+    "71-100",
+    "61-131",
+    "1-60,71-100,132-182,254-255",
+    "1-255",
+    "254-255"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 255 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:17:27Z",
+  "troll_flags": []
+}

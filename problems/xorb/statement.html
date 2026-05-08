@@ -1,0 +1,36 @@
+<h2>Problem Description</h2>
+<p>Gug was learning about the XOR operator today, and has decided to define his own operation, the <i>xorb</i> operation, which stands for XORing in base <i>B</i>!</p>
+<p>The procedure for XORing in base <i>B</i> is defined as follows:</p>
+<ol>
+<li>First, convert <i>X</i> and <i>Y</i> into base <i>B</i>.</li>
+<li>For each digit position, let the digit in <i>X</i> be <i>m</i> and the digit in <i>Y</i> be <i>n</i>. The digit in that position in the answer will be (<i>m</i>+<i>n</i>) modulo <i>B</i>.</li>
+<li>Convert the answer back to the original base.</li>
+</ol>
+<p>Refer to the samples for more details.</p>
+<p>Given three integers, <i>X</i>, <i>Y</i> and <i>B</i>, your task is to implement this <i>xorb</i> operation and find the answer.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (33%): 1 ≤ X, Y ≤ 10<sup>9</sup>, B = 2.</p>
+<p>Subtask 2 (67%): 1 ≤ X, Y, B ≤ 10<sup>9</sup>.</p>
+<p>Subtask 3 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The only line of input will contain three integers, <i>X</i>, <i>Y</i> and <i>B</i>.</p>
+<h2>Output</h2>
+<p>The only line of output should contain one integer, the answer of the <i>xorb</i> operation.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>5 3 2</pre>
+
+<pre>6</pre>
+
+<p>When converted to base 2, X = "101" and Y = "011". Therefore, by comparing each digit:</p>
+<ul>
+<li>first digit: (1 + 0) % 2 = 1.</li>
+<li>second digit: (0 + 1) % 2 = 1.</li>
+<li>third digit: (1 + 1) % 2 = 0.</li>
+</ul>
+<p>Therefore the final answer is "110", which converts back to 6.</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>170 131 5</pre>
+
+<pre>276</pre>

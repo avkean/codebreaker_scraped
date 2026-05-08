@@ -1,0 +1,202 @@
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+<style>
+  table td, table th {
+    padding: 10px;
+    border: 1px solid white;
+  }
+  table {
+    border: 1px solid white;
+  }
+</style>
+<!-- Title: Enwisen -->
+
+<p>Long ago, at the dawn of civilization, there lived an elephant. It was bipedal, with a cactus-like body and feet clad in technologically advanced footwear. This elephant was renowned for its wisdom. One day, an extravagant creature came to visit: a shark that had evolved four limbs, each equipped with similarly advanced footgear.</p>
+<p>"O elephant," the shark beseeched, "make me wise!"</p>
+<p>"Before I enwisen thee," the elephant replied, "thou must first complete my challenge."</p>
+<p>The elephant has a secret permutation \(P\) of \(\{ 0, 1, \dots, N - 1 \}\). The elephant challenges the shark to recover this permutation by asking questions of two types, each with an associated cost:</p>
+<ol>
+<li>
+<p>Given three pairwise distinct indices \(i\), \(j\), and \(k\), what is the median of \(P[i]\), \(P[j]\), and \(P[k]\)? (Here, the median is the element which is neither the minimum nor the maximum). The cost of asking this question is \(1\).</p>
+</li>
+<li>
+<p>Given two distinct indices \(i\) and \(j\), which one of \(P[i]\) and \(P[j]\) is smaller? The cost of asking this question is \(N\).</p>
+</li>
+</ol>
+<p>The lower the cost, the more delighted the elephant will be. Help the shark recover the secret permutation.</p>
+
+<p>You should implement the following procedure.</p>
+<pre>
+<code><span class="hljs-built_in">std</span>::<span class="hljs-built_in">vector</span>&lt;<span class="hljs-keyword">int</span>&gt; recoverPermutation(<span class="hljs-keyword">int</span> N)
+</code></pre>
+<ul>
+<li>\(N\): the length of the permutation.</li>
+<li>This procedure should return an array \(Q\) of length \(N\), representing the elephant's secret permutation.</li>
+<li>This procedure is called exactly once for each test case.</li>
+</ul>
+<p>The above procedure can make calls to the following two procedures to ask questions.</p>
+<pre>
+<code><span class="hljs-function"><span class="hljs-keyword">int</span> <span class="hljs-title">getMedianValue</span><span class="hljs-params">(<span class="hljs-keyword">int</span> i, <span class="hljs-keyword">int</span> j, <span class="hljs-keyword">int</span> k)</span></span>
+</code></pre>
+<ul>
+<li>\(i\), \(j\), \(k\): the indices to ask. It must be satisfied that \(0 \le i, j, k \le N - 1\) and that \(i\), \(j\), and \(k\) are pairwise distinct.</li>
+<li>This procedure returns the median of \(P[i]\), \(P[j]\), and \(P[k]\).</li>
+</ul>
+<pre>
+<code><span class="hljs-function"><span class="hljs-keyword">int</span> <span class="hljs-title">getLess</span><span class="hljs-params">(<span class="hljs-keyword">int</span> i, <span class="hljs-keyword">int</span> j)</span></span>
+</code></pre>
+<ul>
+<li>\(i\), \(j\): the distinct indices to ask. It must be satisfied that \(0 \le i, j \le N - 1\) and \(i \neq j\).</li>
+<li>This procedure returns \(i\) if \(P[i] &lt; P[j]\), and \(j\) otherwise.</li>
+</ul>
+
+<ul>
+<li>\(4 \le N \le 60\,000\)</li>
+<li>The secret permutation \(P\) is valid. Formally, \(0 \le P[i] \le N - 1\) for \(0 \le i \le N - 1\), and \(P[i] \neq P[j]\) for \(0 \le i &lt; j \le N - 1\).</li>
+</ul>
+
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Subtask</th>
+<th style="text-align:center">Score</th>
+<th style="text-align:left">Additional Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:center">\(34\)</td>
+<td style="text-align:left">\(N \le 1\,000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:center">\(66\)</td>
+<td style="text-align:left">No additional constraints.</td>
+</tr>
+</tbody>
+</table>
+<p>If in any of the test cases, the calls to the procedures do not conform to the rules above, or the return value of the procedure <code>recoverPermutation</code> is incorrect, the score of your solution for that test case will be \(0\).</p>
+<p>Otherwise, in both subtasks, you can obtain a partial score. Let \(C\) be the total cost across all calls of <code>getMedianValue</code> and <code>getLess</code>. In subtask 1, the score is calculated as follows:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Condition</th>
+<th style="text-align:center">Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\;\; 5 \times 10^8 &lt; C\)</td>
+<td style="text-align:center">\(0\)</td>
+</tr>
+<tr>
+<td>\(\quad\quad\; 10^7 &lt; C \le 5 \times 10^8\)</td>
+<td style="text-align:center">\(4\)</td>
+</tr>
+<tr>
+<td>\(2\,000\,000 &lt; C \le 10^7\)</td>
+<td style="text-align:center">\(9\)</td>
+</tr>
+<tr>
+<td>\(1\,100\,000 &lt; C \le 2\,000\,000\)</td>
+<td style="text-align:center">\(21\)</td>
+</tr>
+<tr>
+<td>\(\quad\quad\quad\quad\;\;\; C \le 1\,100\,000\)</td>
+<td style="text-align:center">\(34\)</td>
+</tr>
+</tbody>
+</table>
+<p>In subtask 2, the score is calculated as follows:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Condition</th>
+<th style="text-align:center">Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\quad\;\; 10^6 &lt; C\)</td>
+<td style="text-align:center">\(0\)</td>
+</tr>
+<tr>
+<td>\(239\,996 \le C \le 10^6\)</td>
+<td style="text-align:center">\(20 + 100 \times 1.000005^{60\,000-C}\)</td>
+</tr>
+<tr>
+<td>\(\quad\quad\quad\quad\;\; C \le 239\,995\)</td>
+<td style="text-align:center">\(66\)</td>
+</tr>
+</tbody>
+</table>
+<p>The plot below shows the number of points as a function of \(C\) your solution will get in subtask 2.</p>
+<p><img alt="" src="https://cdn.discordapp.com/attachments/1319258536827551868/1376932787122344056/point-graph.png?ex=68372016&amp;is=6835ce96&amp;hm=f98bf1e6ca0b855751056b84aa85b53243f29551d6087d0e28f94e39c07bb765&amp;" style="width:600px"/></p>
+<p>In particular, to achieve the following scores in subtask 2, your solution must have \(C\) be at most the following values.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Score at Least</th>
+<th style="text-align:center">Maximum \(C\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">\(20\)</td>
+<td style="text-align:center">\(1\,000\,000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">\(30\)</td>
+<td style="text-align:center">\(520\,518\)</td>
+</tr>
+<tr>
+<td style="text-align:center">\(40\)</td>
+<td style="text-align:center">\(381\,888\)</td>
+</tr>
+<tr>
+<td style="text-align:center">\(50\)</td>
+<td style="text-align:center">\(300\,759\)</td>
+</tr>
+<tr>
+<td style="text-align:center">\(60\)</td>
+<td style="text-align:center">\(243\,258\)</td>
+</tr>
+<tr>
+<td style="text-align:center">\(66\)</td>
+<td style="text-align:center">\(239\,995\)</td>
+</tr>
+</tbody>
+</table>
+<p>Note that in some cases, the behaviour of the grader can be <strong>adaptive</strong>. This means that the value of \(P\) is not fixed in advance. Instead, the grader may freely change the value of \(P\) during execution, as long as there is at least one value of \(P\) consistent with all previous return values of <code>getMedianValue</code> and <code>getLess</code>.</p>
+
+<p>Consider the following call.</p>
+<pre>
+<code><span class="hljs-function"><span class="hljs-title">recoverPermutation</span><span class="hljs-params">(<span class="hljs-number">5</span>)</span></span>
+</code></pre>
+<p>This means that the \(P\) is a permutation of \(\{ 0, 1, 2, 3, 4 \}\). Suppose that for this example, \(P = [2, 4, 3, 0, 1]\).</p>
+<p>The procedure may call <code>getMedianValue</code> as follows.</p>
+<pre>
+<code>getMedianValue(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">2</span>)
+</code></pre>
+<p>As the median of \(2\), \(4\), and \(3\) is \(3\), this procedure will return \(3\). The cost of this question is \(1\).</p>
+<p><code>recoverPermutation</code> may also call <code>getLess</code> as follows.</p>
+<pre>
+<code><span class="hljs-function"><span class="hljs-title">getLess</span><span class="hljs-params">(<span class="hljs-number">1</span>, <span class="hljs-number">3</span>)</span></span>
+</code></pre>
+<p>As \(P[1] &gt; P[3]\), this procedure will return \(3\). The cost of this question is \(N = 5\).</p>
+<p>The procedure <code>recoverPermutation</code> then returns \([2, 4, 3, 0, 1]\). The total score used across all questions is \(1 + 5 = 6\). Based on the scoring formulas mentioned above, full score is given.</p>
+
+<p>The sample grader is not adaptive. Instead, it receives \(P\) as its input.</p>
+<p>Input format:</p>
+<pre>
+N
+P[0] P[1] … P[N-1]
+</pre>
+<p>Output format:</p>
+<pre>
+Q[0] Q[1] … Q[N-1]
+C
+</pre>
+<p>Here, \(Q\) is the permutation returned by <code>recoverPermutation</code>, and \(C\) is the total cost used by your solution across all questions.</p>

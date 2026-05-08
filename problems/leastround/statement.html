@@ -1,0 +1,28 @@
+<p>In this problem, you will be given a square matrix of size <i>N</i>  * <i>N</i>. Each cell in the grid will contain a non-negative number. Your task is to find a path on the square matrix such that</p>
+<p>* The path starts in the upper-leftmost cell of the matrix;</p>
+<p>* You can only move down one square or right one square;</p>
+<p>* Your destination is the bottom-rightmost cell of the matrix.</p>
+<p>Furthermore, the result we get when we multiply all the numbers only the way should be the least round. In other words, it should <i>end</i> in the least possible number of zeros.</p>
+<h2>Input</h2>
+<p>The first line contains an integer number <i>N</i> (2 &lt;= <i>N</i> &lt;= 1000), <i>N</i> is the size of the matrix. Then follow n lines containing the
+matrix elements (non-negative integer numbers not exceeding 10<sup>9</sup>).</p>
+<h2>Output</h2>
+<p>In the first line print the least number of trailing zeros. In the second line print the path that results in the least-round number. At any instance, if the path goes downwards, print out 'D'. If the path goes rightwards, print out 'R'. If there exists multiple ways of making the least round number, output any valid path that gives a least-round number. </p>
+<h2> Scoring </h2>
+<p> 30% of the score would be given if the program prints the least number of trailing zeros for all testcases correctly. </p>
+<h2>Sample Input</h2>
+<pre>
+3
+1 2 3
+4 5 6
+7 8 9
+</pre>
+<h2>Sample Output</h2>
+<pre>
+0
+DDRR
+</pre>
+<h2>Sample Explanation</h2>
+<p>The sequence of numbers traversed is "1-4-7-8-9". We notice that 1*4*7*8*9 = 2016, a number that does not end with any zeroes.</p>
+<h2> Note </h2>
+<p> For this problem, the number '0' ends with exactly 1 zero. </p>

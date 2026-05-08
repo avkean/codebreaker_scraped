@@ -1,0 +1,2 @@
+#include<bits/stdc++.h>
+using namespace std;using ll=long long;int main(){ios::sync_with_stdio(0);cin.tie(0);int q,a,c=0;string b;cin>>q;vector<string>v;while(q--){cin>>a>>b;if(a==1)v.push_back(b);else c=max(c,stoi(b));}for(int i=0;i<c;i++)cout<<"0 ";for(int i=c;i<v.size();i++)cout<<v[i]<<' ';}

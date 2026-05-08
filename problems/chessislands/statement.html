@@ -1,0 +1,32 @@
+<p>Ray the penguin has decided to repaint his extensive network of <i>N</i> icy islands (conveniently numbered 1..<i>N</i>) with a chess theme! Thus, he wishes to paint every island either black or white. Also, everyone knows that on a chessboard, white squares aren't next to white squares and black squares aren't next to black squares. Thus, in a similar vein, if two islands are connected by a bridge, one of them must be black and the other must be white. Also, since icy islands are already white (or at least, whitish), Ray only needs to buy some black paint now. Help him find the minimum amount of black paint he needs!</p>
+<p>You are given the area of each island (in Ray-square-metres or Rm<sup>2</sup>), as well as a list of which islands are connected by bridges. It is guaranteed that there is a valid way to paint the islands such that no two connected islands have the same colour. Thus, output the minimum amount of area in Rm<sup>2</sup> which needs to be painted black.</p>
+<p>Note: Not all islands might be connected!</p>
+<h2>Input</h2>
+<p>On the first line are integers <i>N</i> and <i>E</i>, where <i>E</i> is the number of bridges. (1 ≤ <i>N</i> ≤ 50,000, 1 ≤ <i>E</i> ≤ 300,000)</p>
+<p>The next <i>N</i> lines each contain one integer <i>X</i>, with the <i>i</i><sup>th</sup> line representing the area of the island numbered <i>i</i>. (1 ≤ <i>X</i> ≤ 40,000).</p>
+<p>The next <i>E</i> lines each contain two integers <i>A</i> and <i>B</i>, meaning that islands <i>A</i> and <i>B</i> are connected by a bridge.</p>
+<h2>Output</h2>
+<p>Output consists of a single line containing <i>S</i>, the minimum area which needs to be painted black. </p>
+<h2>Grading</h2>
+<p>For 50% of the test cases, all areas will be 1.</p>
+<h2>Sample Input 1</h2>
+<pre>
+5 6
+1
+2
+3
+4
+5
+1 2
+2 3
+3 4
+1 4
+3 5
+1 5
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+4
+</pre>
+<h2>Explanation for Sample Output 1</h2>
+<p>By painting islands 1 and 3, we fulfill the given conditions and use 4 Rm<sup>2</sup> of black paint. We could also paint islands 2, 4 and 5 black, but this would not be minimal, as it uses 11 Rm<sup>2</sup> of black paint instead.</p>

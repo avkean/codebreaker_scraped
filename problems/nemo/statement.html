@@ -1,0 +1,112 @@
+<p>Due to an accident, Martin the clownfish has lost his only son, Nemo. Now, Martin wants to know if it is possible for him to even find Nemo.</p>
+<p>In the oceans, there are a total of <i>N</i> different places connected by <i>E</i> different convection currents which brings you from one place to another almost instantly. For the sake of simplicity, we assume that the convection currents are bi-directional.</p>
+<p>However, convection currents do not function all the time. Some ocean currents might only be available in the night while others during the day only. For this problem, we shall assume that each convection current has a specified 'opening time' and a 'closing time'. The convection current will be functional between the 'opening time' and 'closing time' inclusive.</p>
+<p>For convenience, places are labelled from 0 to <i>N-1</i> and Martin is currently at location <i>X</i> while Nemo is currently at location <i>Y</i>. Martin wants to know whether it is possible to get to Nemo assuming the current time is <i>T</i>.</p>
+<p>To do so, Rar the Cat was enlisted to help Martin out. Rar the Cat has noticed that all the convection currents will open before any of the convection currents close. In other words, no 'opening time' will be later than any of the 'closing times' of other currents.</p>
+<h2>Input</h2>
+<p>The first line of input will contain 2 integers, <i>N</i> and <i>E</i>.</p>
+<p>Subsequent <i>E</i> lines will contain 4 integer on each line: <i>A</i>, <i>B</i>, <i>O</i>, <i>C</i>. This means that there exist a convection current from place <i>A</i> to place <i>B</i> with 'opening time' <i>O</i> and 'closing time' <i>C</i>.</p>
+<p>This problem has multiple testcases, the next line will contain an integer <i>TC</i>, denoting the number of testcases that will follow.</p>
+<p>There will be a single testcase per subsequent <i>TC</i> lines. Each testcase contains 3 integers, <i>X</i>, <i>Y</i> and <i>T</i>. You are to answer if Martin can travel from <i>X</i> to <i>Y</i> instantly at time <i>T</i>.</p>
+<h2>Output</h2>
+<p>For each testcase, output 'Y' on a single line if Martin can travel from <i>X</i> to <i>Y</i> instantly at time <i>T</i>. If not, output 'N' on a single line instead.</p>
+<h2>Limits</h2>
+<p>0 ≤ <i>A</i>, <i>B</i>, <i>X</i>, <i>Y</i> &lt; <i>N</i></p>
+<p>0 ≤ <i>T</i>, <i>O</i>, <i>C</i> ≤ 2000000000</p>
+<p>It is guaranteed that <i>A</i> ≠ <i>B</i> and <i>X</i> ≠ <i>Y</i></p>
+<p>Unless otherwise stated, there will not be more than 100000 testcases. (<i>TC</i> ≤ 100000)</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (7 marks): <i>N</i> = 2, <i>E</i> = 1, <i>TC</i> = 10</p>
+<p>Subtask 2 (25 marks): 0 &lt; <i>N</i> ≤ 50000, 0 &lt; <i>E</i> ≤ 100000, all <i>O</i> = 0, all <i>C</i> = 2000000000</p>
+<p>Subtask 3 (29 marks): 0 &lt; <i>N</i> ≤ 50000, 0 &lt; <i>E</i> ≤ 100000, <i>TC</i>= 10</p>
+<p>Subtask 4 (39 marks): 0 &lt; <i>N</i> ≤ 50000, 0 &lt; <i>E</i> ≤ 100000</p>
+<p>Subtask 5 (0 marks): Sample Testcases</p>
+<h2>Sample Input 1</h2>
+<pre>2 1
+0 1 13 17
+10
+0 1 10
+1 0 11
+0 1 12
+0 1 13
+0 1 14
+1 0 15
+0 1 16
+0 1 17
+1 0 18
+0 1 19
+</pre>
+<h2>Sample Output 1</h2>
+<pre>N
+N
+N
+Y
+Y
+Y
+Y
+Y
+N
+N
+</pre>
+<h2>Sample Input 2</h2>
+<pre>6 8
+0 1 5 11
+0 2 0 15
+1 3 9 20
+1 4 7 15
+2 3 2 12
+2 4 9 15
+3 5 7 20
+4 5 10 10
+10
+0 5 10
+0 5 13
+4 5 10
+2 5 13
+4 5 20
+1 5 20
+0 5 21
+0 2 3
+0 3 3
+0 4 3
+</pre>
+<h2>Sample Output 2</h2>
+<pre>Y
+Y
+Y
+Y
+N
+Y
+N
+Y
+Y
+N
+</pre>
+<h2>Sample Input 3</h2>
+<pre>4 2
+0 1 1 20
+2 3 1 20
+10
+0 1 20
+0 1 1
+0 1 21
+0 1 0
+0 3 10
+1 2 10
+0 2 10
+2 3 21
+2 3 20
+3 2 0
+</pre>
+<h2>Sample Output 3</h2>
+<pre>Y
+Y
+N
+N
+N
+N
+N
+N
+Y
+N
+</pre>

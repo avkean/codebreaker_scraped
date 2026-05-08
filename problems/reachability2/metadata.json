@@ -1,0 +1,92 @@
+{
+  "slug": "reachability2",
+  "title": "reachability2",
+  "source_text": "NOI 2025 Finals ( beepbeepsheep )",
+  "source_contest_link": "noi2025",
+  "authors": [
+    "beepbeepsheep"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    4,
+    5,
+    11,
+    10,
+    45,
+    25,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 43,
+  "tags": [
+    "Dynamic Programming",
+    "Graph Theory",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1,33,36,39-41,43-48",
+    "1-7,11,33,36,38-41,43-48",
+    "8-10,12-15,36-38,40,43",
+    "1,3,5,7,10,13,15-22,24,26,28,30,32,35-38,40-45,47",
+    "1-7,11,22-28,33,36-41,43-48",
+    "1-49",
+    "11,22,33"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 49 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:06:58Z",
+  "troll_flags": []
+}

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/onlineexam"> onlineexam </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/bz"> bz </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2025-10-13 01:37:24 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.05 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>58.7 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &#34;onlineexam.h&#34;
+
+#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+#define forn(i, n) for (int i = 0, _n = n; i &lt; _n; i++)
+#define pb push_back
+typedef vector &lt;int&gt; vi;
+typedef vector &lt;vi&gt; vii;
+
+vii A[15];
+
+void gA(int m) {
+    if (m == 0) {
+        A[0] = {{1}};
+        return ;
+    }
+    vii &amp;L = A[m - 1], &amp;R = A[m];
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L[i].size()) t.pb(-L[i][j]);
+        forn(j, L.size()) t.pb(i == j);
+        R.pb(t);
+    }
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L.size()) t.pb(0);
+        R.pb(t);
+    }
+}
+
+vi operator + (vi x, vi y) {
+    x.insert(x.end(), y.begin(), y.end());
+    return x;
+}
+
+vi dA(int m, vi r) {
+    if (m == 0) {
+        return r;
+    }
+    int l = A[m - 1].size();
+    vi x, y, z;
+    for (int i = 0; i &lt; l; i++) {
+        z.pb(((r[i] + r[l + i]) % 2 + 2) % 2);
+        x.pb((r[l + i] + (r[i] - z[i])) / 2);
+        y.pb((r[l + i] - (r[i] - z[i])) / 2);
+    }
+    return dA(m - 1, x) + dA(m - 1, y) + z;
+}
+
+vii B[15];
+
+void gB(int m) {
+    if (m == 1) {
+        B[1] = {{1}, {0}};
+        return ;
+    }
+    vii &amp;L = B[m - 1], &amp;V = A[m - 1], &amp;R = B[m];
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, V[i].size()) t.pb(V[i][j] == 1);
+        R.pb(t);
+    }
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, V[i].size()) t.pb(V[i][j] == -1);
+        R.pb(t);
+    }
+}
+
+vi dB(int m, vi r) {
+    if (m == 1) {
+        return {r[0]};
+    }
+    int l = B[m - 1].size();
+    vi x, y;
+    for (int i = 0; i &lt; l; i++) {
+        x.pb(r[i] - r[l + i]);
+    }
+    x = dA(m - 1, x);
+    for (int i = 0; i &lt; l; i++) {
+        int t = r[i];
+        for (int j = 0; j &lt; (int)x.size(); j++) {
+            t -= x[j] * (A[m - 1][i][j] == 1);
+        }
+        y.pb(t);
+    }
+    y = dB(m - 1, y);
+    return y + x;
+}
+
+int n;
+double K;
+
+int _query(vi A) {
+    string S;
+    for (int i = 0; i &lt; n; i++)
+        S += &#34;YN&#34;[A[i]];
+    for (int i = n; i &lt; 4096; i++)
+        S += &#34;Y&#34;;
+    return query(S);
+}
+
+int popcnt(vi x) {
+    int c = 0;
+    for (auto i : x) c += i;
+    return c;
+}
+
+string weight = &#34;00100100100000001000001000000010000010000000000000100000000000000001001001001001001011001011101011101011101010101010101010101000111010111010001000101000110010011010001000100010100010001000001100100010000010001000000100100010000000001000100000000010000001001000100000000011001000000000100010000000001000100000000000011010010010010010100000100000101000001000001010000010000010000100100100100000001000001000000010000010000000100000100000000001001000000000000010000000000000100000000000001000000000010010000000000000100000000000001&#34;;
+
+string exam(int _n) {
+    n = 600;
+    for (int i = 0; i &lt; 11; i++) gA(i);
+    for (int i = 1; i &lt; 11; i++) gB(i);
+    int c = 1;
+    while (B[c][0].size() &lt; n) c++;
+
+    vi ret;
+    ret.clear();
+    for (int i = 0; i &lt; B[c].size(); i++) {
+        ret.pb(_query(B[c][i]));
+    }
+    int lst = ret.back();
+    for (int i = 0; i &lt; B[c].size(); i++) {
+        ret[i] = (ret[i] - lst + popcnt(B[c][i])) / 2;
+    }
+
+    string S;
+    vi ans = dB(c, ret);
+    for (int i = 0; i &lt; n; i++)
+        S += &#34;YN&#34;[ans[i]];
+    for (int i = n; i &lt; _n; i++) {
+int x = 0;
+for (int j = 0; j &lt; (int)weight.size(); j++)
+x += weight[j]*(S[i-j-1]==&#39;Y&#39;);
+S += &#34;NY&#34;[x%2];
+}
+        
+
+    return S;
+}
+</textarea> 
+							<p id="codestorage" hidden>#include &#34;onlineexam.h&#34;
+
+#include &lt;bits/stdc++.h&gt;
+using namespace std;
+
+#define forn(i, n) for (int i = 0, _n = n; i &lt; _n; i++)
+#define pb push_back
+typedef vector &lt;int&gt; vi;
+typedef vector &lt;vi&gt; vii;
+
+vii A[15];
+
+void gA(int m) {
+    if (m == 0) {
+        A[0] = {{1}};
+        return ;
+    }
+    vii &amp;L = A[m - 1], &amp;R = A[m];
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L[i].size()) t.pb(-L[i][j]);
+        forn(j, L.size()) t.pb(i == j);
+        R.pb(t);
+    }
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, L.size()) t.pb(0);
+        R.pb(t);
+    }
+}
+
+vi operator + (vi x, vi y) {
+    x.insert(x.end(), y.begin(), y.end());
+    return x;
+}
+
+vi dA(int m, vi r) {
+    if (m == 0) {
+        return r;
+    }
+    int l = A[m - 1].size();
+    vi x, y, z;
+    for (int i = 0; i &lt; l; i++) {
+        z.pb(((r[i] + r[l + i]) % 2 + 2) % 2);
+        x.pb((r[l + i] + (r[i] - z[i])) / 2);
+        y.pb((r[l + i] - (r[i] - z[i])) / 2);
+    }
+    return dA(m - 1, x) + dA(m - 1, y) + z;
+}
+
+vii B[15];
+
+void gB(int m) {
+    if (m == 1) {
+        B[1] = {{1}, {0}};
+        return ;
+    }
+    vii &amp;L = B[m - 1], &amp;V = A[m - 1], &amp;R = B[m];
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, V[i].size()) t.pb(V[i][j] == 1);
+        R.pb(t);
+    }
+    forn(i, L.size()) {
+        vi t;
+        forn(j, L[i].size()) t.pb(L[i][j]);
+        forn(j, V[i].size()) t.pb(V[i][j] == -1);
+        R.pb(t);
+    }
+}
+
+vi dB(int m, vi r) {
+    if (m == 1) {
+        return {r[0]};
+    }
+    int l = B[m - 1].size();
+    vi x, y;
+    for (int i = 0; i &lt; l; i++) {
+        x.pb(r[i] - r[l + i]);
+    }
+    x = dA(m - 1, x);
+    for (int i = 0; i &lt; l; i++) {
+        int t = r[i];
+        for (int j = 0; j &lt; (int)x.size(); j++) {
+            t -= x[j] * (A[m - 1][i][j] == 1);
+        }
+        y.pb(t);
+    }
+    y = dB(m - 1, y);
+    return y + x;
+}
+
+int n;
+double K;
+
+int _query(vi A) {
+    string S;
+    for (int i = 0; i &lt; n; i++)
+        S += &#34;YN&#34;[A[i]];
+    for (int i = n; i &lt; 4096; i++)
+        S += &#34;Y&#34;;
+    return query(S);
+}
+
+int popcnt(vi x) {
+    int c = 0;
+    for (auto i : x) c += i;
+    return c;
+}
+
+string weight = &#34;00100100100000001000001000000010000010000000000000100000000000000001001001001001001011001011101011101011101010101010101010101000111010111010001000101000110010011010001000100010100010001000001100100010000010001000000100100010000000001000100000000010000001001000100000000011001000000000100010000000001000100000000000011010010010010010100000100000101000001000001010000010000010000100100100100000001000001000000010000010000000100000100000000001001000000000000010000000000000100000000000001000000000010010000000000000100000000000001&#34;;
+
+string exam(int _n) {
+    n = 600;
+    for (int i = 0; i &lt; 11; i++) gA(i);
+    for (int i = 1; i &lt; 11; i++) gB(i);
+    int c = 1;
+    while (B[c][0].size() &lt; n) c++;
+
+    vi ret;
+    ret.clear();
+    for (int i = 0; i &lt; B[c].size(); i++) {
+        ret.pb(_query(B[c][i]));
+    }
+    int lst = ret.back();
+    for (int i = 0; i &lt; B[c].size(); i++) {
+        ret[i] = (ret[i] - lst + popcnt(B[c][i])) / 2;
+    }
+
+    string S;
+    vi ans = dB(c, ret);
+    for (int i = 0; i &lt; n; i++)
+        S += &#34;YN&#34;[ans[i]];
+    for (int i = n; i &lt; _n; i++) {
+int x = 0;
+for (int j = 0; j &lt; (int)weight.size(); j++)
+x += weight[j]*(S[i-j-1]==&#39;Y&#39;);
+S += &#34;NY&#34;[x%2];
+}
+        
+
+    return S;
+}
+</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (100/100) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.05s</td>
+										<td class = "text-center">59MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

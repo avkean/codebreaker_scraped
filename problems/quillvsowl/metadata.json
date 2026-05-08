@@ -1,0 +1,85 @@
+{
+  "slug": "quillvsowl",
+  "title": "Quill Vs Owl",
+  "source_text": "Dec Course 2020 BAPS ( jamielim )",
+  "source_contest_link": "dec2020baps",
+  "authors": [
+    "jamielim"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    10,
+    20,
+    70,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 68,
+  "tags": [
+    "Adhoc",
+    "Line Sweep/Sliding Window"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-15,51",
+    "1-30,51",
+    "1-51",
+    "51"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 51 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:06:03Z",
+  "troll_flags": []
+}

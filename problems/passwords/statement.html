@@ -1,0 +1,35 @@
+<h2>Problem Statement</h2>
+<p>A mysterious hacker is trying to hack the <a href="https://dunjudge.me/analysis/problems/2005/">dunjudge.me</a> website! To accomplish that, he has stolen a piece of paper containing the passwords of all <i>n</i> accounts (including administrator's account) on dunjudge.me from the administrator.</p>
+<p>In this parallel dimension, dunjudge passwords only allow lowercase latin letters to be used. Also, two passwords are considered equivalent if at least one of the following is satisfied:</p>
+<ul>
+<li>There is a letter which appears in both passwords.</li>
+<li>There is a third password which is equivalent to both passwords.</li>
+</ul>
+<p>The hacker is trying to log into the administrator's account. He will only succeed if he enters a password which is equivalent to the administrator's password and is also a password used by a dunjudge account, due to some weird security exploit.</p>
+<p>For example, if the piece of paper contains 'a', 'ab', 'b' and 'd', and the administrator's account is 'a', he will gain access if he enters any of the passwords other than 'd' as they are all equivalent.</p>
+<p>However, the hacker is busy as he has three seasons of Gilligan's Island to binge-watch. Thus, he wants to gain access by trying the minimum number of passwords. Help him code a program to find the minimum number of attempts needed!</p>
+<h2>Input</h2>
+<p>The first line of input contains a single integer, <i>n</i>.</p>
+<p>The next <i>n</i> lines of input each contain a string <i>s<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The first and only line of output should contain a single integer, denoting the minimum number of attempts needed to hack into the administrator's account.</p>
+<h2>Limits</h2>
+<p>For all subtasks, 1 ≤ <i>n</i> ≤ 500000 and all passwords are at most 15 characters long. Note that some passwords may be equal.</p>
+<p>Subtask 1 (40%): <i>n</i> ≤ 1000</p>
+<p>Subtask 2 (60%): There are no more constraints.</p>
+<p>Subtask 3 (0%): Sample test cases.</p>
+<h2>Sample Input</h2>
+<pre>
+5
+dunjudge
+judge
+nope
+hack
+hack
+</pre>
+<h2>Sample Output</h2>
+<pre>
+2
+</pre>
+<h2>Notes</h2>
+<p>Please do not actually try to use this method to gain access to people's accounts. It doesn't work.</p>

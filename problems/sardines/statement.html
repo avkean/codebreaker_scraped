@@ -1,0 +1,66 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat is sellfish and <i>mean</i>. Recently, he has been selling canned sardines to cats on the streets. However, his sales hasn't been going so well and he needs your help.</p>
+<p>The sardine supplier has signed a deal with Rar the Cat so that he can only sell the sardines at a non-negative price of exactly <i>K</i>. If he sells 5 cans of sardines in a single transaction, he must only collect $<i>5K</i> from his customers in total for that transaction.</p>
+<p>Well, that doesn't sound that hard right? Just set the sardine at a price of $<i>K</i> and sell to as many cats as possible at this price.</p>
+<p>However, the king of cats has decreed that any sellers are not able to set a price. Instead, consumers are allowed to express how much they are willing to pay for the goods and the seller can only decide whether to sell the good to that consumer or not.</p>
+<p>Being a magical cat, Rar the Cat can predict how much each cat is willing to pay before they reach their store and he has noted down that amount in chronological order based on when these cats are going to pass by their shop. (Yes, he can predict arrival timings too)</p>
+<p>Luckily for Rar the Cat, some cats have expressed their willingness to pay negative amounts of money for the canned sardines, that is they will take the canned sardines if Rar the Cat paid them some money.</p>
+<p>Due to this, Rar the cat has thought of a ingenious plan to group sales to multiple cats into a single transaction, so that the average amount of money he collects from selling each can of sardine is $<i>K</i> in the transaction.</p>
+<p>However, he can only group cats that reach the store in consecutive order (chronological order).</p>
+<p>For example, if Rar the Cat predicts that the amount the cats are willing to pay are: ($) 1 7 5 6 4 -1 and K = 3, he can only group the transactions in this way: 1 7 5 (6 4 -1) and only sell to the cats within the brackets as one transaction. Rar the Cat is not allowed to group in this way: (1 <strike>7</strike> 5) (6 4 -1) and exclude the striked out '7' as 1 and 5 are not consecutive to each other.</p>
+<p>By grouping cats into multiple transactions, Rar the Cat is able to proof to the sardine supplier that he indeed sold the sardines at exactly $<i>K</i>.</p>
+<p>At the end of the day, Rar the Cat wants to know the maximum number of canned sardines he can sell for the day without breaking the regulations.</p>
+<h2>Input</h2>
+<p>You are provided with 2 integers <i>N</i> and <i>K</i> on the first line of input. <i>N</i> denotes the number of cats that will pass by Rar the Cat's store for the day. </p>
+<p><i>N</i> lines will follow with an integer on each line. The <i>i<sup>th</sup></i> line denotes the amount that the <i>i<sup>th</sup></i> cat is willing and will pay. (This amount can be negative) </p>
+<p>The cats are numbered in chronological order of arrival at the store and it can be assumed that no cat will visit the store twice within the same day.</p>
+<h2>Limits</h2>
+<p>The amount of money each cat is willing to pay will fit into a 32-bit signed integer. Do note that the numbers are not unique.</p>
+<p><i>K</i> will also fit into a 32-bit signed integer and will always be non-negative (≥ 0)</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (11 points): 0 &lt; <i>N</i> ≤ 20. Furthermore, it is guaranteed that the amount each cat is willing to pay will be within -1000 and 1000.</p>
+<p>Subtask 2 (17 points): 0 &lt; <i>N</i> ≤ 200</p>
+<p>Subtask 3 (21 points): 0 &lt; <i>N</i> ≤ 2,000</p>
+<p>Subtask 4 (32 points): 0 &lt; <i>N</i> ≤ 200,000, <i>K</i> = 0</p>
+<p>Subtask 5 (19 points): 0 &lt; <i>N</i> ≤ 200,000</p>
+<p>Subtask 6 (0 points): Sample Testcases </p>
+<h2>Implementation</h2>
+<p>This is a batch problem. Your program is supposed to input from stdin and output to stdout.</p>
+<p>Your program is not allowed to create any intermediate files during the computation process.</p>
+<h2>Sample Input 1</h2>
+<pre>
+6 3
+1 7 5 6 4 -1
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+3
+</pre>
+<h2>Sample Input 2</h2>
+<pre>
+15 0
+-1 0 -1 -1 -1 -1 -1 0 0 0 0 0 1 1 2
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+13
+</pre>
+<h2>Explanation for Sample Output 2</h2>
+<p>Rar the Cat can sell the sardines to the cats within the brackets:</p>
+<pre>
+-1 (0) -1 (-1 -1 -1 -1 0 0 0 0 0 1 1 2)
+</pre>
+<h2>Sample Input 3</h2>
+<pre>
+15 0
+10 -1 -1 -1 -1 -1 0 0 5 0 0 0 0 -3 -2
+</pre>
+<h2>Sample Output 3</h2>
+<pre>
+12
+</pre>
+<h2>Explanation for Sample Output 3</h2>
+<p>Rar the Cat can sell the sardines to the cats within the brackets:</p>
+<pre>
+10 (-1 -1 -1 -1 -1 0 0 5 0 0 0 0) -3 -2
+</pre>

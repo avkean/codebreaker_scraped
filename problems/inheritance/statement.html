@@ -1,0 +1,76 @@
+<p>Mr. JOI, the millionare who owns all of the IOI kingdom's railways, has passed away. According to his will, the railways are to be divided among his children.</p>
+<p>There are <strong>N</strong> cities in the IOI kingdom, numbered from 1 to <strong>N</strong>. There are <strong>M</strong> railways connecting the cities, numbered from 1 to <strong>M</strong>. Railway <em>i</em> connects cities <strong>A<sub><em>i</em></sub></strong> and city <strong>B<sub><em>i</em></sub></strong> in both directions, and produces a profit of <strong>C<sub><em>i</em></sub></strong> yen in one year. <strong>C<sub><em>i</em></sub></strong>, ..., <strong>C<sub><em>M</em></sub></strong> are all pairwise distinct because some railways are used more by passengers and railways also have different operating costs. There might be more than one railway connecting two cities.</p>
+<p>Mr. JOI's will gave the following instructions on the distribution of his railway:</p>
+<ul>
+<li>The railways are to be distributed to the K children of Mr. JOI. The children are numbered from 1 to <strong>K</strong> in decreasing order of age.</li>
+<li>Each child can pick any subset of the <strong>M</strong> railways (even an empty subset).</li>
+<li>Child 1 picks the subset of the <strong>M</strong> railways that he or she desires first. The remaining railways are left for Child 2. Child 2 then picks a subset of the railways, and so on. The <strong>K</strong> children pick their railways in this order.</li>
+<li>A child cannot pick a railway already previously chosen by one of his siblings. In other words, if child <em>j</em> has chosen railway <em>i</em>, all children <em>k</em> (<em>k</em> &gt; <em>j</em>) are not allowed to choose railway <em>i</em>.</li>
+<li>A child cannot pick a set of railways that contains a cycle. In other words, if in a subset <em>i<sub>1</sub></em>, <em>i<sub>2</sub></em>, ..., <em>i<sub>m</sub></em> (<em>i<sub>1</sub></em>, <em>i<sub>2</sub></em>, ..., <em>i<sub>m</sub></em> are distinct) of <em>m</em> railways there exists a way to leave from one city and return to it, using only the railways in the subset each at most once, then no child is allowed to choose that subset of railways.</li>
+<li>The rest of the remaining railways are to be donated to the IOI kingdom.</li>
+</ul>
+<p>Every child is greedy just like their father and will pick railways such that the total annual profit of his or her inheritance is as large as possible. The total annual profit of a set of railways is the sum of the annual profit for each railway in the set. For each child, the choice of railways that maximizes his or her total annual profit is unique. For each railway, determine who it is distributed to.</p>
+<p>Given information about the IOI kingdom's railways and the number of children Mr. JOI had, write a program to find the eventual ownership of each railway.</p>
+
+<p>Read from standard input.</p>
+<ul>
+<li>On line 1, there are three space-separated integers <strong>N</strong>, <strong>M</strong>, <strong>K</strong>. These represent the number <strong>N</strong> of cities and the number <strong>M</strong> of railways in the IOI kingdom, and the number of children <strong>K</strong> of Mr. JOI.</li>
+<li>On the <em>i</em><sup>th</sup> line of the following <strong>M</strong> lines, there are three space-separated integers <strong>A<sub><em>i</em></sub></strong>, <strong>B<sub><em>i</em></sub></strong>, <strong>C<sub><em>i</em></sub></strong>. This means that railway <em>i</em> connects cities <strong>A<sub><em>i</em></sub></strong> and <strong>B<sub><em>i</em></sub></strong> and produces a profit of <strong>C<sub><em>i</em></sub></strong> yen in one year.</li>
+</ul>
+
+<p>Print to standard output.</p>
+<ul>
+<li>There will be <strong>M</strong> lines of output. On the <em>i</em><sup>th</sup> line, print the number of the child to whom railway <em>i</em> was given. Print 0 if it was donated to the IOI kingdom.</li>
+</ul>
+
+<p>All input data satisfies following constraints:</p>
+<ul>
+<li>2 ≤ <strong>N</strong> ≤ 1 000.</li>
+<li>1 ≤ <strong>M</strong> ≤ 300 000.</li>
+<li>1 ≤ <strong>K</strong> ≤ 10 000.</li>
+<li>1 ≤ <strong>A<sub><em>i</em></sub></strong> ≤ <strong>N</strong>, 1 ≤ <strong>B<sub><em>i</em></sub></strong> ≤ <strong>N</strong> (1 ≤ <em>i</em> ≤ <strong>M</strong>).</li>
+<li><strong>A<sub><em>i</em></sub></strong> ≠ <strong>B<sub><em>i</em></sub></strong> (1 ≤ <em>i</em> ≤ <strong>M</strong>).</li>
+<li>1 ≤ <strong>C<sub><em>i</em></sub></strong> ≤ 1 000 000 000 (1 ≤ <em>i</em> ≤ <strong>M</strong>).</li>
+<li><strong>C<sub><em>i</em></sub></strong> ≠ <strong>C<sub><em>j</em></sub></strong> (1 ≤ <em>i</em> &lt; <em>j</em> ≤ <strong>M</strong>).</li>
+</ul>
+
+<p>Subtask 1 (15 points): <strong>K</strong> ≤ 10.</p>
+<p>Subtask 2 (85 points): No additional constraints.</p>
+
+<pre><code>3 5 2
+1 2 3
+1 2 1
+2 3 4
+2 3 6
+1 3 2
+</code></pre>
+
+<pre><code>1
+0
+2
+1
+2
+</code></pre>
+
+<p>Child 1 chooses railways 1, 4 from railways 1, 2, 3, 4, 5, obtaining a total annual profit of 3 + 6 = 9 yen. This is the maximum.</p>
+<p>Child 2 chooses railways 3, 5 from railways 2, 3, 5, obtaining a total annual profit of 4 + 2 = 6 yen. This is the maximum.</p>
+<p>The remaining railway 2 is donated to the IOI kingdom.</p>
+
+<pre><code>3 6 5
+1 2 1
+1 2 2
+2 3 3
+2 3 4
+3 1 5
+3 1 6
+</code></pre>
+
+<pre><code>4
+3
+2
+1
+2
+1
+</code></pre>
+
+<p>The number of railways inherited by each child can differ. There can also exist a child that does not inherit any railways.</p>

@@ -1,0 +1,96 @@
+<h2>Problem Description</h2>
+<p>Rar the cat is actually a programmer. So he has a programming problem for you guys to solve: Max Sum. However, he finds this too easy and classic to be used as a selection test problem, especially for RI programmers! They need some challenge, don't they? Therefore, he has made a variant of max sum, known as the Rar Sum.</p>
+<p>Rar Sum is extremely similar to Max Sum. You are provided with a list of <i>N</i> integers, whereby you have to find out the largest contiguous sub-array with the largest sum. However, the challenge Rar has added is that the sub-array length must be a multiple of <i>K</i> and also must have at least <i>L</i> elements.</p>
+<h2>Input</h2>
+<p>You are to input from standard input.</p>
+<p>The first line consists of 3 integers, in the following order <i>N</i>, <i>K</i>, <i>L</i></p>
+<p>The second line consists of <i>N</i> space separated integers, the list of <i>N</i> integers in which you have to find the Rar Sum from.</p>
+<h2>Output</h2>
+<p>You are to output to standard output.</p>
+<p>Output a single integer, the sum value of the largest contiguous sub-array with the largest sum that has at least <i>L</i> elements and its length is a multiple of <i>K</i>.</p>
+<p>Do note that the sub-array can be of length 0 if <i>L</i> is 0.</p>
+<h2>Limits</h2>
+<p>All the numbers in the provided list of <i>N</i> integers will be in the range of -1000 to 1000 unless otherwise stated in the subtasks (Eg. Subtask 1, 2)</p>
+<p>The lowest multiple of <i>K</i>, that is larger than <i>L</i> is guaranteed to be not larger than <i>N</i>.</p>
+<p>Subtask 1 (2%): <i>N</i> ≤ 100, <i>K</i> = 1, <i>L</i> = 0. All numbers in the list of <i>N</i> integers are guaranteed to be positive. <i>(There are basically no restrictions on sub-array length)</i></p>
+<p>Subtask 2 (3%): <i>N</i> ≤ 100, <i>K</i> ≤ <i>N</i>, <i>L</i> = 0. All numbers in the list of <i>N</i> integers are guaranteed to be positive.</p>
+<p>Subtask 3 (6%): <i>N</i> ≤ 1000, <i>K</i> = 1, <i>L</i> = 0. <i>(There are basically no restrictions on sub-array length)</i></p>
+<p>Subtask 4 (12%): <i>N</i> ≤ 1000000, <i>K</i> = 1, <i>L</i> = 0. <i>(There are basically no restrictions on sub-array length)</i></p>
+<p>Subtask 5 (9%): <i>N</i> ≤ 1000, <i>K</i> ≤ <i>N</i>, <i>L</i> = 0.</p>
+<p>Subtask 6 (13%): <i>N</i> ≤ 1000000, <i>K</i> ≤ <i>N</i>, <i>L</i> = 0.</p>
+<p>Subtask 7 (9%): <i>N</i> ≤ 1000, <i>K</i> = 1, <i>L</i> ≤ <i>N</i>.</p>
+<p>Subtask 8 (13%): <i>N</i> ≤ 1000000, <i>K</i> = 1, <i>L</i> ≤ <i>N</i>.</p>
+<p>Subtask 9 (12%): <i>N</i> ≤ 1000, <i>K</i> ≤ <i>N</i>, <i>L</i> ≤ <i>N</i>.</p>
+<p>Subtask 10 (21%): <i>N</i> ≤ 1000000, <i>K</i> ≤ <i>N</i>, <i>L</i> ≤ <i>N</i>.</p>
+<p>Subtask 11 (0%): As per sample testcases.</p>
+<h2>Sample Testcase 1</h2>
+<p>Input:
+</p><pre>
+10 1 0
+1 2 3 4 5 6 7 8 9 10
+</pre>
+<p>Output:
+</p><pre>
+55
+</pre>
+<p>The Rar Sum for this case is the summation of all the integers in the provided array.</p>
+<h2>Sample Testcase 2</h2>
+<b>This testcase adheres to the limits of subtask 2, 5, 6, 9, 10 only.</b>
+<p>Input:
+</p><pre>
+10 4 0
+1 2 3 4 5 6 7 8 9 10
+</pre>
+<p>Output:
+</p><pre>
+52
+</pre>
+<p>The Rar Sum for this case is the summation of all the integers except the first two, since the length of the subarray must be a multiple of 4.</p>
+<h2>Sample Testcase 3</h2>
+<b>This testcase adheres to the limits of subtask 3 to 10 only.</b>
+<p>Input:
+</p><pre>
+10 1 0
+7 -12 8 -9 -3 20 -1 -2 9 3
+</pre>
+<p>Output:
+</p><pre>
+29
+</pre>
+<p>The subarray for this case is [20 -1 -2 9 3].</p>
+<h2>Sample Testcase 4</h2>
+<b>This testcase adheres to the limits of subtask 5, 6, 9, 10 only.</b>
+<p>Input:
+</p><pre>
+10 3 0
+7 -12 8 -9 -3 20 -1 -2 9 3
+</pre>
+<p>Output:
+</p><pre>
+26
+</pre>
+<p>The subarray for this case is [-3 20 -1 -2 9 3].</p>
+<h2>Sample Testcase 5</h2>
+<b>This testcase adheres to the limits of subtask 7 to 10 only.</b>
+<p>Input:
+</p><pre>
+10 1 5
+-1 -2 -3 -4 5 -6 -7 8 -9 -10
+</pre>
+<p>Output:
+</p><pre>
+-4
+</pre>
+<p>The subarray for this case is [-4 5 -6 -7 8] since the subarray's length must be at least 5.</p>
+<h2>Sample Testcase 6</h2>
+<b>This testcase adheres to the limits of subtask 9, 10 only.</b>
+<p>Input:
+</p><pre>
+10 4 5
+-1 -2 -3 -4 -5 -6 -7 -8 -9 -10
+</pre>
+<p>Output:
+</p><pre>
+-36
+</pre>
+<p>The subarray for this case is [-1 -2 -3 -4 -5 -6 -7 -8] since the subarray's length must be at least 5 and also be a multiple of 4.</p>

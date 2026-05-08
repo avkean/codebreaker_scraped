@@ -1,0 +1,87 @@
+<!-- Title: Self Permutation -->
+
+<p>
+  There exists a sequence A of size N whose each element is an integer from 1 to N.
+  There is no integer that appears more than once in the sequence A.
+</p><p>
+  Pak Dengklek wants to play with this sequence.
+  He can perform deletion operation by doing the following:
+</p>
+<ol>
+<li>Choose two adjacent integers in sequence A.</li>
+<li>From both of the chosen integers, delete the larger integer.</li>
+</ol>
+<p>
+  For example, if the sequence is [2, 5, 1, 3, 4], and Pak Dengklek chooses 1 and 3 which are adjacent in that sequence, then Pak Dengklek can delete 3 and the sequence turns into [2, 5, 1, 4].
+</p><p>
+  Pak Dengklek can perform deletion operations any number of times (possibly none) as long as the sequence has at least two integers.
+  Pak Dengklek wonders how many different final sequences he can obtain after performing the deletion operations.
+  Since the number of different final sequences can be very large, calculate the value modulo 1000000007.
+</p>
+
+<ul>
+<li>1 ≤ N ≤ 300000</li>
+<li>1 ≤ A<sub>i</sub> ≤ N</li>
+<li>There is no integer that appears more than once in A.</li>
+</ul>
+
+<ol>
+<li>(8 points) Contains only the following test case: <br/>
+    N = 6, A = [2, 5, 1, 3, 4, 6].</li>
+<li>(20 points) N ≤ 200</li>
+<li>(13 points) N ≤ 2000, A<sub>i</sub> = i</li>
+<li>(9 points) A<sub>i</sub> = i</li>
+<li>(23 points) N ≤ 2000</li>
+<li>(27 points) No additional constraints.</li>
+</ol>
+
+<p>
+  The input is given with the following format:
+</p>
+<pre>
+N
+A<sub>1</sub> A<sub>2</sub> … A<sub>N</sub>
+</pre>
+
+<p>
+  An integer representing the number of different sequences that can be obtained modulo 1\;000\;000\;007.
+</p>
+
+<pre>
+3
+2 3 1
+</pre>
+
+<pre>
+3
+</pre>
+
+<p>
+  The following are possible deletion operations that can be performed on the sequence:
+</p>
+<ul>
+<li>[2, 3, 1] without any deletion.</li>
+<li>[2, 3, 1] → [2, 1] by choosing 2 and 3. Choosing 3 and 1 will also result in the same sequence.</li>
+<li>[2, 3, 1] → [2, 1] → [1]</li>
+</ul>
+
+<pre>
+4
+2 1 4 3
+</pre>
+
+<pre>
+6
+</pre>
+
+<p>
+  The following are possible deletion operations that can be performed on the sequence:
+</p>
+<ul>
+<li>[2, 1, 4, 3]</li>
+<li>[2, 1, 4, 3] → [1, 4, 3]</li>
+<li>[2, 1, 4, 3] → [1, 4, 3] → [1, 3]</li>
+<li>[2, 1, 4, 3] → [1, 4, 3] → [1, 3] → [1]</li>
+<li>[2, 1, 4, 3] → [2, 1, 3]</li>
+<li>[2, 1, 4, 3] → [2, 1, 3] → [2, 1]</li>
+</ul>

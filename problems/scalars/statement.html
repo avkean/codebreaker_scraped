@@ -1,0 +1,23 @@
+<h2>Problem Description</h2>
+<p>You are given two vectors v1=(x<sub>1</sub>,x<sub>2</sub>,...,x<sub>n</sub>) and v2=(y<sub>1</sub>,y<sub>2</sub>,...,y<sub>n</sub>). The scalar product of these vectors is a single number, calculated as x<sub>1</sub>y<sub>1</sub>+x<sub>2</sub>y<sub>2</sub>+...+x<sub>n</sub>y<sub>n</sub>.</p>
+<p>Suppose you are allowed to permute the coordinates of each vector as you wish. Choose two permutations such that the scalar product of your two new vectors is the smallest possible, and output that minimum scalar product.</p>
+<h2>Input</h2>
+<p>For each test case, the first line contains integer number <i>n</i>. The next two lines contain <i>n</i> integers each, giving the coordinates of v1 and v2 respectively.</p>
+<h2>Output</h2>
+<p>For each test case, output a single number Y, which is the minimum scalar product of all permutations of the two given vectors.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (50%): 1 &lt;= <i>n</i> &amp;lt= 8 and -1000 &amp;lt= x<sub>i</sub>, y<sub>i</sub> &amp;lt= 1000</p>
+<p>Subtask 2 (50%): 1 &lt;= <i>n</i> &amp;lt= 800 and -100000 &amp;lt= x<sub>i</sub>, y<sub>i</sub> &amp;lt= 100000</p>
+<p>Subtask 3 (0%): Sample Testcases</p>
+<h2>Acknowledgements</h2>
+<p>This question is not original, it is from Raffles Algo Express Day 6 (Class A) - Contest 1</p>
+<h2>Sample Input</h2>
+<pre>
+3
+1 3 -5
+-2 4 1
+</pre>
+<h2>Sample Output</h2>
+<pre>-25</pre>
+<h2>Explanation of Sample Output</h2>
+<pre> (-5 * 4) + (-2 * 3) + (1 * 1) = (-20) + (-6) + 1 = -25 </pre>

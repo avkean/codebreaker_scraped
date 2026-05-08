@@ -1,0 +1,32 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat is solving a weird puzzle. He has a grid of <i>N</i> by <i>M</i> squares, each square (i, j) containing an integer <i>A<sub>i,j</sub></i>.</p>
+<p>He starts off on the square on the top-left hand corner, and needs to get to the square at the bottom-right corner, by only moving either down or right at each step. He sums up the integers on all the squares he has been on, and that is deemed as the "score" of that path.</p>
+<p>He traverses through all possible paths (there are <sup>N+M-2</sup>C<sub>N-1</sub> of them), and records all of the scores onto a piece of paper. He wants to find out what is the <i>K</i>th largest number on the piece of paper.</p>
+<h2>Input</h2>
+<p>The first line of input contains three integers, <i>N</i>, <i>M</i> and <i>K</i>.</p>
+<p>The next <i>N</i> lines of input contain <i>M</i> integers each, describing the grid.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the <i>K</i>th largest value of a path.</p>
+<h2>Limits</h2>
+<p>1 ≤ K ≤ <sup>N+M-2</sup>C<sub>N-1</sub>, 0 ≤ A<sub>i,j</sub> ≤ 10<sup>9</sup>.</p>
+<p>Subtask 1 (15%): 1 ≤ N, M ≤ 10, 1 ≤ K ≤ 1000.</p>
+<p>Subtask 2 (24%): 1 ≤ N, M ≤ 200, K = 1.</p>
+<p>Subtask 3 (23%): 1 ≤ N, M ≤ 200, 1 ≤ K ≤ 2.</p>
+<p>Subtask 4 (27%): 1 ≤ N, M, K ≤ 200.</p>
+<p>Subtask 5 (11%): 1 ≤ N, M ≤ 500. 1 ≤ K ≤ 1000.</p>
+<p>Subtask 6 (0%): Sample Testcases</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>2 2 2
+1 2
+3 4</pre>
+
+<pre>7</pre>
+<h2>Sample Testcase 2</h2>
+
+<pre>3 5 10
+3 4 1 5 1
+2 3 0 1 3
+3 4 1 1 9</pre>
+
+<pre>21</pre>

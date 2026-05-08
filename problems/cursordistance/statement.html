@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+There is a string \(s\) of lowercase English letters. A cursor is positioned on one of the characters.
+The cursor can be moved with the following operation: choose a letter \(c\) and a direction (left or right).
+The cursor is then moved to the closest occurence of \(c\) in the chosen direction. If there is no letter \(c\) in that direction, the cursor stays in place.
+For example, if \(s = \) <b>abaab</b> with the cursor on the second character (<b>a[b]aab</b>), then:
+</p><ul>
+<li>moving to the closest letter <b>a</b> to the left places the cursor on the first character (<b>[a]baab</b>);</li>
+<li>moving to the closest letter <b>a</b> to the right places the cursor the third character (<b>ab[a]ab</b>);</li>
+<li>moving to the closest letter <b>b</b> to the right places the cursor on the fifth character (<b>abaa[b]</b>);</li>
+<li>any other operation leaves the cursor in place.</li>
+</ul>
+Let \(\mathrm{dist}(i, j)\) be the smallest number of operations needed to move the cursor from the \(i^{th}\) character to the \(j^{th}\) character. Compute \(\displaystyle \sum_{i = 1}^{n}{\sum_{j = 1}^{n}{\mathrm{dist}(i, j)}}\).
+
+        
+<p>
+The only line contains a non-empty string \(s\) of \(n \leq 10^5\) lowercase English letters.
+        </p>
+
+<p>
+Print a single integer \(\displaystyle \sum_{i = 1}^{n}{\sum_{j = 1}^{n}{\mathrm{dist}(i, j)}}\).
+        </p>
+
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>6</td>
+<td>\(n \leq 200\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>12</td>
+<td>\(n \leq 2000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>14</td>
+<td>\(s\) contains only letters <b>a</b> and <b>b</b>.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>18</td>
+<td>\(s\) contains only letters <b>a</b> to <b>e</b>.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>50</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>abcde</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>20</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<p>
+\(\mathrm{dist}(i, j) = 0\) for any pair \(i = j\), and \(1\) for all other pairs.
+</p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>abacaba</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>58</code>
+</td>
+</tr>
+</table>
+<br/>

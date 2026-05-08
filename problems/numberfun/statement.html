@@ -1,0 +1,30 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is having fun with numbers! He starts off with an original number <i>X</i>, and can choose between the following operations:
+	</p><ol>
+<li>If <i>X</i> is a multiple of 2, divide <i>X</i> by 2.</li>
+<li>If <i>X</i> is a multiple of 3, divide it by 3.</li>
+<li>Subtract 1 from <i>X</i>.</li>
+</ol>
+<p>
+	Gug repeats this until he is happy, which is when <i>X</i> becomes 0. Given a list of <i>N</i> integers that Gug starts with, determine for each integer <i>A<sub>i</sub></i>, the minimum operations it takes for Gug to be happy.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain a single integer, <i>N</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>A<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain <i>N</i> lines with one integer each, with the integer on the <i>i</i>th line representing the number of operations it takes for Gug to be happy if he starts with <i>X</i> = <i>A<sub>i</sub></i>.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (30%): N = 1, 0 ≤ A<sub>i</sub> ≤ 1000000..</p>
+<p>Subtask 2 (31%): 1 ≤ N ≤ 10<sup>5</sup>, 0 ≤ A<sub>i</sub> ≤ 1000000.</p>
+<p>Subtask 3 (39%): 1 ≤ N ≤ 10<sup>5</sup>, 0 ≤ A<sub>i</sub> ≤ 30000000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>5
+1 5 3 10 9</pre>
+<h2>Sample Output 1</h2>
+<pre>1
+4
+2
+4
+3</pre>

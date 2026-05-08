@@ -1,0 +1,34 @@
+<h2>Problem Description</h2>
+<p>
+	Guan is trying to pursue a degree in English Literature. Since Guan is horrible at ELit, he is trying to write a letter of appeal to the University in order to apply for the degree. Guan, being horribly uncreative, only has <i>N</i> words in his appeal letter and all these <i>N</i> words are made of small letters that are less than 10 characters long, seperated by only spaces and without punctuation.
+</p>
+<p>
+	However, Guan knows something most people don't about the system. He knows that the machine that takes in the letters of appeal and rates them by a "reliability" rating. This reliability rating is the number of "reliable" word pairs there are in the letter.
+</p>
+<p>
+	A pair of words i and j are reliable if and only if word i is lexicographically smaller than word j and i &lt; j. For example, ("apple", "bear") is reliable, ("aeroplane", "apple") is reliable and ("bear, banana") is not.
+</p>
+<p>
+	Guan writes out a letter and prepares it to submit it to the University. Help Guan calculate its "reliability" rating.
+</p>
+<h2>Subtasks</h2>
+Subtask 1 (14%): 1 ≤ N ≤ 100. The words will not be more than 5 letters long.<br/>
+Subtask 2 (25%): 1 ≤ N ≤ 100.<br/>
+Subtask 3 (28%): 1 ≤ N ≤ 1000.<br/>
+Subtask 4 (33%): 1 ≤ N ≤ 100000.
+
+<h2>Input</h2>
+The first line of input will contain one integer, <i>N</i>.<br/>
+The next line of input will contain <i>N</i> words, as mentioned above.
+<h2>Output</h2>
+The output should consist of one line, stating the reliability rating of the letter.
+
+<h2>Sample Input</h2>
+<pre>5
+i really love apple pies</pre>
+<h2>Sample Output</h2>
+<pre>5</pre>
+<h2>Explanation</h2>
+<p>
+	(i, really), (i, love), (i, pies), (love, pies), (apple, pies) are "reliable" word pairs.
+</p>

@@ -1,0 +1,64 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat has diversified his operations of being selfish. I mean, selling fish. He has now decided to sell fish online, to other felines.</p>
+<p>As usual, being an online retailer, Rar has to mail his products to his consumers via post. This requires him to pay a certain amount of postage fees by placing stamps on them.</p>
+<p>Rar has calculated that he needs to pay <i>P</i> cents to mail his products to a certain customer and there are <i>S</i> different types of stamps that he can purchase.</p>
+<p>For convenience, we will call the minimum number of stamps required to pay exactly <i>P</i> cents as <i>A</i>. Given the list of all the denominations of stamps that Rar can purchase, he wants to know the value of <i>A</i>. Furthermore, he wants to know how many ways there are to pay exactly <i>P</i> cents in stamps using not more than <i>A</i> stamps.</p>
+<p>For clarity, the order of using the stamps does not matter, only the composition does. For example: using 2 5cent stamps and 1 1cent stamp can be pasted as 5 + 1 + 5 or 5 + 5 + 1 or 1 + 5 + 5. However, they all have the same composition and thus is considered as a single way.</p>
+<h2>Input</h2>
+<p>The first line of input will contain 2 integers, <i>P</i> followed by <i>S</i>.</p>
+<p>Subsequent <i>S</i> lines will contain 1 integer each, the denominations of the <i>S</i> stamps. Do note that they are not provided in any sorted order and are unique.</p>
+<h2>Output</h2>
+<p>The first line of output will be the value of <i>A</i>.</p>
+<p>The second line of output should be the number of possible ways to pay exactly <i>P</i> cents using only <i>A</i> stamps.</p>
+<p>If there are no possible way to pay exactly <i>P</i> cents using the stamp denominations provided, please output -1 on the first line and do not print the second line.</p>
+<p>The number of ways to pay exactly <i>P</i> cents using <i>A</i> stamps will fit into a 32-bit signed integer.</p>
+<h2>Limits</h2>
+<p>For all testcases, the denominations of the stamps will be less than or equal to <i>P</i></p>
+<h2>Subtasks</h2>
+<p>Subtask 1: Sample Testcases</p>
+<p>Subtask 2 (21%): 0 &lt; <i>P</i> ≤ 10,000 and <i>S</i> = 1. Furthermore, <i>P</i> is guaranteed to be a multiple of the only stamp denomination.</p>
+<p>Subtask 3 (33%): 0 &lt; <i>P</i> ≤ 10,000 and 0 &lt; <i>S</i> ≤ 100. Furthermore, the number of ways is guaranteed to be 0 or 1.</p>
+<p>Subtask 4 (46%): 0 &lt; <i>P</i> ≤ 10,000 and 0 &lt; <i>S</i> ≤ 100</p>
+<h2>Sample Input 1</h2>
+<pre>
+50 1
+10
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+5
+1
+</pre>
+<h2>Sample Input 2</h2>
+<pre>
+60 3
+2
+20
+50
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+3
+1
+</pre>
+<h2>Sample Input 3</h2>
+<pre>
+60 3
+5
+20
+50
+</pre>
+<h2>Sample Output 3</h2>
+<pre>
+3
+2
+</pre>
+<h2>Sample Input 4</h2>
+<pre>
+50 1
+20
+</pre>
+<h2>Sample Output 4</h2>
+<pre>
+-1
+</pre>

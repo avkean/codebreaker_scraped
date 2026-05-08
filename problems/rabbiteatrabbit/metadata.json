@@ -1,0 +1,88 @@
+{
+  "slug": "rabbiteatrabbit",
+  "title": "rabbiteatrabbit",
+  "source_text": "Dec Trg 2019 (Elementary)  ( jamielim )",
+  "source_contest_link": null,
+  "authors": [
+    "jamielim"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    6,
+    50,
+    20,
+    24,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/19VFdmCY2ou8XHTuXaLiQrMxyLY2HqGB-dQOMCVWnRlo/edit#slide=id.p"
+  ],
+  "no_acs": 169,
+  "tags": [
+    "Dynamic Programming"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-5,28-29",
+    "30-46,59,47,58",
+    "6-12,28-29,59,47-52",
+    "1-59",
+    "59"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 59 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:05:56Z",
+  "troll_flags": []
+}

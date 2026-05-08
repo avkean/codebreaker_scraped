@@ -1,0 +1,59 @@
+<h2>Problem Description</h2>
+<p>
+	The Annual Mega Super Awesome Grand Party is being held in Legumeland again. Legumeland is made of <i>N</i> cities spread out all across Legumeland, each numbered from 0 to <i>N</i>-1. Each city in Legumeland has a population of <i>P<sub>i</sub></i>. For the Annual Mega Super Awesome Grand Party, everyone in Legumeland has to travel to city 0 for the party. As a result, airlines have started organising a total of <i>E</i> flights that travel from one city <i>A<sub>i</sub></i> to another, <i>B<sub>i</sub></i>, (one-way) and cost a certain amount of money <i>C<sub>i</sub></i>. For purposes of saving cost, every person in Legumeland will pick the route of least cost to travel to city 0 for the Annual Mega Super Awesome Grand Party.
+</p>
+<p>
+	Peanut Airlines, keen to bring in profits, has planned a flight from city <i>X</i> to city <i>Y</i>. However, Peanut is unsure as to how much to price the airfare to maximise his revenue, his revenue being = cost of flight * number of people who travel on it. Help Peanut determine what is the maximum amount of revenue he can earn. To clarify, if a person has to choose between two routes of the same cost, one passing through Peanut Airlines' flight and one not, he will choose the one with Peanut Airlines due to its superior service. It is guaranteed that it is possible to visit city 0 from any city with usual flights only.
+</p>
+<h2>Input</h2>
+<p>
+	The first line of input will contain two integers, <i>N</i> and <i>E</i>.<br/>
+	The second line of input will contain <i>N</i> integers, with the <i>i</i>th integer representing <i>P<sub>i</sub></i>.<br/>
+	The third line of input will contain two integers, <i>X</i> and <i>Y</i>.<br/>
+	The next <i>E</i> lines of input will contain three integers each, with the <i>i</i>th line containing <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i>, <i>C<sub>i</sub></i>.
+</p>
+<h2>Output</h2>
+<p>
+	The output should contain one line with one integer, the maximum amount of revenue Peanut can earn.
+</p>
+<h2>Limits</h2>
+All airfare will be under $10 000.<br/>
+All cities will have population under 1 000 000.<br/>
+Subtask 1 (13%): 1 ≤ N, E ≤ 100. All airfare &lt;= $10.<br/>
+Subtask 2 (21%): 1 ≤ N, E ≤ 1 000.<br/>
+Subtask 3 (25%): 1 ≤ N, E ≤ 100 000. If there is a direct or indirect route from city X to city Y, there will not be a direct or indirect route from city Y to city X.<br/>
+Subtask 4 (41%): 1 ≤ N ≤ 100 000. 1 ≤ E ≤ 500 000.<br/>
+Subtask 5 (0%): Sample testcases.
+
+<h2>Sample Input 1</h2>
+<pre>4 3
+3 2 2 1
+1 3
+1 2 3
+2 3 5
+3 0 1</pre>
+<h2>Sample Output 1</h2>
+<pre>16</pre>
+<h2>Sample Input 2</h2>
+<pre>4 4
+3 2 1 7
+2 1
+0 2 7
+2 3 4
+3 1 5
+1 0 5</pre>
+<h2>Sample Output 2</h2>
+<pre>9</pre>
+<h2>Sample Input 3</h2>
+<pre>6 7
+3 2 6 5 1 3
+4 1
+5 4 4
+5 3 7
+4 3 8
+3 1 2
+4 2 3
+2 1 3
+1 0 6</pre>
+<h2>Sample Output 3</h2>
+<pre>20</pre>

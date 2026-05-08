@@ -1,0 +1,6 @@
+n=int(input())
+d=sorted(int(e) for e in input().split())
+ni=sorted((int(e) for e in input().split()),reverse=True)
+x=int(input())
+s=sum(max(d[i]+ni[i]-x,0) for i in range(n))
+print(s*100)

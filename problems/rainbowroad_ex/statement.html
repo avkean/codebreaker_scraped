@@ -1,0 +1,56 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+
+  //we want to use $x$ when using latex
+  window.MathJax.Extension.tex2jax["config"]["inlineMath"]=[["\\(","\\)"],["$","$"]];
+</script>
+<h2 id="description">Description</h2>
+<p>Whiterabbit like rainbows, and thus wants to travel on a rainbow journey across Bunnyland. In
+Bunnyland, there are $N$ cities connected by $N − 1$ roads. The roads are constructed in such a way that
+there is $1$ unique way to get from any city to any other city using only the roads. The $i^{th}$ road connects cities $A_i$ and $B_i$, but since Whiterabbit only cares about the $7$ colours in the rainbow, he interprets the
+$i^\text{th}$ road as having a colour $C_i$ that is between $1$ and $7$ inclusive.</p>
+<p>Whiterabbit will pick some starting city $S$ and some ending city $E$. He will then travel from $S$ to $E$
+using only the roads along the unique path between those $2$ cities. The quality of the journey is the number of distinct colors of the roads he travels along.</p>
+<p>For all qualities from $1$ to $7$, help Whiterabbit determine the number of different journeys he can take in Bunnyland with that quality. $2$ journeys are considered distinct if their start cities differ or their end cities differ.</p>
+<h2 id="input">Input</h2>
+<p>The first line contains one integer $N$.</p>
+<p>Then, $N-1$ lines follow, each representing a road. The $i^\text{th}$ line contains $3$ integers $A_i$, $B_i$ and $C_i$.</p>
+<h2 id="output">Output</h2>
+<p>Print $7$ integers, the $i^\text{th}$ integer is the number of journeys with quality $i$.</p>
+<h2 id="constraints">Constraints</h2>
+<ul>
+<li>$1 \leq N \leq 10^5$</li>
+<li>$1 \leq A_i,B_i \leq N$</li>
+<li>$1 \leq C_i \leq 7$</li>
+</ul>
+<h2 id="sample-input-1">Sample Input 1</h2>
+<pre><code><span class="hljs-number">9</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">2</span> <span class="hljs-number">1</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">3</span> <span class="hljs-number">2</span>
+<span class="hljs-symbol">3 </span><span class="hljs-number">4</span> <span class="hljs-number">3</span>
+<span class="hljs-symbol">4 </span><span class="hljs-number">5</span> <span class="hljs-number">4</span>
+<span class="hljs-symbol">5 </span><span class="hljs-number">6</span> <span class="hljs-number">5</span>
+<span class="hljs-symbol">6 </span><span class="hljs-number">7</span> <span class="hljs-number">6</span>
+<span class="hljs-symbol">7 </span><span class="hljs-number">8</span> <span class="hljs-number">7</span>
+<span class="hljs-symbol">7 </span><span class="hljs-number">9</span> <span class="hljs-number">7</span>
+</code></pre><h2 id="sample-output-1">Sample Output 1</h2>
+<pre><code><span class="hljs-symbol">18 </span><span class="hljs-number">14</span> <span class="hljs-number">12</span> <span class="hljs-number">10</span> <span class="hljs-number">8</span> <span class="hljs-number">6</span> <span class="hljs-number">4</span>
+</code></pre><h2 id="sample-input-2">Sample Input 2</h2>
+<pre><code><span class="hljs-number">12</span>
+<span class="hljs-symbol">1 </span><span class="hljs-number">2</span> <span class="hljs-number">3</span>
+<span class="hljs-symbol">2 </span><span class="hljs-number">3</span> <span class="hljs-number">6</span>
+<span class="hljs-symbol">3 </span><span class="hljs-number">4</span> <span class="hljs-number">7</span>
+<span class="hljs-symbol">4 </span><span class="hljs-number">5</span> <span class="hljs-number">1</span>
+<span class="hljs-symbol">5 </span><span class="hljs-number">6</span> <span class="hljs-number">2</span>
+<span class="hljs-symbol">6 </span><span class="hljs-number">7</span> <span class="hljs-number">1</span>
+<span class="hljs-symbol">7 </span><span class="hljs-number">8</span> <span class="hljs-number">2</span>
+<span class="hljs-symbol">8 </span><span class="hljs-number">9</span> <span class="hljs-number">4</span>
+<span class="hljs-symbol">9 </span><span class="hljs-number">10</span> <span class="hljs-number">5</span>
+<span class="hljs-symbol">10 </span><span class="hljs-number">11</span> <span class="hljs-number">3</span>
+<span class="hljs-symbol">11 </span><span class="hljs-number">12</span> <span class="hljs-number">6</span>
+</code></pre><h2 id="sample-output-2">Sample Output 2</h2>
+<pre><code><span class="hljs-symbol">22 </span><span class="hljs-number">26</span> <span class="hljs-number">22</span> <span class="hljs-number">20</span> <span class="hljs-number">18</span> <span class="hljs-number">12</span> <span class="hljs-number">12</span>
+</code></pre><h2 id="sample-input-3">Sample Input 3</h2>
+<pre><code><span class="hljs-number">1</span>
+</code></pre><h2 id="sample-output-3">Sample Output 3</h2>
+<pre><code><span class="hljs-symbol">0 </span><span class="hljs-number">0</span> <span class="hljs-number">0</span> <span class="hljs-number">0</span> <span class="hljs-number">0</span> <span class="hljs-number">0</span> <span class="hljs-number">0</span>
+</code></pre>

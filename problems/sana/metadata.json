@@ -1,0 +1,93 @@
+{
+  "slug": "sana",
+  "title": "Sana Minatozaki",
+  "source_text": "Dec Course 2024 Advanced Final Contest ( zaneyu )",
+  "source_contest_link": "dec2024afin",
+  "authors": [
+    "zaneyu"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    8,
+    16,
+    19,
+    19,
+    18,
+    20,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 50,
+  "tags": [
+    "Adhoc",
+    "Constructive Algorithms",
+    "Graph Theory",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "2,4-18",
+    "1-40",
+    "2-4,6-10,13,15-16,18,20,22,32,34,41-53",
+    "2,4-9,11-12,14-15,17-18,21,54-69",
+    "1-2,4-5,8,10-11,15-16,21-27,30,33,35-38,40-49,54-62,70-91",
+    "1-115",
+    "1-3"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 115 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:09:12Z",
+  "troll_flags": []
+}

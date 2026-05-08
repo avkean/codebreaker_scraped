@@ -1,0 +1,90 @@
+{
+  "slug": "warp2",
+  "title": "warp2",
+  "source_text": "HCI November Final Contest 2024 ( TheRaptor )",
+  "source_contest_link": "hcinovfinal2024",
+  "authors": [
+    "TheRaptor"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    3,
+    14,
+    14,
+    25,
+    44,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1V90_KQv3fpVKgeqoSaZ51DEH4afResFqDf6XGuUQbPs/edit#slide=id.p"
+  ],
+  "no_acs": 21,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-8",
+    "8-16",
+    "1-3,8-11,17-21",
+    "1-4,8-12,17-27",
+    "1-33",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 33 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:19:43Z",
+  "troll_flags": []
+}

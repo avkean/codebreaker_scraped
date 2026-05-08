@@ -1,0 +1,86 @@
+{
+  "slug": "wabbit",
+  "title": "wabbit",
+  "source_text": "RI-HCI-NUSH NOI Selection Test 2021 ( oolimry )",
+  "source_contest_link": "combsel2021",
+  "authors": [
+    "oolimry"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    0,
+    18,
+    12,
+    36,
+    34
+  ],
+  "editorials": [],
+  "no_acs": 137,
+  "tags": [
+    "Greedy"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "21-22",
+    "1,2,6,7,8,9,10,11,12,21",
+    "1,2,3,4,5,8,9,10,13,14,22",
+    "1,2,3,4,5,6,7,15,16",
+    "1-22"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 22 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:19:20Z",
+  "troll_flags": []
+}

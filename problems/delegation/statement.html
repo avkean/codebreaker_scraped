@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+<p>
+            Farmer John's farm consists of \(N\) pastures \((2 \leq N \leq 10^5)\) connected by \(N − 1\) roads, so that any pasture is reachable from any other pasture. That is, the farm is a tree. But after 28 years of dealing with the tricky algorithmic problems that inevitably arise from trees, FJ has decided that a farm in the shape of a tree is just too complex. He believes that algorithmic problems are simpler on paths.
+            <br/><br/>
+            Thus, his plan is to partition the set of roads into several paths, and delegate responsibility for each path to a worthy farm hand. To avoid contention, he wants each path to be the same length. He wonders for which lengths there exists such a partition.
+            <br/><br/>
+            More precisely, for each \(1 \leq K \leq N − 1\), help Farmer John determine whether the roads can be partitioned into paths of length exactly \(K\).
+        </p>
+
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>21</td>
+<td>The tree forms a star; at most one vertex has degree greater than two.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>29</td>
+<td>\(N \leq 10^3\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>50</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<p>
+            The first line contains a single integer \(N\).
+<br/><br/>
+The next \(N − 1\) lines each contain two space-separated integers \(a\) and \(b\) describing an edge between vertices \(a\) and \(b\). Each of \(a\) and \(b\) is in the range \(1 \ldots N\).
+        </p>
+
+<p>
+            Output a bit string of length \(N − 1\). For each \(1 \leq K \leq N − 1\), the \(K^{th}\) bit of this string from the left should equal one if it is possible to partition the edges of the tree into paths of length exactly \(K\) and \(0\) otherwise.
+        </p>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>13<br/>
+                    1 2<br/>
+                    2 3<br/>
+                    2 4<br/>
+                    4 5<br/>
+                    2 6<br/>
+                    6 7<br/>
+                    6 8<br/>
+                    8 9<br/>
+                    9 10<br/>
+                    8 11<br/>
+                    11 12<br/>
+                    12 13</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>111000000000</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<p>It is possible to partition this tree into paths of length \(K\) for \(K = 1, 2, 3\). For \(K = 3\), a possible set of paths is as follows:
+
+\(13−12−11−8\), \(10−9−8−6\), \(7−6−2−3\), \(5−4−2−1\)
+</p>

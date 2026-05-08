@@ -1,0 +1,87 @@
+{
+  "slug": "game_ioi13",
+  "title": "game",
+  "source_text": "IOI 2013",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 13.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    10,
+    27,
+    26,
+    17,
+    20,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 8,
+  "tags": [
+    "Data Structures",
+    "Explicitly Excluded (from IOI)"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-11,49",
+    "12-18,49",
+    "1-11,19-27,49",
+    "1-38,49",
+    "1-49",
+    "49"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 49 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:46:43Z",
+  "troll_flags": []
+}

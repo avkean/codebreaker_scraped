@@ -1,0 +1,32 @@
+<h2>Problem Description</h2>
+<p>
+	Peanut is eating at a KBBQ restaurant, with <i>N</i> different types of meat, numbered 0 to <i>N</i>-1. Unlike most KBBQ places, the food is not free flow. There are <i>M</i> orders that you can make, with order <i>i</i> costing <i>C<sub>i</sub></i> dollars and giving you 1kg of each type of meat numbered between <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i> inclusive.
+</p>
+<p>
+	Peanut wishes to try a wide variety of meat, but doesn't want to get too full, so he wants to eat exactly 1kg of each type of meat. However, as with most KBBQ restaurants, food wastage is charged at <i>W</i> dollars per kg. For each kg of meat Peanut orders but doesn't eat, he would have to pay an additional <i>W</i> dollars.
+</p>
+<p>
+	Help Peanut figure out the minimum amount of money he must spend, in dollars, to try exactly 1kg of every type of meat.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain three integers, <i>N</i>, <i>M</i> and <i>W</i>.</p>
+<p>The next <i>M</i> lines of input will contain three integers each, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> and <i>C<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain exactly one integer, the minimum amount of money Peanut must spend, in dollars. If no possible solution will allow Peanut to try every type of meat, print -1.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 &amp;leq; N, M &amp;leq; 300 000, 0 &amp;leq; C<sub>i</sub>, W &amp;leq; 10<sup>9</sup>, 0 &amp;leq; A<sub>i</sub> &amp;leq; B<sub>i</sub> &lt; N.</p>
+<p>Subtask 1 (8%): A<sub>i</sub> = B<sub>i</sub>.</p>
+<p>Subtask 2 (12%): C<sub>i</sub> = 1, W = 0.</p>
+<p>Subtask 3 (24%): W = 0.</p>
+<p>Subtask 4 (23%): 1 &amp;leq; N, M &amp;leq; 1000.</p>
+<p>Subtask 5 (33%): No additional constraints.</p>
+<h2>Sample Input</h2>
+<pre>3 3 1
+0 1 2
+1 2 2
+0 2 6
+</pre>
+<h2>Sample Output</h2>
+<pre>5</pre>
+<h2>Explanation</h2>
+<p>It is optimal for Peanut to buy the first and second orders, costing a total of $4. Since he will get 2kg of meat 1, he will pay a $1 fine for wasting 1kg of food. This will cost a total of $5.</p>

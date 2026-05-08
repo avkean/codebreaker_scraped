@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Black Magic </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=blackmagic&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=blackmagic">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/blackmagic">Edit</a>
+						</li>
+						
+
+						
+						<li class="nav-item">
+							<a class="nav-link" href=https://codebreaker-statements.s3.amazonaws.com/blackmagic.pdf?AWSAccessKeyId=ASIAVE5FZNLWDFXUEQW4&amp;Signature=9mdltRLV0UZosRU732E5YD4fA2c%3D&amp;x-amz-security-token=IQoJb3JpZ2luX2VjEPX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkYwRAIgOVGb3gatY5ILWeq4lT8mKFeETxXB12USVFv%2FWXFW8%2FcCIC7b8UhV6Arw4nUyhK6YTPxMBxxquqCiOkMwR1lfshBCKssFCL7%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQARoMMzU0MTQ1NjI2ODYwIgzLCyzhwfE0L%2BQOVogqnwWd%2Fb%2Biygfeq1D9fDTSVEliwvCvTOtiZniAbleJocrPVHTdQAw4cSX3WuA5Fkv1L9Whc6sGzSUtww0vLYuIbS2lkMWg83wLIA1PdmJRzj5tLlnDLL20jtiT6lQ0i3gk%2FQ4wIlyIF8sJqGZtpMRbSM6VKm5dW%2FOFGYRDKVH3sXcs11%2Fq04x9J0VGS0gfNQouwnlVpxOlqp9q9HfjeX%2Fmao9C2E3W22cW2zh58Oz9dxPknawXznTnLHKYQMQSel9xTjZXKyLLQmh1agTk%2BSQtaIL9dpW9SxY16xFfT90SeNUBIn6yY3dlTOv4VoLOYzlXPaVywk%2B2WFqkuFEODDjyWFP2qswAx7yeU%2FNon9NE85oxt0%2FEFSfP2OaUv4JoR4Q9OTk6O64%2FbWeFYudRXg9rCOPjDp45aflPjcU%2BOoO0Sfg2RXfGW3yzr8xO8%2F3MD077IfPh%2BBlDZhWl6GsGgoBzVN0lQ1MR3x%2BRixhpQ2p5mk2rSCd9JbScREUZOefuoJHZofHJtErq9c8X0nL7sswDfvv%2BhZ8j%2BI0XOKUpt%2Bbn%2BPJ4O6cclePlvUtFjnXOC0oWjTuVDxJlbH18ibrNic4nKFgpV4gPArvyi3dAVlXrPlvPQ2nIlptc%2BxBb3BhqeKIvsr2bSXG%2FTpwMATVUaIVvLLmD7%2BSmQBO21gJsv6kyn3mt2x2BclszHXT7m4lFmJgdQhoFzrG%2FsxnKx62TurC7UZMNvCsFWLgNmpyVdl9YiFVZqemu%2FVNY%2F6Kfe8vha%2Fep84lekAyM%2BaiwEUOFxGysnEzz7RRadSa2fP9hA7%2BlzpobY8RVmtCw6rgUx2gBAtVFTd2s8IGjh9DG7DQ%2FZlNk%2F6em7xcCaGyXTHVZaOhsenf3lbjcFjDm1sdlCnkvhjgaRzCz9vPPBjqyAZiPbIRqX06vZ1JQdK4fu029WUCJ7gpQEow8QK43Fg4FMiiwfZ5rgTeuMm6Pg7UQoORd4U03tlWnmlZ%2BwOKzmOWqWchSCglT1955jPNPhADWIYzSm3l%2F7wkC8nuWbGzsans7OpMRoyYCxSlA%2BkChnfSLLdeKdJqv4gLOGOLnMCh3sSjUiaLDENGWUwM%2F5Ai6Y7FsfRyJY5zSuUyOnRtbN0D%2F6tud6%2Fuc7qnxnAEBtFlC2TI%3D&amp;Expires=1778199077 target = "_blank">Statement in New Tab</a>
+						</li>
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> Black Magic </b> </h3>
+								
+								<br>
+								 <iframe src= https://codebreaker-statements.s3.amazonaws.com/blackmagic.pdf?AWSAccessKeyId=ASIAVE5FZNLWDFXUEQW4&amp;Signature=9mdltRLV0UZosRU732E5YD4fA2c%3D&amp;x-amz-security-token=IQoJb3JpZ2luX2VjEPX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0xIkYwRAIgOVGb3gatY5ILWeq4lT8mKFeETxXB12USVFv%2FWXFW8%2FcCIC7b8UhV6Arw4nUyhK6YTPxMBxxquqCiOkMwR1lfshBCKssFCL7%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQARoMMzU0MTQ1NjI2ODYwIgzLCyzhwfE0L%2BQOVogqnwWd%2Fb%2Biygfeq1D9fDTSVEliwvCvTOtiZniAbleJocrPVHTdQAw4cSX3WuA5Fkv1L9Whc6sGzSUtww0vLYuIbS2lkMWg83wLIA1PdmJRzj5tLlnDLL20jtiT6lQ0i3gk%2FQ4wIlyIF8sJqGZtpMRbSM6VKm5dW%2FOFGYRDKVH3sXcs11%2Fq04x9J0VGS0gfNQouwnlVpxOlqp9q9HfjeX%2Fmao9C2E3W22cW2zh58Oz9dxPknawXznTnLHKYQMQSel9xTjZXKyLLQmh1agTk%2BSQtaIL9dpW9SxY16xFfT90SeNUBIn6yY3dlTOv4VoLOYzlXPaVywk%2B2WFqkuFEODDjyWFP2qswAx7yeU%2FNon9NE85oxt0%2FEFSfP2OaUv4JoR4Q9OTk6O64%2FbWeFYudRXg9rCOPjDp45aflPjcU%2BOoO0Sfg2RXfGW3yzr8xO8%2F3MD077IfPh%2BBlDZhWl6GsGgoBzVN0lQ1MR3x%2BRixhpQ2p5mk2rSCd9JbScREUZOefuoJHZofHJtErq9c8X0nL7sswDfvv%2BhZ8j%2BI0XOKUpt%2Bbn%2BPJ4O6cclePlvUtFjnXOC0oWjTuVDxJlbH18ibrNic4nKFgpV4gPArvyi3dAVlXrPlvPQ2nIlptc%2BxBb3BhqeKIvsr2bSXG%2FTpwMATVUaIVvLLmD7%2BSmQBO21gJsv6kyn3mt2x2BclszHXT7m4lFmJgdQhoFzrG%2FsxnKx62TurC7UZMNvCsFWLgNmpyVdl9YiFVZqemu%2FVNY%2F6Kfe8vha%2Fep84lekAyM%2BaiwEUOFxGysnEzz7RRadSa2fP9hA7%2BlzpobY8RVmtCw6rgUx2gBAtVFTd2s8IGjh9DG7DQ%2FZlNk%2F6em7xcCaGyXTHVZaOhsenf3lbjcFjDm1sdlCnkvhjgaRzCz9vPPBjqyAZiPbIRqX06vZ1JQdK4fu029WUCJ7gpQEow8QK43Fg4FMiiwfZ5rgTeuMm6Pg7UQoORd4U03tlWnmlZ%2BwOKzmOWqWchSCglT1955jPNPhADWIYzSm3l%2F7wkC8nuWbGzsans7OpMRoyYCxSlA%2BkChnfSLLdeKdJqv4gLOGOLnMCh3sSjUiaLDENGWUwM%2F5Ai6Y7FsfRyJY5zSuUyOnRtbN0D%2F6tud6%2Fuc7qnxnAEBtFlC2TI%3D&amp;Expires=1778199077 width=100% height=700px></iframe> 
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'Black Magic' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'Black Magic' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'Black Magic' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 256MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 38 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								USACO 2023 January Contest, Bronze
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">41</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">59</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

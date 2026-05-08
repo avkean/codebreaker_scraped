@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+A <b>cactus graph</b> is a simple, undirected, and connected graph in which every edge belongs to at most one simple cycle. A simple graph is a graph with no self-edges or multi-edges, while a simple cycle is a cycle which contains no repeated nodes.
+
+<figure><img src="data:image/png;base64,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" style="height:160px"/>
+<figcaption><i>A cactus graph.</i></figcaption>
+</figure>
+<figure><img src="data:image/png;base64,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" style="height:160px"/>
+<figcaption><i>Not a cactus graph - an edge is contained in two simple cycles.</i></figcaption>
+</figure>
+<figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAANIAAADSCAMAAAAIR25wAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAFoUExURf////Ly8tbW1sHBwQAAAMbGxq2trfDw8HFxccXFxQkJCRYWFqurq+vr6z09PV1dXc7OzhEREaWlpfn5+SQkJGxsbGpqalhYWP7+/ikpKUhISGdnZ4eHh97e3isrK729vfX19aSkpDIyMu3t7SoqKjU1Nfv7+3R0dFZWVvf390tLSwcHB7S0tI+PjxkZGcrKyuDg4JmZmSEhIR4eHtHR0ZubmwEBAUNDQwoKCqysrFBQUExMTDAwMIiIiAUFBbKyshAQEG9vb+Hh4bOzsxMTE3t7e25ubk1NTWBgYDk5OZaWlhwcHFVVVWVlZQMDA6+vr9nZ2bCwsOfn5zY2NnNzc5OTkyMjI0pKSoCAgO/v7/Pz8xsbG8TExO7u7sLCwuTk5LW1tcPDw5eXl56ent/f38/Pz+Xl5dDQ0ISEhLm5uR0dHSwsLB8fH/r6+qioqPb29jg4OBUVFX5+fn9/f0VFRTw8PMfHx9jY2DgVV78AAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHzSURBVHhe7dtXUxRRFEXhFreMM6JgAhRRMYthMCEKKuYcUDFgxKyY49+3r+w/4JPWrvW9zDqPp2qq+05XTwUAAAAAAAAAAAAAAP4HC/wZo2OhFnU2PGRYrFqHhwjNVllpiacInWUjyVOErryVli4rG3V7itCzvKzU4ynCiqwvXW2ltMqZYnXYPamqeqW+fneINVrrSjEgrXOGGFwfd7nbEHZDqqqNYQehWn28G3SGGJI2bXaH2KKt25whtks7nCF2DmuXM8VuaY8zxd64C3h9S2o7Q4xI+5wp9uvAQWeIQ6M67EwxoDFXiiPSUWeK8bgL+IR0zJki7td5fW44fsIZojmpcWeKk2qdcoY4LZ1xpjgbdwE/J513ppAuuFJclC45QzQu64ozxVVdu+4McWNSo84Qjbxn4FPSTWcK6VbYM/Db0rQzxR3ddaXolu45Q9yfUMsZYuaB9NAd4pH02JlCGnviDPFUGnJmmB2uj0LPPGT487Lncw8RXpSNpJceE7yaXynpvbuR+ZVee4wwXTZ64yHD23dzc++7PAAAAAAAAAAAAAAAAAAAAAAAAADAP/Kh7+OnGXeI8oe0z+4MvWWlL01PEcpG0ldPEeZX+uYpwveyUWvKU4ay0g93hv7ZdvvnLw8AAAAAAAAAAAAAAAB/o6p+AyTZI9bFp+dYAAAAAElFTkSuQmCC" style="height:160px"/>
+<figcaption><i>Not a cactus graph - the graph is not connected.</i></figcaption>
+</figure>
+
+Jiutiao has a simple, undirected, and connected graph with \(n\) vertices numbered from \(1\) to \(n\), and \(m\) edges. However, she feels that this graph has too few edges, and wants to add some new edges onto its vertices. At the same time, in order to keep her graph convenient to store, Jiutiao should not make the graph too dense. Weighing her options, Jiutiao decided that she would add edges to her graph such that it ends up as a cactus.
+<br/><br/>
+It is simple to see that there may be many different ways to add edges to the graph. Jiutiao would like to know how many schemes there are in which edges are added to turn the graph into a cactus.
+<br/><br/>
+Two schemes are considered distinct if and only if there is an edge which is added in one scheme, but not the other.
+</p>
+
+<p>
+The first line of input consists of a single integer \(T\), the number of testcases. \(T\) testcases follow.
+<br/>
+The first line of each testcase consists of two integers \(n\) and \(m\), denoting the number of nodes and number of edges in Jiutiao's graph respectively.
+<br/>
+\(m\) lines follow. The \(i^{th}\) of these lines contains 2 integers \(u_i\) and \(v_i\), denoting that the graph contains an edge between vertices \(u_i\) and \(v_i\). It is guaranteed that there will be no self-edges or multi-edges, and the graph is connected.
+        </p>
+
+<p>
+            Output a single line for each testcase, containing a single integer - the number of schemes adding edges such that the graph ends up a cactus.<br/>As this number may be very large, output its value modulo \(998244353\).
+        </p>
+
+        \(1 \leq T \leq 10^4\).
+        <br/>
+        \(1 \leq n \leq \sum{n} \leq 5 \times 10^5\).
+        <br/>
+        \(1 \leq u_i, v_i \leq m \leq \frac{n(n - 1)}{2}\).
+        <br/>
+        \(1 \leq \sum{m} \leq 10^6\).
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>\(n \leq 5\)<br/>\(m \leq 10\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>20</td>
+<td>\(n \leq 2000\)<br/>\(m \leq 2 \times 10^5\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>20</td>
+<td>\(n \leq 10^5\)<br/>\(m = n - 1\)<br/>The graph is a line.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>20</td>
+<td>\(n \leq 10^5\)<br/>\(m = n - 1\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>30</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2<br/>
+                    3 2<br/>
+                    1 2<br/>
+                    1 3<br/>
+                    5 4<br/>
+                    1 2<br/>
+                    2 3<br/>
+                    2 4<br/>
+                    1 5</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2<br/>8</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<p>
+In testcase 1, there are two valid schemes for adding edges: \(\{\}\) and \(\{(2, 3)\}\).
+<br/>
+In testcase 2, there are eight valid schemes for adding edges: \(\{\}\), \(\{(1, 3)\}\), \(\{(1, 4)\}\), \(\{(2, 5)\}\), \(\{(3, 5)\}\), \(\{(3, 4)\}\), \(\{(4, 5)\}\), and \(\{(2, 5), (3, 4)\}\).
+</p>

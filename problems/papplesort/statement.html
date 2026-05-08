@@ -1,0 +1,34 @@
+<p>You are given a string <var>S</var> consisting of lowercase English letters.
+Determine whether we can turn <var>S</var> into a palindrome by repeating the operation of swapping two adjacent characters. If it is possible, find the minimum required number of operations.</p>
+<ul>
+<li><var>1 ≤ |S| ≤ 2 × 10<sup>5</sup></var></li>
+<li><var>S</var> consists of lowercase English letters.</li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>S</var>
+</pre>
+<p>If we cannot turn <var>S</var> into a palindrome, print <code>-1</code>. Otherwise, print the minimum required number of operations.</p>
+<pre>eel
+</pre>
+<pre>1
+</pre>
+<p>We can turn <var>S</var> into a palindrome by the following operation:</p>
+<ul>
+<li>Swap the <var>2</var>-nd and <var>3</var>-rd characters. <var>S</var> is now <code>ele</code>.</li>
+</ul>
+<pre>ataatmma
+</pre>
+<pre>4
+</pre>
+<p>We can turn <var>S</var> into a palindrome by the following operation:</p>
+<ul>
+<li>Swap the <var>5</var>-th and <var>6</var>-th characters. <var>S</var> is now <code>ataamtma</code>.</li>
+<li>Swap the <var>4</var>-th and <var>5</var>-th characters. <var>S</var> is now <code>atamatma</code>.</li>
+<li>Swap the <var>3</var>-rd and <var>4</var>-th characters. <var>S</var> is now <code>atmaatma</code>.</li>
+<li>Swap the <var>2</var>-nd and <var>3</var>-rd characters. <var>S</var> is now <code>amtaatma</code>.</li>
+</ul>
+<pre>snuke
+</pre>
+<pre>-1
+</pre>
+<p>We cannot turn <var>S</var> into a palindrome.</p>

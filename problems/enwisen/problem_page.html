@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> enwisen </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitInteractive" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=enwisen&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=enwisen">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/enwisen">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> enwisen </b> </h3>
+								 <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+<style>
+  table td, table th {
+    padding: 10px;
+    border: 1px solid white;
+  }
+  table {
+    border: 1px solid white;
+  }
+</style>
+<!-- Title: Enwisen -->
+<h3>Description</h3>
+
+<p>Long ago, at the dawn of civilization, there lived an elephant. It was bipedal, with a cactus-like body and feet clad in technologically advanced footwear. This elephant was renowned for its wisdom. One day, an extravagant creature came to visit: a shark that had evolved four limbs, each equipped with similarly advanced footgear.</p>
+
+<p>&quot;O elephant,&quot; the shark beseeched, &quot;make me wise!&quot;</p>
+
+<p>&quot;Before I enwisen thee,&quot; the elephant replied, &quot;thou must first complete my challenge.&quot;</p>
+
+<p>The elephant has a secret permutation \(P\) of \(\{ 0, 1, \dots, N - 1 \}\). The elephant challenges the shark to recover this permutation by asking questions of two types, each with an associated cost:</p>
+
+<ol>
+	<li>
+	<p>Given three pairwise distinct indices \(i\), \(j\), and \(k\), what is the median of \(P[i]\), \(P[j]\), and \(P[k]\)? (Here, the median is the element which is neither the minimum nor the maximum). The cost of asking this question is \(1\).</p>
+	</li>
+	<li>
+	<p>Given two distinct indices \(i\) and \(j\), which one of \(P[i]\) and \(P[j]\)&nbsp;is smaller? The cost of asking this question is \(N\).</p>
+	</li>
+</ol>
+
+<p>The lower the cost, the more delighted the elephant will be. Help the shark recover the secret permutation.</p>
+
+<h3 id="implementation-details">Implementation Details</h3>
+
+<p>You should implement the following procedure.</p>
+
+<pre>
+<code><span class="hljs-built_in">std</span>::<span class="hljs-built_in">vector</span>&lt;<span class="hljs-keyword">int</span>&gt; recoverPermutation(<span class="hljs-keyword">int</span> N)
+</code></pre>
+
+<ul>
+	<li>\(N\): the length of the permutation.</li>
+	<li>This procedure should return an array \(Q\) of length \(N\), representing the elephant&#39;s secret permutation.</li>
+	<li>This procedure is called exactly once for each test case.</li>
+</ul>
+
+<p>The above procedure can make calls to the following two procedures to ask questions.</p>
+
+<pre>
+<code><span class="hljs-function"><span class="hljs-keyword">int</span> <span class="hljs-title">getMedianValue</span><span class="hljs-params">(<span class="hljs-keyword">int</span> i, <span class="hljs-keyword">int</span> j, <span class="hljs-keyword">int</span> k)</span></span>
+</code></pre>
+
+<ul>
+	<li>\(i\), \(j\), \(k\): the indices to ask. It must be satisfied that \(0 \le i, j, k \le N - 1\) and that \(i\), \(j\), and \(k\) are pairwise distinct.</li>
+	<li>This procedure returns the median of \(P[i]\), \(P[j]\), and \(P[k]\).</li>
+</ul>
+
+<pre>
+<code><span class="hljs-function"><span class="hljs-keyword">int</span> <span class="hljs-title">getLess</span><span class="hljs-params">(<span class="hljs-keyword">int</span> i, <span class="hljs-keyword">int</span> j)</span></span>
+</code></pre>
+
+<ul>
+	<li>\(i\), \(j\): the distinct indices to ask.&nbsp;It must be satisfied that \(0 \le i, j \le N - 1\) and \(i \neq j\).</li>
+	<li>This procedure returns \(i\) if \(P[i] &lt; P[j]\), and \(j\) otherwise.</li>
+</ul>
+
+<h3>Constraints</h3>
+
+<ul>
+	<li>\(4 \le N \le 60\,000\)</li>
+	<li>The secret permutation \(P\) is valid. Formally, \(0&nbsp;\le P[i] \le N - 1\) for \(0 \le i \le N - 1\), and \(P[i] \neq P[j]\) for \(0 \le i &lt; j \le N - 1\).</li>
+</ul>
+
+<h3 id="subtasks-and-scoring">Subtasks and Scoring</h3>
+
+<table>
+	<thead>
+		<tr>
+			<th style="text-align:center">Subtask</th>
+			<th style="text-align:center">Score</th>
+			<th style="text-align:left">Additional Constraints</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td style="text-align:center">1</td>
+			<td style="text-align:center">\(34\)</td>
+			<td style="text-align:left">\(N \le 1\,000\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">2</td>
+			<td style="text-align:center">\(66\)</td>
+			<td style="text-align:left">No additional constraints.</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>If in any of the test cases, the calls to the procedures do not conform to the rules above, or the return value of the procedure <code>recoverPermutation</code> is incorrect, the score of your solution for that test case will be \(0\).</p>
+
+<p>Otherwise, in both subtasks, you can obtain a partial score. Let \(C\) be the total cost across all calls of <code>getMedianValue</code> and <code>getLess</code>. In subtask 1, the score is calculated as follows:</p>
+
+<table>
+	<thead>
+		<tr>
+			<th style="text-align:center">Condition</th>
+			<th style="text-align:center">Score</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>\(\;\;&nbsp;5 \times 10^8 &lt; C\)</td>
+			<td style="text-align:center">\(0\)</td>
+		</tr>
+		<tr>
+			<td>\(\quad\quad\;&nbsp;10^7 &lt; C \le 5 \times 10^8\)</td>
+			<td style="text-align:center">\(4\)</td>
+		</tr>
+		<tr>
+			<td>\(2\,000\,000 &lt; C \le 10^7\)</td>
+			<td style="text-align:center">\(9\)</td>
+		</tr>
+		<tr>
+			<td>\(1\,100\,000 &lt; C \le 2\,000\,000\)</td>
+			<td style="text-align:center">\(21\)</td>
+		</tr>
+		<tr>
+			<td>\(\quad\quad\quad\quad\;\;\;&nbsp;C \le 1\,100\,000\)</td>
+			<td style="text-align:center">\(34\)</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>In subtask 2, the score is calculated as follows:</p>
+
+<table>
+	<thead>
+		<tr>
+			<th style="text-align:center">Condition</th>
+			<th style="text-align:center">Score</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>\(\quad\;\;&nbsp;10^6 &lt; C\)</td>
+			<td style="text-align:center">\(0\)</td>
+		</tr>
+		<tr>
+			<td>\(239\,996 \le C \le 10^6\)</td>
+			<td style="text-align:center">\(20 + 100 \times 1.000005^{60\,000-C}\)</td>
+		</tr>
+		<tr>
+			<td>\(\quad\quad\quad\quad\;\; C \le 239\,995\)</td>
+			<td style="text-align:center">\(66\)</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>The plot below shows the number of points as a function of \(C\) your solution will get in subtask 2.</p>
+
+<p><img alt="" src="https://cdn.discordapp.com/attachments/1319258536827551868/1376932787122344056/point-graph.png?ex=68372016&is=6835ce96&hm=f98bf1e6ca0b855751056b84aa85b53243f29551d6087d0e28f94e39c07bb765&" style="width:600px" /></p>
+
+<p>In particular, to achieve the following scores in subtask 2, your solution must have \(C\) be at most the following values.</p>
+
+<table>
+	<thead>
+		<tr>
+			<th style="text-align:center">Score at Least</th>
+			<th style="text-align:center">Maximum \(C\)</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td style="text-align:center">\(20\)</td>
+			<td style="text-align:center">\(1\,000\,000\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">\(30\)</td>
+			<td style="text-align:center">\(520\,518\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">\(40\)</td>
+			<td style="text-align:center">\(381\,888\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">\(50\)</td>
+			<td style="text-align:center">\(300\,759\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">\(60\)</td>
+			<td style="text-align:center">\(243\,258\)</td>
+		</tr>
+		<tr>
+			<td style="text-align:center">\(66\)</td>
+			<td style="text-align:center">\(239\,995\)</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>Note that in some cases, the behaviour of the grader can be <strong>adaptive</strong>. This means that the value of \(P\) is not fixed in advance. Instead, the grader may freely change the value of \(P\) during execution, as long as there is at least one value of \(P\) consistent with all previous return values of <code>getMedianValue</code> and <code>getLess</code>.</p>
+
+<h3 id="example">Example</h3>
+
+<p>Consider the following call.</p>
+
+<pre>
+<code><span class="hljs-function"><span class="hljs-title">recoverPermutation</span><span class="hljs-params">(<span class="hljs-number">5</span>)</span></span>
+</code></pre>
+
+<p>This means that the \(P\) is a permutation of \(\{ 0, 1, 2, 3, 4 \}\). Suppose that for this example, \(P = [2, 4, 3, 0, 1]\).</p>
+
+<p>The procedure may call <code>getMedianValue</code> as follows.</p>
+
+<pre>
+<code>getMedianValue(<span class="hljs-number">0</span>, <span class="hljs-number">1</span>, <span class="hljs-number">2</span>)
+</code></pre>
+
+<p>As the median of \(2\), \(4\), and \(3\) is \(3\), this procedure will return \(3\). The cost of this question is \(1\).</p>
+
+<p><code>recoverPermutation</code> may also call <code>getLess</code> as follows.</p>
+
+<pre>
+<code><span class="hljs-function"><span class="hljs-title">getLess</span><span class="hljs-params">(<span class="hljs-number">1</span>, <span class="hljs-number">3</span>)</span></span>
+</code></pre>
+
+<p>As \(P[1] &gt; P[3]\), this procedure will return \(3\). The cost of this question is \(N = 5\).</p>
+
+<p>The procedure <code>recoverPermutation</code> then returns \([2, 4, 3, 0, 1]\). The total score used across all questions is \(1 + 5 = 6\). Based on the scoring formulas mentioned above, full score is given.</p>
+
+<h3 id="sample-grader">Sample Grader</h3>
+
+<p>The sample grader is not adaptive. Instead, it receives \(P\) as its input.</p>
+
+<p>Input format:</p>
+
+<pre>
+N
+P[0] P[1] &hellip; P[N-1]
+</pre>
+
+<p>Output format:</p>
+
+<pre>
+Q[0] Q[1] &hellip; Q[N-1]
+C
+</pre>
+
+<p>Here, \(Q\) is the permutation returned by <code>recoverPermutation</code>, and \(C\) is the total cost used by your solution across all questions.</p>
+ 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'enwisen' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'enwisen' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'enwisen' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 2.5 Seconds <br>
+							<b> Memory Limit: </b> 2048MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 4 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								<a href="/contest/seatst2025d1">SEATST 2025 (Day 1)</a>
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">34</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">66</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<input type="hidden" name="form_name" value="download_attachment">
+							<input type="submit" value="Download Attachment" class="btn btn-secondary">
+						</div>
+					</form>
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+								<option value=24>24</option>
+								
+								<option value=25>25</option>
+								
+								<option value=26>26</option>
+								
+								<option value=27>27</option>
+								
+								<option value=28>28</option>
+								
+								<option value=29>29</option>
+								
+								<option value=30>30</option>
+								
+								<option value=31>31</option>
+								
+								<option value=32>32</option>
+								
+								<option value=33>33</option>
+								
+								<option value=34>34</option>
+								
+								<option value=35>35</option>
+								
+								<option value=36>36</option>
+								
+								<option value=37>37</option>
+								
+								<option value=38>38</option>
+								
+								<option value=39>39</option>
+								
+								<option value=40>40</option>
+								
+								<option value=41>41</option>
+								
+								<option value=42>42</option>
+								
+								<option value=43>43</option>
+								
+								<option value=44>44</option>
+								
+								<option value=45>45</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+								<option value=24>24</option>
+								
+								<option value=25>25</option>
+								
+								<option value=26>26</option>
+								
+								<option value=27>27</option>
+								
+								<option value=28>28</option>
+								
+								<option value=29>29</option>
+								
+								<option value=30>30</option>
+								
+								<option value=31>31</option>
+								
+								<option value=32>32</option>
+								
+								<option value=33>33</option>
+								
+								<option value=34>34</option>
+								
+								<option value=35>35</option>
+								
+								<option value=36>36</option>
+								
+								<option value=37>37</option>
+								
+								<option value=38>38</option>
+								
+								<option value=39>39</option>
+								
+								<option value=40>40</option>
+								
+								<option value=41>41</option>
+								
+								<option value=42>42</option>
+								
+								<option value=43>43</option>
+								
+								<option value=44>44</option>
+								
+								<option value=45>45</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

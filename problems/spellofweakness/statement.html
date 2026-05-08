@@ -1,0 +1,42 @@
+<p>Snuke is playing computer games again. He encounters <em>N</em> enemies in the game.</p>
+<p>The i-th enemy has <em>A<sub>i</sub></em> HP (Health Points), and can take <em>A<sub>i</sub></em> points of damage before being defeated.</p>
+<p>Snuke can do 1 point of damage to a single enemy in an attack. Snuke has <em>D</em> attacks. He can also cast <em>K</em> spells of weakness which will half the HP of one enemy (rounded down to the nearest integer).</p>
+<b>Each enemy can have at most one spell of weakness applied on it.</b>
+<p>Snuke wants to know the maximum number of enemies he can defeat.</p>
+
+<ul>
+<li>1 ≤ K ≤ N ≤ 10<sup>6</sup></li>
+<li>1 ≤ D ≤ A<sub>1</sub>+A<sub>2</sub>+...+A<sub>N</sub></li>
+<li>0 ≤ A<sub>i</sub> ≤ 10<sup>9</sup></li>
+</ul>
+<p>Subtask 1 (20%): K = 1</p>
+<p>Subtask 2 (20%): 1 ≤ K ≤ N ≤ 2000</p>
+<p>Subtask 3 (60%): No additional constraints.</p>
+<p>Subtask 4 (0%): Sample Testcases</p>
+
+<p>The input is given from Standard Input in the following format:</p>
+<pre>
+<var>N</var> <var>D</var> <var>K</var>
+<var>A<sub>1</sub><var> <var>A<sub>2</sub></var> ... </var><var>A<sub>N</sub></var>
+</var></pre>
+
+<p>The output should contain a single integer, the number of enemies Snuke can defeat with K spells of weakness.
+
+</p>
+<pre>
+3 5 2
+2 4 7
+</pre>
+
+<pre>2</pre>
+
+<p>Snuke can cast the spells of weakness on the 2nd and 3rd enemies and deal 2+3 = 5 points of damage.</p>
+
+<pre>
+3 5 2
+1000 1000 1000
+</pre>
+
+<pre>0</pre>
+
+<p>No matter how Snuke casts the spells of weakness, he cannot defeat any of the enemies.</p>

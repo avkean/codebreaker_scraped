@@ -1,0 +1,94 @@
+{
+  "slug": "platonic24",
+  "title": "Platonic Cathouse",
+  "source_text": "Classic Problem  ( popperoni )",
+  "source_contest_link": null,
+  "authors": [
+    "popperoni"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.067,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    0,
+    2,
+    6,
+    7,
+    16,
+    17,
+    26,
+    17,
+    9
+  ],
+  "editorials": [],
+  "no_acs": 13,
+  "tags": [
+    "Binary Search"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-2,26",
+    "3-8",
+    "8-17",
+    "3,8-21",
+    "22-34",
+    "22-47",
+    "22-59",
+    "22-64,8-17",
+    "1-75"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 75 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:03:51Z",
+  "troll_flags": []
+}

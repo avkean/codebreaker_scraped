@@ -1,0 +1,47 @@
+<p>
+    Po The Sloth still needs more money to pay his lawyers ): In order to earn enough money to pay his lawyer, Po The Sloth has resorted to farming!
+</p>
+<p>
+    Po The Sloth has bought a plot of land, represented as a string <i>F</i>, comprising some assortment of dirt and farmland. In order to plant a tree in a point in the soil, <i>F<sub>i</sub></i>, Po The Sloth must till the soil there, converting the dirt ('.') to farmland ('X').
+</p>
+<p>
+    However, Po The Sloth is incredibly lazy, and will only till the soil <i>K</i> times, and only plot trees in the longest continuous patch of farmland. (i.e. the longest contiguous substring comprising only 'X' in <i>F</i>)
+</p>
+<p>
+    Assuming Po The Sloth plants trees optimally, find the greatest number of trees he plants.
+</p>
+<h2>Input</h2>
+<p>The first line contains one string, <i>F</i>.</p>
+<p>The second line contains one integer, <i>K</i>.</p>
+<h2>Output</h2>
+<p>The first line of your output should contain the number of trees Po The Sloth plants.</p>
+<h2>Constraints:</h2>
+<p>1 ≤ <i>|F| (size of <i>F</i>), K</i> ≤ 2 × 10<sup>5</sup></p>
+<p><i>F<sub>i</sub></i> is strictly either '.' or 'X'.</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (10%): <i>F</i> entirely comprises '.' or 'X'.</p>
+<p>Subtask 2 (30%): 1 ≤ <i>|F|, K</i> ≤ 10<sup>3</sup></p>
+<p>Subtask 3 (60%): No other constraints.</p>
+<p>Subtask 4 (0%): Sample Testcases</p>
+<h2>Sample Input 1:</h2>
+<pre>
+XX...X.X.X.
+2 
+    </pre>
+<h2>Sample Output 1:</h2>
+<pre>
+5
+    </pre>
+<h2>Sample Explanation:</h2>
+<p>Po The Sloth can till the 7<sup>th</sup> and 9<sup>th</sup> pieces of dirt to form farmland.</p>
+<h2>Sample Input 2:</h2>
+<pre>
+XXXX
+200000
+    </pre>
+<h2>Sample Output 2:</h2>
+<pre>
+4
+    </pre>
+<h2>Sample Explanation:</h2>
+<p>Po The Sloth can choose to not till the soil.</p>

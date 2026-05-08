@@ -1,0 +1,37 @@
+<h2>Problem Description</h2>
+<p>During your lunch breaks, Rar the Cat was thinking about how to set problems to test you guys on primes. He then decided to combine sorting and prime together.</p>
+<p>Each number above 1 can be uniquely prime factorized. Eg: 12 = 2 * 2 * 3, 15 = 3 * 5. As such, given a list of <i>N</i> numbers, where each number is greater than 1 and not more than 1000000, your task is to sort it based on their prime factorization.</p>
+<p>Refer to Sample Testcases for further elaboration and inference.</p>
+<h2>Input</h2>
+<p>The first line of input consist of 1 integer, <i>N</i>. <i>N</i> lines will follow with one integer each, these <i>N</i> lines are the list of <i>N</i> numbers you have to sort based on their prime factorization.</p>
+<h2>Output</h2>
+<p>Output the sorted list of <i>N</i> numbers, 1 number per line.</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (7%): <i>N</i> = 10.</p>
+<p>Subtask 2 (24%): <i>N</i> = 3000.</p>
+<p>Subtask 3 (26%): <i>N</i> = 50000.</p>
+<p>Subtask 4 (43%): <i>N</i> = 1000000. (Memory Limit Reduced)</p>
+<p>Subtask 5 (0%): Sample</p>
+<h2>Sample Testcase 1</h2>
+<p>Input:
+</p><pre>
+5
+2 3 4 5 6
+</pre>
+<p>Output:
+</p><pre>
+2
+4
+6
+3
+5
+</pre>
+<p>Explanation:
+</p><pre>
+2 = 2
+3 = 3
+4 = 2 * 2
+5 = 5
+6 = 2 * 3
+</pre>
+The numbers are differeniated by the first (lowest) prime factor first, and then followed by the second prime factor if both numbers have second prime factors. If not, the smaller number should be sorted first.

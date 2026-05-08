@@ -1,0 +1,34 @@
+Description:
+<p>Farmer John has always done his best to keep the pastures full of luscious, delicious healthy grass for the cows. He has lost the battle, though, as the evil milkweed has attained a foothold in the northwest part of his farm.</p>
+<p>The pasture, as usual, is partitioned into a rectilinear grid of height <i>Y</i> (1 &lt;= <i>Y</i> &lt;= 100) and width <i>X</i> (1 &lt;= <i>X</i> &lt;= 100) with (1,1) being in the lower left corner (i.e., arranged as a normal <i>X,Y</i> coordinate grid). The milkweed has initially begun growing at square (<i>Mx</i>,<i>My</i>). Each week the milkweed propagates to all non-rocky squares that surround any square it already occupies, as many as eight more squares (both the rectilinear squares and the diagonals). After only one week in those squares, it is ready to move on to more squares.</p>
+<p>Bessie wants to enjoy all the grass she can before the pastures are taken over by milkweed. She wonders how long it can last. If the milkweed is in square (Mx,My) at time zero, at what time does it complete its invasion of the pasture (which, for the given input data, will always happen)?</p>
+<p>The pasture is described by a picture with '.'s for grass and '*'s for boulders, like this example with <i>X</i>=4 and <i>Y</i>=3:</p>
+<pre>
+     ....
+     ..*.
+     .**.
+</pre>
+<p>If the milkweed started in the lower left corner (row=1, column=1), then the map would progress like this:</p>
+<p>
+</p><pre>
+     ....  ....  MMM.  MMMM  MMMM  
+     ..*.  MM*.  MM*.  MM*M  MM*M  
+     M**.  M**.  M**.  M**.  M**M  
+week  0     1     2     3     4
+</pre>
+<p>The milkweed has taken over the entire field after 4 weeks.</p>
+<h2>Input:</h2>
+<p>* Line 1: Four space-separated integers: <i>X</i>, <i>Y</i>, <i>Mx</i>, and <i>My</i></p>
+<p>* Lines 2..Y+1: Line y+1 describes row (Y+2-y) of the field with X characters ('.' for grass and '*' for a boulder)</p>
+<h2>Output:</h2>
+<p>* Line 1: A single integer that is the week number when the milkweed takes over the last remaining non-boulder square of the pasture.</p>
+<h2>Example Input:</h2>
+<pre>
+4 3 1 1
+....
+..*.
+.**.
+</pre>
+<h2>Example Output:</h2>
+
+4

@@ -1,0 +1,54 @@
+<p>Ook the Oktopus is bored from sitting in his castle all day long and has recently acquired some rainbow fish to keep as pets. The pet fish come in some apparently random colors of (in no particular order) red, amber, neon pink, dark green, orange and magenta (which is coincidentally a bit difficult to distinguish from neon pink).</p>
+<p>Ook has prepared a delightful aquarium for his fishy friends. Each tank can hold an infinite amount of fish, and different tanks can be connected by tubes where fishes can socialize and mix tank water. Tanks are either transparent or colored black (in case the fish want some privacy), while tubes are always transparent, bendy, long enough to connect any two tanks and wide enough to accommodate any number of fish moving in either direction at the same time. Fish can swim infinitely fast, and hence they can create strong currents when they swim in a circle. Ook's fish are overly competitive and love to have fish races, where the fish involved will start from the same tank and swim through a series of tubes such that they end up at the original tank. This could create currents that can tear apart the entire aquarium! So in the end, Ook had no choice but to construct his aquarium such that there is no way the fish can play their games.</p>
+<p>Devoid of their fun and entirely harmless racing game, Ook's fish start to get bored. This seems to stem from an unfortunate lack of open, honest communication in the relationship. Ook spends his days agonizing about inter-species speech translation (he needs someone to help him write a program which maps concepts in rainbow fish speech and concepts in Oktopus speech into the same vector space, but that is another problem entirely). Sadly, the fish have taken Ook's embarrassing lack of technical prowess as a sign of Ook's unwillingness to talk things through.</p>
+<p>Hence, the fish have decided to spend their days in the aquarium learning magic (the plight of subaquatic beings lacking opposable thumbs!). Coincidentally, all of Ook's rainbow fish have an innate ability to wield magic powers. However, these magical powers need certain environmental factors to surface (that's why the fish didn't find out about their magical powers earlier). The fish discover that the black tanks are best for performing black magic. Each fish has a certain magical power <b>x</b> and a predisposition towards black magic <b>y</b> (where <b>y</b> ≤ <b>x</b>). In order for a fish to utilize its magic, the fish needs to be in a connected group of <b>x</b> tanks which have exactly <b>y</b> black tanks. Each fish would like to know whether the current aquarium setup will allow it to practice magic (i.e. the <b>i</b><sup>th</sup> fish would like to know if there exists a connected group of <b>x</b><sub>i</sub> tanks with exactly <b>y</b><sub>i</sub> black tanks), otherwise they will ask another fish to use its magical powers to transport it to a parallel universe with the correct configuration of tanks, instead of fruitlessly searching for the correct group of tanks. The fish would like you to help them write a program to answer each of their questions, because fish have limited memory and would otherwise spend forever swimming around trying to drive the tanks and remembering where the black tanks are.</p>
+<h2>Input</h2>
+<p>The first line contains <b>N</b>, the number of tanks. Tanks are numbered from 1 to N.<br/>
+The next N lines contain either 0 or 1. A 0 on line i means that tank (i-1) is transparent, while a 1 means the tank is black.<br/>
+The next N-1 lines contain 2 numbers, <b>a</b> and <b>b</b>. This means there is a tube between tanks <b>a</b> and <b>b</b>.<br/>
+The next line contains a number <b>F</b>, the number of fish.<br/>
+The next <b>F</b> lines contain 2 numbers, <b>x</b> and <b>y</b>, each representing the magical requirements of a fish.</p>
+<h2>Output</h2>
+<p>The output should contain <b>F</b> lines. Each line should be "YES" if that fish can do magic in the aquarium, and "NO" if that fish needs to be transported to an alternate universe in order to practice magic.</p>
+<h2>Constraints</h2>
+<p>For all subtasks, 1 ≤ <b>N</b> ≤ 1000, 1 ≤ <b>F</b> ≤ 1,000,000, 0 &amp;leq; <b>y</b> &amp;leq; <b>x</b> &amp;leq; <b>N</b>.
+</p><p>Subtask 1 (1%): Every tank is transparent.</p>
+<p>Subtask 2 (11%): 1 ≤ <b>N</b> ≤ 400, 1 ≤ <b>F</b> ≤ 10.</p>
+<p>Subtask 3 (31%): 1 ≤ <b>N</b> ≤ 400.</p>
+<p>Subtask 4 (21%): The tanks form a line.</p>
+<p>Subtask 5 (36%): No further constraints.</p>
+<h2>Sample Input</h2>
+<pre>
+5
+0
+0
+1
+1
+0
+1 2
+1 3
+3 4
+3 5
+5
+1 1
+4 2
+5 3
+3 0
+2 0
+</pre>
+<h2>Sample Output</h2>
+<pre>
+YES
+YES
+NO
+NO
+YES
+</pre>
+<p>Explanation:<br/>
+Fish 1 can choose {3} or {4}.<br/>
+Fish 2 can choose {1,2,3,4} or {1,3,4,5}.<br/>
+Fish 3 cannot stay because there are only 2 black tanks.<br/>
+Fish 4 cannot stay because there is no connected group of 3 transparent tanks.<br/>
+Fish 5 can choose {1,2}.<br/>
+<br/>
+</p>

@@ -1,0 +1,208 @@
+<p>JOI-kun lives in IOI city. He knows that it gets very hot throughout the year in IOI city.</p>
+<p>IOI city is a rectangular city of rectangular cells with with height <strong>H</strong> cells and width <strong>W</strong> cells. Of these cells, some are buildings, fields or walls. There are <strong>P</strong> buildings, numbered from 1 to <strong>P</strong>.</p>
+<p>JOI-kun can travel to the buildings and fields of IOI city. JOI-kun can travel from any cell to its adjacent cells (in other words, the cells that share an edge with the current cell). However, JOI-kun may not leave IOI city.</p>
+<p>JOI-kun must walk from building to building to complete a variety of errands. Although buildings have air-conditioning, fields do not. Since the sun is very strong, the fields are very hot and JOI-kun needs 1 unit of water to travel 1 cell in a field. Since there are no vending machines in fields, it is normal to carry a water bottle in IOI city. A water bottle of size <strong>x</strong> can contain at most <strong>x</strong> units of water. Since all buildings have a water supply, it is possible to refil water bottles at all buildings.</p>
+<p>It is inconvenient to have to carry a big water bottle. JOI-kun wants to mimimize the size of the water bottle he has to carry while moving between buildings. Help JOI-kun determine the minimum size of the water bottle he has to carry in order to move between any pair of buildings.</p>
+<p>You will be given a map of IOI city and <strong>Q</strong> queries. The <strong>j</strong><sup>th</sup> query (1 ≤ <strong>j</strong> ≤ <strong>Q</strong>) asks for the minimum size of the water bottle JOI-kun has to carry in order to move from building <strong>S<sub>i</sub></strong> to building <strong>T<sub>i</sub></strong>. Write a program to answer these queries.</p>
+
+<p>Read from standard input.</p>
+<ul>
+<li>The first line contains four integers <strong>H</strong>, <strong>W</strong>, <strong>P</strong> and <strong>Q</strong>. This means IOI city has height <strong>H</strong> and width <strong>W</strong> and contains <strong>P</strong> buildings. There will be <strong>Q</strong> queries.</li>
+<li>The next <strong>H</strong> lines contain the map of IOI city. On the rth line (1 ≤ <strong>r</strong> ≤- <strong>H</strong>), there are <strong>W</strong> characters. The cth character (1 ≤ <strong>c</strong> ≤ <strong>W</strong>) on each line represents the cell in IOI city that is at the rth row from the top and the cth column from the left. A '.' means that the cell is either a building or a field, and a '#' means that the cell is a wall.</li>
+<li>On the <strong>j</strong><sup>th</sup> line of the next <strong>P</strong> lines (1 ≤ <strong>j</strong> ≤ <strong>P</strong>), there are 2 integers, <strong>A<sub>j</sub></strong> and <strong>B<sub>j</sub></strong>. This means that building <strong>j</strong> is at the cell on the <strong>A<sub>j</sub></strong>th row from the top and the <strong>B<sub>j</sub></strong>th column from the left. It is guaranteed that the cell is a '.' on the map given above.</li>
+<li>On the <strong>i</strong><sup>th</sup> line of the next <strong>Q</strong> lines (1 ≤ <strong>i</strong> ≤ <strong>Q</strong>), there are 2 integers, <strong>S<sub>i</sub></strong> and <strong>T<sub>i</sub></strong>. This means that the <strong>i</strong><sup>th</sup> query asks for the minimum size of the water bottle JOI-kun has to carry in order to move from building <strong>S<sub>i</sub></strong> to building <strong>T<sub>i</sub></strong>.</li>
+</ul>
+
+<p>Print <strong>Q</strong> lines to standard output.</p>
+<p>On the <strong>i</strong><sup>th</sup> line (1 ≤ <strong>i</strong> ≤ <strong>Q</strong>), print the minimum size of the water bottle JOI-kun has to carry to move from building <strong>S<sub>i</sub></strong> to building <strong>T<sub>i</sub></strong>. If it is impossible to move from building <strong>S<sub>i</sub></strong> to building <strong>T<sub>i</sub></strong>, print -1.</p>
+
+<p>All test cases meet the following constraints.</p>
+<ul>
+<li>1 ≤ <strong>H</strong> ≤ 2 000.</li>
+<li>1 ≤ <strong>W</strong> ≤ 2 000.</li>
+<li>2 ≤ <strong>P</strong> ≤ 200 000.</li>
+<li>1 ≤ <strong>Q</strong> ≤ 200 000.</li>
+<li>1 ≤ <strong>A<sub>j</sub></strong> ≤ <strong>H</strong> (1 ≤ <strong>j</strong> ≤ <strong>P</strong>).</li>
+<li>1 ≤ <strong>B<sub>j</sub></strong> ≤ <strong>W</strong> (1 ≤ <strong>j</strong> ≤ <strong>P</strong>).</li>
+<li>(<strong>A<sub>i</sub></strong>, <strong>B<sub>i</sub></strong>) ≠ (<strong>A<sub>j</sub></strong>, <strong>B<sub>j</sub></strong>) (1 ≤ <strong>i</strong> &lt; <strong>j</strong> ≤ <strong>P</strong>).</li>
+<li>1 ≤ <strong>S<sub>i</sub></strong> &lt; <strong>T<sub>i</sub></strong> ≤ <strong>P</strong> (1 ≤ <strong>i</strong> ≤ <strong>Q</strong>).</li>
+</ul>
+
+<p>Subtask 1 (10 points):</p>
+<p>The following constraints are met.</p>
+<ul>
+<li><strong>H</strong> ≤ 200.</li>
+<li><strong>W</strong> ≤ 200.</li>
+<li><strong>P</strong> ≤ 200.</li>
+</ul>
+<p>Subtask 2 (30 points):</p>
+<p>The following constraints are met.</p>
+<ul>
+<li><strong>P</strong> ≤ 5 000.</li>
+<li><strong>Q</strong> = 1.</li>
+</ul>
+<p>Subtask 3 (30 points):</p>
+<p>The following constraints are met.</p>
+<ul>
+<li><strong>P</strong> ≤ 5 000.</li>
+<li><strong>Q</strong> ≤ 10 000.</li>
+</ul>
+<p>Subtask 4 (30 points):</p>
+<p>No further constraints.</p>
+
+<pre><code>5 5 4 4
+.....
+..##.
+.#...
+..#..
+.....
+1 1
+4 2
+3 3
+2 5
+1 2
+2 4
+1 3
+3 4
+</code></pre>
+
+<pre><code>3
+4
+4
+2
+</code></pre>
+
+<p>According to the input, the layout of IOI city is shown in the following grid. Black squares represent a wall and numbers represent the number of the building on the cell. Empty cells represent fields.</p>
+<p></p><table><tbody>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">1</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">3</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">2</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+</tbody></table>
+<p>For example, consider the path between buildings 2 and 4.</p>
+<p></p><table><tbody>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">1</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">3</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">2</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+</tr>
+</tbody></table>
+<p>If you do not want to pass by other buildings, the minimum number of fields and thus the minimum size of the bottle needed to travel from building 2 to building 4 is 6.</p>
+<p></p><table><tbody>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">1</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">4</td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">3</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">·</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">2</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;">&amp;FilledSmallSquare;</td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+<td style="border: 1px solid black; height: 30px; width: 30px; padding: 0; margin: 0; text-align: center;"></td>
+</tr>
+</tbody></table>
+<p>However, we can instead move from building 2 to 1, passing by 3 fields, and then move from building 1 to 4, passing by 4 fields. Thus, since we can refil the water bottle at building 1, the minimum size of the water bottle JOI-kun needs is 4. No other path requires a smaller water bottle.</p>
+
+<pre><code>5 5 3 2
+...#.
+..#..
+#....
+.##..
+...#.
+1 3
+5 2
+1 5
+1 2
+1 3
+</code></pre>
+
+<pre><code>-1
+7
+</code></pre>
+
+<p>In this test case, there is no way to move from building 1 to building 2.</p>

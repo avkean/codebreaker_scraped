@@ -1,0 +1,5 @@
+a, b = map(int, input().split())
+Yoshi = list(map(int, input().split()))
+b = pow(2, b, 676767676)
+Yoshi = sum(Yoshi)
+print((Yoshi * b) % 676767676)

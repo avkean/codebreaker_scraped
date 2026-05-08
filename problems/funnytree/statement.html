@@ -1,0 +1,42 @@
+<p> Orange is trying to find a permutation of nodes to represent a path around a tree. The tree has N nodes, and each edge has a weight. </p>
+<p> Let d(u,v) be the maximum of the edge weights of the edges between nodes u and v. </p>
+<p> Orange wants a long holiday to escape from his very annoying friends who try to read his whatsapp. 
+Help him find the time it takes him to travel around the tree, 
+formally the maximum value of Σ 2<sup>d(p<sub>i</sub>,p<sub>i-1</sub>)</sup> across 
+all permutations of vertices p<sub>1</sub>,p<sub>2</sub>,...,p<sub>N</sub>. (Note that Σ refers to the summation symbol) </p>
+<p> As this number could be large, output the result modulo 10<sup>9</sup>+7. </p>
+
+<p> First line contains 1 integer (2 ≤ N ≤ 100000) </p>
+<p>Each of the next N-1 lines contains 3 integers u (1 ≤ u ≤ N), v (1 ≤ v ≤ N) and w (0 ≤ w ≤ N), representing an edge from node u to node v weight w. </p>
+
+<p>Output the length of the longest path!</p>
+
+Subtask 1 (18 points): 0 ≤ w ≤ 0 <br/>
+Subtask 2 (21 points): 0 ≤ w ≤ 1 <br/>
+Subtask 3 (26 points): 0 ≤ w ≤ min(N, 30) <br/>
+Subtask 4 (35 points): 0 ≤ w ≤ N <br/>
+Subtask 5 (0 points): Sample testcases
+
+
+Input:<br/>
+5 <br/>
+1 2 0<br/>
+2 3 0<br/>
+3 4 0<br/>
+4 5 1<br/>
+
+Output:<br/>
+6<br/>
+
+Explanation:
+{4,5,3,2,1}
+
+Input:<br/>
+10<br/>2 1 1<br/>3 1 1<br/>1 4 0<br/>5 1 2<br/>6 4 1<br/>2 7 2<br/>8 4 2<br/>8 9 3<br/>6 10 0<br/>
+
+Output:<br/>
+42<br/>
+
+Well, orange really needed a stopper, and if this russian contest ex version can't stop someone then please let them claim their NOI first thanks :)
+
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

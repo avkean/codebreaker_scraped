@@ -1,0 +1,195 @@
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+<style>
+  table td, table th {
+    padding: 10px;
+    border: 1px solid white;
+  }
+  table {
+    border: 1px solid white;
+  }
+</style>
+
+<p>Dengklek has \(N\) ducks, numbered from \(0\) to \(N - 1\), on a number line. Initially, the \(i\)-th duck starts at position \(X[i]\) and has \(P[i]\) units of energy. Every second, the following happens simultaneously to all the ducks:</p>
+<ul>
+<li>If every duck has at least one unit of energy, then each duck:
+	<ol>
+<li>Moves one unit to the right (increase its position by one), and</li>
+<li>Spends one unit of energy.</li>
+</ol>
+</li>
+<li>Otherwise (at least one duck has zero energy), they all stop moving forever.</li>
+</ul>
+<p>There are also \(M\) seed piles, numbered from \(0\) to \(M - 1\), on the same number line. The \(j\)-th seed pile is at position \(Y[j]\) and weighs \(T[j]\) kilograms. When a duck arrives at a seed pile \(j\), it may eat some of the seeds. Formally, the duck will do the following:</p>
+<ul>
+<li>Eat \(x\) kilograms of the seeds where \(0 \le x \le \text{current weight of seeds}\). Note that \(x\) must be an integer.</li>
+<li>The duck's energy increases by \(x\).</li>
+<li>The seed pile's weight decreases by \(x\).</li>
+</ul>
+<p>Ducks can share seed piles (several ducks can eat from the same seed pile over time) and they coordinate their choices of how much to eat as to maximize their total moving time. Find the maximum number of seconds the ducks can continue moving under an optimal moving strategy.</p>
+
+<p>You should implement the following procedure.</p>
+<pre>
+long long max_movement(int N, int M, std::vector&lt;int&gt; X, std::vector&lt;int&gt; P, std::vector&lt;int&gt; Y, std::vector&lt;int&gt; T)
+</pre>
+<ul>
+<li>\(N\): The number of ducks.</li>
+<li>\(M\): The number of seed piles.</li>
+<li>\(X, P\): arrays of integers of length \(N\) describing the starting position and energy of the ducks.</li>
+<li>\(Y, T\): arrays of integers of length \(M\) describing the starting position and weight of the seed piles.</li>
+<li>This procedure should return one integer denoting the maximum number of seconds the ducks can continue moving under an optimal moving strategy.</li>
+<li>This procedure is called exactly once for each test case.</li>
+</ul>
+
+<ul>
+<li>\(1 \le N \le 100 \, 000\)</li>
+<li>\(1 \le M \le 100 \, 000\)</li>
+<li>\(0 \le X[i] \le 10^9\) for each \(i\) such that \(0 \le i &lt; N\)</li>
+<li>\(0 \le P[i] \le 10^9\) for each \(i\) such that \(0 \le i &lt; N\)</li>
+<li>\(0 \le Y[j] \le 10^9\) for each \(j\) such that \(0 \le j &lt; M\)</li>
+<li>\(0 \le T[j] \le 10^9\) for each \(j\) such that \(0 \le j &lt; M\)</li>
+<li>\(X[i] \neq X[j]\) for each \(i\) and \(j\) such that \(0 \le i &lt; j &lt; N\)</li>
+<li>\(Y[i] \neq Y[j]\) for each \(i\) and \(j\) such that \(0 \le i &lt; j &lt; M\)</li>
+<li>\(X[i] \neq Y[j]\) for each \(i\) and \(j\) such that \(0 \le i &lt; N\) and \(0 \le j &lt; M\)</li>
+</ul>
+
+<table>
+<thead>
+<tr>
+<th style="text-align:center">Subtask</th>
+<th style="text-align:center">Score</th>
+<th style="text-align:left">Additional Constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center">1</td>
+<td style="text-align:center">\(9\)</td>
+<td style="text-align:left">\(N = 1\)</td>
+</tr>
+<tr>
+<td style="text-align:center">2</td>
+<td style="text-align:center">\(12\)</td>
+<td style="text-align:left">\(M = 1\)</td>
+</tr>
+<tr>
+<td style="text-align:center">3</td>
+<td style="text-align:center">\(26\)</td>
+<td style="text-align:left">\(N \le 1 \; 000; M \le 1\; 000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">4</td>
+<td style="text-align:center">\(34\)</td>
+<td style="text-align:left">\(N \le 50 \; 000; M \le 50 \; 000\)</td>
+</tr>
+<tr>
+<td style="text-align:center">5</td>
+<td style="text-align:center">\(19\)</td>
+<td style="text-align:left">No additional constraints.</td>
+</tr>
+</tbody>
+</table>
+
+<h4>Example 1</h4>
+<p>Consider the following call.</p>
+<pre>
+max_movement(3, 5, [2, 7, 9], [4, 3, 5], [3, 8, 10, 6, 1], [2, 1, 2, 3, 3])
+</pre>
+<p>For this example, one of the ways to maximize the number of seconds the ducks move is as follows.</p>
+<ol>
+<li>At second \(1\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(3\) and eats \(1\) kilogram of seeds from seed pile \(0\). Duck \(0\) has \(4\) units of energy. Seed pile \(0\) has \(1\) kilogram of seeds remaining.</li>
+<li>Duck \(1\) moves to position \(8\) and does not eat any seeds. Duck \(1\) has \(2\) units of energy.</li>
+<li>Duck \(2\) moves to position \(10\) and does not eat any seeds. Duck \(2\) has \(4\) units of energy.</li>
+</ul>
+</li>
+<li>At second \(2\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(4\) and does not eat any seeds. Duck \(0\) has \(3\) units of energy.</li>
+<li>Duck \(1\) moves to position \(9\) and does not eat any seeds. Duck \(1\) has \(1\) unit of energy.</li>
+<li>Duck \(2\) moves to position \(11\) and does not eat any seeds. Duck \(2\) has \(3\) units of energy.</li>
+</ul>
+</li>
+<li>At second \(3\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(5\) and does not eat any seeds. Duck \(0\) has \(2\) units of energy.</li>
+<li>Duck \(1\) moves to position \(10\) and eats \(2\) kilogram of seeds from seed pile \(2\). Duck \(1\) has \(2\) units of energy. Seed pile \(2\) has no seeds remaining.</li>
+<li>Duck \(2\) moves to position \(12\) and does not eat any seeds. Duck \(2\) has \(2\) units of energy.</li>
+</ul>
+</li>
+<li>At second \(4\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(6\) and eats \(2\) kilogram of seeds from seed pile \(3\). Duck \(0\) has \(3\) units of energy. Seed pile \(3\) has \(1\) kilogram of seeds remaining.</li>
+<li>Duck \(1\) moves to position \(11\) and does not eat any seeds. Duck \(1\) has \(1\) unit of energy.</li>
+<li>Duck \(2\) moves to position \(13\) and does not eat any seeds. Duck \(2\) has \(1\) unit of energy.</li>
+</ul>
+</li>
+<li>At second \(5\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(7\) and does not eat any seeds. Duck \(0\) has \(2\) units of energy.</li>
+<li>Duck \(1\) moves to position \(12\) and does not eat any seeds. Duck \(1\) has \(0\) unit of energy.</li>
+<li>Duck \(2\) moves to position \(14\) and does not eat any seeds. Duck \(2\) has \(0\) unit of energy.</li>
+</ul>
+</li>
+</ol>
+<p>It can be proven that there is no eating strategy that will produce a more optimal result. Therefore, the procedure should return \(5\).</p>
+<h4>Example 2</h4>
+<p>Consider the following call.</p>
+<pre>
+max_movement(5, 1, [2, 3, 5, 1, 7], [6, 7, 4, 10, 2], [8], [27])
+</pre>
+<p>For this example, one of the ways to maximize the number of seconds the ducks move is as follows.</p>
+<ol>
+<li>At second \(1\), the following will happen.
+	<ul>
+<li>Duck \(4\) moves to position \(8\) and eats \(10\) kilogram of seeds from seed pile \(0\). Seed pile \(0\) has \(17\) kilogram of seeds remaining. Duck \(4\) now has \(11\) units of energy.</li>
+<li>The rest of the ducks increase their position by \(1\).</li>
+</ul>
+</li>
+<li>At second \(3\), the following will happen.
+	<ul>
+<li>Duck \(2\) moves to position \(8\) and eats \(7\) kilogram of seeds from seed pile \(0\). Seed pile \(0\) has \(10\) kilogram of seeds remaining. Duck \(2\) now has \(8\) units of energy.</li>
+<li>The rest of the ducks increase their position by \(1\).</li>
+</ul>
+</li>
+<li>At second \(5\), the following will happen.
+	<ul>
+<li>Duck \(1\) moves to position \(8\) and eats \(4\) kilogram of seeds from seed pile \(0\). Seed pile \(0\) has \(6\) kilogram of seeds remaining.</li>
+<li>The rest of the ducks increase their position by \(1\).</li>
+</ul>
+</li>
+<li>At second \(6\), the following will happen.
+	<ul>
+<li>Duck \(0\) moves to position \(8\) and eats \(5\) kilogram of seeds from seed pile \(0\). Seed pile \(0\) has \(1\) kilogram of seeds remaining.</li>
+<li>The rest of the ducks increase their position by \(1\).</li>
+</ul>
+</li>
+<li>At second \(7\), the following will happen.
+	<ul>
+<li>Duck \(3\) moves to position \(8\) and eats \(1\) kilogram of seeds from seed pile \(0\). Seed pile \(0\) has no seeds remaining.</li>
+<li>The rest of the ducks increase their position by \(1\).</li>
+</ul>
+</li>
+<li>At second \(11\), duck \(0\), \(1\), \(2\), and \(3\) will have no energy left.</li>
+</ol>
+<p>It can be proven that there is no eating strategy that will produce a more optimal result. Therefore, the procedure should return \(11\).</p>
+
+<p>Input Format:</p>
+<pre>
+N M
+X[0] P[0]
+X[1] P[1] 
+⋮
+X[N - 1] P[N - 1]
+Y[0] T[0]
+Y[1] T[1]
+⋮
+Y[M - 1] T[M - 1]
+</pre>
+<p>Output Format:</p>
+<pre>
+R
+</pre>
+<p>Here, \(R\) is the integer returned by <code>max_movement</code>.</p>

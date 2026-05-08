@@ -1,0 +1,42 @@
+<h2>Problem Description</h2>
+<p>
+	There is a street of length <i>L</i> meters stretching from left to right, and <i>N</i> lampposts, each occupying a different position along the street and an integer number of meters from the leftmost point on the street. You want to find out the positions of all lampposts. The lampposts are numbered 0 to <i>N</i>-1 from left to right. <b>It is guaranteed that lamppost 0 will be at the leftmost point on the street, and each lamppost will be an even number of meters away from the leftmost point on the street.</b>
+</p>
+<p>
+	However, as you do not like to walk, you will send Gug to do stuff instead. For a total of at most <i>Q</i> times, you may send Gug to a specific position an integer number of meters from the leftmost point on the street, and Gug will tell you the ID of the lamppost that is closest to him. If there is a tie, Gug will choose the one with the smaller ID.
+</p>
+<h2>Implementation Details</h2>
+<p>
+	This is a function call problem. You are tasked to implement one function.
+</p>
+<pre>void find_lampposts(int L, int N, int X[])</pre>
+<p>
+	The <code>find_lampposts</code> function will be called exactly once, indicating a street with <code>L</code> meters and <code>N</code> lampposts. You are to find out the positions of each individual lamppost and set <code>X[i]</code> to be the number of meters the <code>i</code>-th lamppost is from the leftmost point on the street.
+</p>
+<p>
+	You may call the following grader functions to find your answer.
+</p>
+<pre>int nearest_lamppost(int X)</pre>
+<p>
+	The <code>nearest_lamppost</code> function will return the ID of the nearest lamppost as seen from the position <code>X</code> meters from the leftmost point on the street. If there is a tie, it will return the one with the smaller ID. <code>X</code> must be between <code>0</code> and <code>L</code>.
+</p>
+<h2>Limits</h2>
+<p>Subtask 1 (16%): L = 100000, N = 2, Q = 100001.</p>
+<p>Subtask 2 (21%): L = 100000, N = 100, Q = 100001.</p>
+<p>Subtask 3 (20%): L = 100000, N = 2, Q = 20.</p>
+<p>Subtask 4 (43%): L = 100000, N = 1000, Q = 20000. See 'Scoring' for additional details.</p>
+<p>Subtask 5 (0%): Sample Testcases.</p>
+<h2>Scoring</h2>
+<p>Subtask 4 will be a special scoring subtask. The score you gain will be dependent on the number of queries you make. Let the number of maximum queries made be <i>q</i>.</p>
+<p>If <i>q</i> ≤ 7500, you will obtain 43 marks.</p>
+<p>If 7500 &lt; <i>q</i> ≤ 20000, you will obtain 40-30*((<i>q</i> - 7500) / 12500) marks.</p>
+<p>If <i>q</i> &gt; 20000, you will obtain 0 marks.</p>
+<h2>Grader Input</h2>
+<p>The first line of input will contain three integers, <i>L</i>, <i>N</i> and <i>Q</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, with the <i>i</i>th integer representing the position of the lamppost with ID <i>i</i>.</p>
+<h2>Grader Output</h2>
+<p>The grader output should contain one line with <i>N</i> integers, with the <i>i</i>th integer representing the reported position of the lamppost with ID <i>i</i>.</p>
+<p>The grader will also output the number of queries used.</p>
+<h2>Sample Input</h2>
+<pre>100000 5 100001
+0 22222 56124 88888 99954</pre>

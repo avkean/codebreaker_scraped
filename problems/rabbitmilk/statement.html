@@ -1,0 +1,24 @@
+<h2>Problem Description</h2>
+<p>White Rabbit is making milk! Black Rabbit is excited to try the new White Rabbit Milk launched at 7-11 stalls today. </p>
+<p>There are <em>N</em> stalls. Black Rabbit wants to choose a contiguous section (of at least size 1) of stores to buy Rabbit Milk, and the satisfaction he gains is the product of quality across all the stores. However, White Rabbit's Milk has inconsistent quality, and may even be zero or negative. Store i has quality A<sub>i</sub>. What is the maximum satisfaction he can gain?</p>
+<p>It is guaranteed that for any contiguous section of stalls, the absolute value of the product of their quality doesn't exceed 10<sup>17</sup>. </p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <em>N</em>. </p>
+<p>The next line contains N integers, describing the quality of Rabbit Milk, A<sub>i</sub>, of each store. </p>
+<h2>Output</h2>
+<p>The output should contain one integer, the maximum number of satisfaction Black Rabbit can gain.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤  N ≤ 1 000 000. -3 ≤ A<sub>i</sub> ≤ 3</p>
+<p>Subtask 1 (12%): N ≤ 400.</p>
+<p>Subtask 2 (36%): N ≤ 4000.</p>
+<p>Subtask 3 (8%):  A<sub>i</sub> ≥ 0.</p>
+<p>Subtask 4 (24%): A<sub>i</sub> ≠ 0.</p>
+<p>Subtask 5 (20%): No additional constraints.</p>
+<p>Subtask 6 (0%): Sample.</p>
+<h2>Sample Input</h2>
+<pre>7
+-1 2 -3 1 -2 0 3</pre>
+<h2>Sample Output</h2>
+<pre>12</pre>
+<h2>Explanation</h2>
+<p>If he takes the 2nd to 5th stalls, he gets a total of 12 satisfaction.</p>

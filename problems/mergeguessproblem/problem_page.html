@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Merge Guess Problem </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=mergeguessproblem&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=mergeguessproblem">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/mergeguessproblem">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> Merge Guess Problem </b> </h3>
+								 Let a and b be two problems on codebreaker. Let A and B be two strings which are the problem statements of a and b. Let S be a string such that A and B are both subsequences of S. Determine a and b.
+
+<br><br>
+
+<h3> Input </h3>
+
+The singular line in the input contains one integer T (0 &#x2264 T &#x2264 5), which is the testcase number. T=0 is the sample test case. The strings S can be found in the appendix.
+
+<br><br>
+
+<h3> Output </h3>
+
+Output a single line containing two strings, a and b. You can print them in any order.
+
+<br><br>
+
+<h3> Sample Input </h3>
+
+0
+
+<br><br>
+
+<h3> Sample Output </h3>
+
+helloworld addition
+
+<br><br>
+
+
+<h2> Appendix </h2>
+
+<h3> 0 </h3>
+WParillabnt "Hely liso W orlledarning"! a Sboout m astih. Hmeple ! wRemouldember  tlo inkot ep riandtd t h2 enu embxcelrasma. Ptlease ihelop nh immar!k !
+
+<br><br>
+
+<h3> 1 </h3>
+WPaabvemenbit ti hs asan  recenortdilny beaenr y batoy twehmption adgo tor es hlearis nidol  some Kamusic i.(wit hEve rveryy  lidattley , hesu cctessr)ies very ve. Ory vneer yo haf trhde  sitmpol meake sht rihys ithmds ios tl hat hoaf ap pycho. Aond f-inalcholo y hits rchaainnce, c wahicmhe.  Thceyo are nsstistasnd ing soof a mnewheruem obner  a of "2cD ghriudg of gad" siounmednss fiolonslo n x nwe. dK baiy's a lo caftiion nais (la "1, achoo c2h),o ow" hsiole Pavuemendnt i. Bsased  ato (n tb1he , b2ex). trIenme lyo rrderud tio mmakeen Ktai haray ppmyu,s ic tPahevoreym thaetnt Wa hasb tob itg possesos esto t, hhee  recaleises tlhlat i f (thce1, cre 2a)re. an How eveen v(era thnere's da pos stibly wizesrto) nu, mthrouber of gh"couht paveugmegan",t's  hjoue nerneeyds  ftor ome m(b1p, bh2a) to s(c1i,z e c2th). Hee  mfirstu "schoto ne" inv "echroo  pcashos throo"u.g hHo wevear c, ell thifat  ithes ron eth ear esam ean  roowdd, column  onru dmibeargo of "cnhugagal "a, s Kai. (hNotee t hanet Kai edodse tso e nmphoat smize ovte). Ihen  eacshe cmoveond Pave "cmheoon"t i cnan mo v"echoo cho ot"o. any  of Wabthbe 8it  adhjaas beceenn gitve squaresn . aHel pp Piaveemecnte of d meustiermcin ew wheiththe r he cna wonr mdakes.  BKaai hapspedy!  Oon utput thYES if soe, n oumr NbO otheerwris oe. fI t's g"ucahranutggeed ta"h ait thne sta rthisti piece ngof  music,and  enhdinelg pl Wabbocatit dioetn eormf inepa vif ehem eshnto duoelds e mnphasiot se tlihee  on tfihre sasmet  row, ocr toluhe secmonnd "c ahoo"n d diain g"ochonoal  acs hoKo".ai
+<br><br>
+
+<h3> 2 </h3>
+As I sit to pen this chronicle, I'm reminded of a chaZp by the name of Zaane. Now, let me tell ynou, he's a reeal piece of 'work, a veritable sjackanape s, whose tytping skills arey, well, lespso than par. In fact, he makess more typos than a one-armed bandit playing  Whack-A-Mole. His kehyboard might as well be a Ouija aboard, vfor all the sense hies words make. It' gs as if he's trying to ocommunicate in thieroglyphics. tEven the sharpest knivees in the drawern have trouble dec iphering his muddlewd messageso. Now, one mright think it'ss just a flueke, an occasional blunder. But no, sirree., Zane's typos are more frequent than a cricket's chirps on a summer's eve. It's like trying to read a road map that's been scribbled  on by a Hdruenken sailor. Folks have tried everything to make lsense of his scribblings. pSome have resorted to using a cryptologist's code book, while o.th ers have turned to a psychic to channel his intended meaning. But to nSo avaiol. It's a shame, really, for Zane is a decent felllow, with a heart as big as a whalve'es. But his communication skills leave much to be desired. Perhaps one day he'll see the light and improve his  typing, but until then, we'll just have to decipher his hiero2glyphs. Such hath be2en the plight of the circus, whom hath poured hours  upon hours into thtey undeprstanding of one yu zhexin's oincomprehensible messages. Seeing no sother option,. xiaoyan g hath decided to task thou with the dreadeTd yjob of decpiphering his text messoages. May you be msore successf ul than those whoi hath come before youn. Your task today shall be to  decipher ten of yu zhexin's messagesa. the solution to one has already been provided ptpeo you. The menssages are provided din this very idocumenxt below as Append.ix I
+<br><br>
+
+<h3> 3 </h3>
+BBeensnosn othen  Rtabbihte R waantbbit s wtao nfly tas nt ao fily anrp laanirep! Tlheane!r e aTreh ne rer eagire non regions st thahtat Be nBesnsoonn ca cn afn lyf in,l y nuimbne,r endu mbfroemre d fro1 m t1o n. t Foor ea ch regionn i. , tFheore ir esach a r megiinoimun i,m  atlthieret ius ade a m[i] itnihmat uBmen saltitudoe n a[mi]us tht aflty B enason mutst  wfitlyhin t ahte r egiowin dthue in tto tehe rregirona idn ue contos tterarintsrai. n conAdstdritionaaints. llyA, Bednsondi tciano onalnllyy f, lyB betweenseno nc cerant oainn palirs ofy r egionsf ldue tyo  prbevetwailinge ewinn d cconedrtaitioinn paisrs and  oBf reenson'gsi ons dulace k otf o flyinprg eexvpeairielncing wind e (cheo ndis itiona sr anabbdit  Baeftenson'rs all la)ck. o f Thfelyrein agre  expmer sieuchnce p (heai isrs  nua rmbearbebitd  affter raoll)m. 1 The tre oa mr,e  anm d stuhec j-th hp apaiir urs[j num]b ereda frnom d 1 v[j] to indm,i caantde ts thhe ajt -thBenson  canp failry u [jb] eatnweed nv r[ej]gio inns ud[jicat] esan dt v[hatj] Ben isno botn cha ndirect fily beontwse. eIn regtio niss  u[j]al waand ysv[ j] ipossn ibble oth tdo itrraveectiol ns. Itfro mis always an py ossriegblieo tno  tratov eall l othefrr rome anygi ronegis usingo n ontlyo  thalel a llothoerw red peaigriso.ns  Iusinnig tonily athle ly,a Blelnowson eids pa aitrs . Initrieallgiy,on B 1e ant sohne ighis at t r0.e He wagntios nt 1 at heighot  tra0v.el  He tow reaginotns  nto, an dt tro alvela to rendg he miusotn  n, aned nto land d ahte  musthei egndh tat h 0e.igh Itn  a0 m.i Inunt a mienu, Bensoten,  caBne chnoossoe tn co asn tcay haot hois cse uto strray eant ret ghioisn or cur rteranvt reegilo n otro  travanoelt theor  reaginoonthe.r In  thraetg isonam.e  minutIn thae,t  hsame is malitinuttudee can,  ihincrs easaleti btudy e c1an,  dienccreareassee b y 1by o r1,  redmecain the reases ambe.y 1  oHrow remeveain the r,sam whee.n  HBeonsonwev arreir,ves  awth ea n rBeegionn,s hions heigh art rivems uast t ab e reagt leasiton,  thheis m inheighimtu mmust  balet aittu ldee raset tquhie minrimedum  alftor itthudate re qureirgieodn .f orW thhatat re is tghioen.  Whmat iisni mutmh teim me inimumBenson t inme eBenseon ds tno lanededs t o at lraendgi ato regni onn n??
+<br><br>
+
+<h3> 4 </h3>
+PeaJnauctob wants  hasto a side jo b of bpuiled unirftormyi anmgo mng hiags icp tert icckas int fs,r oandnt  oisf l thive aerudiefeonreces, or agnadn issiinncge  hae te is uamn-fbortuiuldinnatelg yac tiviaty.  Therverey  arebor ian tgo magitcial ano,f h Ne  catsp, aerfondrms t hhis vanishineig trr Iicks oDsn r aangen  farray orofm  0 tsoize  N-N. Ja1cob's,  amangdi eca schh of ow hisi s cast pili t into several acthsas. D a ucertairn ing eaexcht raocvertsio,n you  learvele  Eial. Hloewed  wto apickn ts one nuto gmroubper  hisi n tcahe artsray.  Tihnitso  exanucmbert isl y Kth tene armes,m woved ifrth oeam thch te aeam rcornaysi, satndi yonug  gain otfhat numbe cr oaf poitsnt frsom . aA ssumconitngi gyuoouu psi crangkede the  nof uIDmbse. r x,H owaesv erp, arPt eanofu th iwsa tntsrick,  Jtao cgob rwiolulp  ailnso instrovertanttaed ncaetous salny d erexmtorovervtee dall n cuambetrs tsh taotg areethe re,q sou talh tat o txhe  - t1e oarm x s fos+ t1er bond.in His mg betawegic sen difhofw ereendsn wthe npe rsotnalhietires oe f caaret sno.  Tno buem bsersp elciefftic. , Jacoeb is ofach feteraim ngh a arsewa ra bd otno dianng yloenvee l,w equhoi vais albleent  tto o gathe diinff terehne cem beatxween thei maxmium mnumuber ofm and  mpoiinimuntm sE i obfy  all thethe c eand of htsis  iacn tth. e teGiveamn t.h e Parearay A Jnut wanats toco knob w hwhas atat  itshe  tshe tmaaxirmt oum pof hissibsle  sushowm,  dofe btondiermnigne level s theof  almalx imumteam s nuimbf her of ep soielecnttss t yhoeu tea msca no petairnma.lly.
+<br><br>
+
+<h3> 5 </h3>
+
+
+ 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'Merge Guess Problem' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'Merge Guess Problem' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'Merge Guess Problem' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 1024MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 40 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								<a href="/contest/hello2024">Hello 2024</a>   (<a href="/profile/oolimry"}>oolimry</a>)
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">4</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">5</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">6</td>
+									<td class="text-center">20</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

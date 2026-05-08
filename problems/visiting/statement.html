@@ -1,0 +1,34 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is going visiting! In the town that Gug lives in, there are a total of <i>N</i> houses and <i>N</i> - 1 roads, and each road <i>i</i> connects houses <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i>, taking <i>C<sub>i</sub></i> minutes to travel in either direction. It is guaranteed that it is possible to travel from each house to another directly or indirectly using these roads.
+</p>
+<p>
+	Gug needs to visit a total of <i>K</i> of these houses. The <i>i</i>th house that Gug needs to visit is house <i>V<sub>i</sub></i>, and Gug needs to visit all the houses in some order during the day. At the start of the day, Gug can choose any house to start at, and then must travel from house to house such that he reaches all the houses that he needs to visit at least once. Assuming it takes a negligible amount of time for Gug to do the actual visiting, and Gug can end the day at any house, what is the minimum amount of time required for Gug to complete his visits?
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>K</i>.</p>
+<p>The second line of input will contain <i>K</i> integers, representing the array <i>V</i>. <i>V</i> will not contain any number twice.</p>
+<p>The next <i>N</i> - 1 lines of input will contain three integers each, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> and <i>C<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the minimum amount of time, in minutes, Gug needs to complete his visiting.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤ C<sub>i</sub> ≤ 10<sup>9</sup>, 0 ≤ A<sub>i</sub>, B<sub>i</sub>, V<sub>i</sub> &lt; N.</p>
+<p>Subtask 1 (17%): 2 ≤ K ≤ N ≤ 8.</p>
+<p>Subtask 2 (20%): 2 ≤ K ≤ N ≤ 1000.</p>
+<p>Subtask 3 (15%): 2 ≤ N ≤ 200000, K = 2.</p>
+<p>Subtask 4 (22%): 2 ≤ K = N ≤ 200000.</p>
+<p>Subtask 5 (26%): 2 ≤ K ≤ N ≤ 200000.</p>
+<p>Subtask 6 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>7 3
+4 0 6
+0 2 4
+2 4 3
+4 5 2
+2 1 1
+1 3 5
+1 6 2</pre>
+<h2>Sample Output 1</h2>
+<pre>13</pre>
+<h2>Explanation</h2>
+<p>Gug visits 0, 4 then 6.</p>

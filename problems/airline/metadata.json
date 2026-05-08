@@ -1,0 +1,83 @@
+{
+  "slug": "airline",
+  "title": "airline",
+  "source_text": "JOISC 2018, Day 3",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    0,
+    22,
+    15,
+    63
+  ],
+  "editorials": [],
+  "no_acs": 12,
+  "tags": [
+    "Graph Theory",
+    "Information Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "101,118",
+    "2,9,16,17,21,27,31,34,35,36,38,44,59,62,64,65,67,68,70,77,79,82,83,84,86,87,89,91,92,94,95,96,98,99,102,104,107,116,117,126,127,131,133,134,135,137,138,139,141,145,150,151,156,163,167,172,175,178",
+    "1,2,3,4,9,11,15,16,17,19,20,21,23,27,28,31,34,35,36,38,40,42,43,44,45,51,55,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,74,77,79,80,82,83,84,85,86,87,88,89,91,92,93,94,95,96,97,98,99,100,102,103,104,106,107,110,111,112,113,115,116,117,125,126,127,128,130,131,132,133,134,135,136,137,138,139,140,141,143,144,145,146,147,148,150,151,152,153,154,156,158,159,163,165,167,168,169,171,172,175,176,178,179,180",
+    "5,6,7,8,10,12,13,14,18,22,24,25,26,29,30,32,33,37,39,41,46,47,48,49,50,52,53,54,56,57,73,75,76,78,81,90,105,108,109,114,119,120,121,122,123,124,129,142,149,155,157,160,161,162,164,166,170,173,174,177"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 180 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": "alice",
+  "name_b": "bob",
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:07:35Z",
+  "troll_flags": []
+}

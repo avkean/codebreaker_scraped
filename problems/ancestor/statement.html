@@ -1,0 +1,43 @@
+<h2>Problem Description</h2>
+<p>You are given a connected tree with <i>N</i> nodes and <i>N-1</i> edges, rooted at node 0.</p>
+<p>Rar the Cat wants you to answer <i>Q</i> queries regarding the tree. For each query, you will be provided with 2 integers, <i>X</i> and <i>K</i>. You are to output the <i>K<sup>th</sup></i> parent of the <i>X</i> node. In the event that node <i>X</i> does not have that many parent nodes, print -1 instead.</p>
+<h2>Limits</h2>
+<p>For all testcases, 0 ≤ <i>A</i>, <i>B</i> &lt; <i>N</i> and 0 &lt; <i>X</i> &lt; <i>N</i></p>
+<p>Subtask 1 (23%): 1 ≤ N ≤ 1000, 1 ≤ Q ≤ 5000</p>
+<p>Subtask 2 (28%): 1 ≤ N ≤ 100000, 1 ≤ Q ≤ 500000. However, each node can at most have 2 edges.</p>
+<p>Subtask 3 (49%): 1 ≤ N ≤ 100000, 1 ≤ Q ≤ 500000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The following <i>N-1</i> lines will contain 2 integers each, <i>A</i> and <i>B</i>. This denotes that there is an edge between node <i>A</i> and node <i>B</i>.</p>
+<p>As the resulting tree is guaranteed to be connected, do note that A will not be equal to B. Also, no two pairs of A and B will be the same.</p>
+<p>The next line of input will contain <i>Q</i>, the number of queries.</p>
+<p>The following <i>Q</i> lines will contain 2 integers each, <i>X</i> and <i>K</i>.</p>
+<h2>Output</h2>
+<p>You are to output <i>Q</i> lines of 1 integer each, one per query.</p>
+<p>For each query, you are to output the <i>K<sup>th</sup></i> parent of node <i>X</i>. Print -1 instead of node <i>X</i> does not have <i>K</i> parents.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>10
+0 1
+1 2
+2 3
+3 4
+4 5
+6 0
+7 2
+2 8
+3 9
+5
+5 3
+5 5
+7 2
+6 2
+8 2
+</pre>
+
+<pre>2
+0
+1
+-1
+1</pre>

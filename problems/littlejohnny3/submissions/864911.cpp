@@ -1,0 +1,2 @@
+#include<bits/stdc++.h>
+using namespace std;int main(){ios::sync_with_stdio(0);cin.tie(0);int q,k,a,b;cin>>q>>k;priority_queue<int>p;while(q--){cin>>a;if(a<2){cin>>b;if(b<k)p.push(b);}else{cout<<p.top()<<'\n';p.pop();}}}

@@ -1,0 +1,26 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+
+  //we want to use $x$ when using latex
+  window.MathJax.Extension.tex2jax["config"]["inlineMath"]=[["\\(","\\)"],["$","$"]];
+</script>
+
+<p>A prime number is a natural number which has exactly two distinct natural number divisors: $1$ and itself.</p>
+<p>The first prime number is $2$. Can you write a program that computes the $n$-th prime number?</p>
+<p>Since the answer may be large, you are only required to find the answer modulo $6$.</p>
+
+<ul>
+<li>$1 \leq n \leq 10^{14}$</li>
+</ul>
+
+<pre><code><span class="hljs-attribute">n</span>
+</code></pre>
+<p>A single integer representing the $n^{\text{th}}$ prime number modulo $6$.</p>
+
+<pre><code><span class="hljs-number">1</span>
+</code></pre>
+<pre><code><span class="hljs-number">2</span>
+</code></pre>
+<pre><code><span class="hljs-number">100000000000000</span>
+</code></pre>
+<pre><code><span class="hljs-number">5</span>
+</code></pre><p>The $10^{14}$-th prime number is $3475385758524527$. Don't forget to output the answer modulo $6$!</p>

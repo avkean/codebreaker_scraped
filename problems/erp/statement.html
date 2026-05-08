@@ -1,0 +1,58 @@
+<h2>Problem Description</h2>
+<p>It's the year 2300 and the Land and Transport Authority of Singapore (LTA Singapore) has decided to construct more roads to the city. However, roads now have Electronic Road Pricing (ERP) gantries which requires the drivers to pay a certain fee whenever they travel on this road. The ERP fee will be the same for both sides of traffic and all roads are bi-directional.</p>
+<p>Currently, roads are modelled as a graph of <i>N</i> nodes and <i>E</i> edges, with nodes being the intersection of roads/destinations and edges being the roads that all have a certain non-negative ERP fee (≥ $0). Nodes are labelled from <i>0</i> to <i>N-1</i> where node <i>0</i> represents the residential areas and node <i>N-1</i> represents the city.</p>
+<p>For simplicity, it is assumed that all traffic originate from node <i>0</i> and their destination is node <i>N-1</i> or vice-versa.</p>
+<p>LTA wants to build <i>one</i> more road and has shortlisted <i>K</i> possible pairs of nodes to construct a road between. It is guaranteed that there is no direct road connecting each pair of <i>K</i> nodes in the original graph.</p>
+<p>But, what use is there to construct a road that no one will use? It is known that Singaporeans are very prudent and will always travel the path of least cost. Thus, for each road that is shortlisted, LTA wants to know what is the maximum ERP fee they can set for that road such that the cost of travelling from the residential areas to the city is reduced.</p>
+<p>Do note that the ERP fee must be a non-negative integer and if setting the ERP fee at $0 will be unable to reduce the cost of travelling from the residential areas to the city, output -1 for that planned road instead.</p>
+<h2>Input</h2>
+<p>The first line of input consists of 2 integers, <i>N</i> followed by <i>E</i></p>
+<p>Subsequent <i>E</i> lines consist 3 integers per line, <i>A</i>, <i>B</i> and <i>F</i>, indicating that there is a road (edge) from node <i>A</i> to node <i>B</i> with an ERP fee of $<i>F</i></p>
+<p>There will not be repeated edges. Eg. there will not be more than one edge between any 2 nodes in the input.</p>
+<p>This will be followed by a line containing a single integer, <i>K</i>.</p>
+<p>Subsequent <i>K</i> lines will consist of 2 integers each, <i>X</i> and <i>Y</i>. This indicates that a road between node <i>X</i> and node <i>Y </i>is shortlisted.</p>
+<h2>Output</h2>
+<p>For each shortlisted road, print out the maximum ERP fee LTA can set such that the cost of travelling from node <i>0</i> to node <i>N-1</i> is reduced.</p>
+<p>If this is not possible, output -1 for that particular shortlisted road instead.</p>
+<h2>Limits</h2>
+<p>Each ERP fee of the original road will be an integer from 0 to 1000 (inclusive). However, the maximum ERP fee in your answer can exceed 1000.</p>
+<p>It is guaranteed that there is a indirect or direct path from the residential area to the city before the construction of the extra road.</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (37%): 2 ≤ <i>N</i> ≤ 50000, 1 ≤ <i>E</i> ≤ 100000, <i>K</i> = 1</p>
+<p>Subtask 2 (26%): 2 ≤ <i>N</i> ≤ 50000, <i>E</i> = <i>N-1</i>, <i>K</i> ≤ 100000. Furthermore, the original graph is guaranteed to be a line where there will be an edge from node <i>i</i> to node <i>i+1</i> for all 0 ≤ <i>i</i> &lt; <i>N-1</i></p>
+<p>Subtask 3 (37%): 2 ≤ <i>N</i> ≤ 50000, 1 ≤ <i>E</i> ≤ 100000, <i>K</i> ≤ 100000</p>
+<p>Subtask 4 (0%): Sample Testcases</p>
+<h2>Sample Input 1</h2>
+<pre>5 4
+0 1 1
+1 2 1
+2 3 1
+3 4 1
+12
+0 2
+0 3
+0 4
+1 3
+1 4
+2 0
+2 4
+3 0
+3 1
+4 0
+4 1
+4 2
+</pre>
+<h2>Sample Output 1</h2>
+<pre>1
+2
+3
+1
+2
+1
+1
+2
+1
+3
+2
+1
+</pre>

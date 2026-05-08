@@ -1,0 +1,30 @@
+<h2>Problem Description</h2>
+<p>Assume that you are the manager of Kitty Hotel, where they provide accommodation for cats on vacation. The hotel has <i>n</i> rooms in total, labelled from 1 to <i>n</i> for convenience.</p>
+<p>There is exactly 1 room in each floor, with the <i>i<sub>th</sub></i> room on the <i>i<sub>th</sub></i> floor. However, there is no booking system and the manager only manages the total number of cats that enter the hotel, making sure it is less than or equal to the number of rooms the hotel has.</p>
+<p>Each cat that enters the hotel will take the lift to a certain floor, <i>x</i>. If that floor is vacant, it will occupy that floor. However, if that floor isn't vacant, it will walk down the floors until it finds a floor that is vacant and occupy it. In the event that a cat reaches floor 1 and the room there is still occupied, it will then take the lift up to the <i>n<sub>th</sub></i> floor and continue walking downwards until it encounters a vacant floor.</p>
+<p>Given the number of cats, <i>c</i> and the floor each cat takes the lift to, determine which floor does it eventually occupy, provided that they arrive in chronological order.</p>
+<h2>Input</h2>
+<p>The first line of input will consists of 2 integers, <i>n</i> followed by <i>c</i></p>
+<p>Subsequent <i>c</i> lines will consist of 1 integer each, which is the floor the cat took the lift to.</p>
+<h2>Output</h2>
+<p>For each cat, output a single integer indicating the floor it eventually occupies.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (30%): 0 ≤ <i>n</i>, <i>c</i> ≤ 1000</p>
+<p>Subtask 2 (30%): 0 ≤ <i>n</i>, <i>c</i> ≤ 200000</p>
+<p>Subtask 3 (40%): 0 ≤ <i>n</i> ≤ 10000000, 0 ≤ <i>c</i> ≤ 2000000</p>
+<h2>Sample Input</h2>
+<pre>5 5
+2
+2
+2
+5
+5
+</pre>
+<h2>Sample Output</h2>
+<pre>
+2
+1
+5
+4
+3
+</pre>

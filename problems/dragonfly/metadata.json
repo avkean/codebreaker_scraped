@@ -1,0 +1,94 @@
+{
+  "slug": "dragonfly",
+  "title": "dragonfly",
+  "source_text": "NOI 2022 Qualification ( bensonlzl )",
+  "source_contest_link": "noi2022quals",
+  "authors": [
+    "bensonlzl"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 5.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    10,
+    10,
+    12,
+    12,
+    37,
+    16,
+    3,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 29,
+  "tags": [
+    "Data Structures",
+    "Graph Theory",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "79,78,76,70,65,59,48,42,35,32,27,23,21,10,9",
+    "17,20,38,41,54,59,62,64",
+    "12,14,15,21,30,31,47,63",
+    "1,2,11,39,42,48,50,55",
+    "1,19,22,24,25,27,34,43,50,74",
+    "2,11,39,42,48,55",
+    "1-79",
+    "78-79"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 79 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:18:40Z",
+  "troll_flags": []
+}

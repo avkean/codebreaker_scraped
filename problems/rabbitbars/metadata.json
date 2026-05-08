@@ -1,0 +1,97 @@
+{
+  "slug": "rabbitbars",
+  "title": "rabbitbars",
+  "source_text": "Dunjudge Archive  ( bensonlzl )",
+  "source_contest_link": null,
+  "authors": [
+    "bensonlzl"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    4,
+    9,
+    16,
+    17,
+    12,
+    15,
+    10,
+    17,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 36,
+  "tags": [
+    "Binary Search",
+    "Data Structures",
+    "Divide and Conquer",
+    "Dynamic Programming"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-2,67",
+    "3-7",
+    "8-13,65",
+    "14-19,65-66",
+    "1-2,20-27,65-67",
+    "1-7,20-38,65-67",
+    "8-19,39-50,65-67",
+    "1-67",
+    "65-67"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 67 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:05:58Z",
+  "troll_flags": []
+}

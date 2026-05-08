@@ -1,0 +1,101 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+<p><strong>The difference between Ninjas (easy) and Ninjas (hard) are the constraints of \(P\). </strong></p>
+
+<p>As we all know, Mr. Lim is a ninja. Due to the powers of shadow clone jutsu, he also happens to have \(N-1\) shadow ninjas that follow him around and mimic his actions. Mr. Lim is the ninja \(0\) and the other ninjas are numbered from \(1\) to \(N-1\). All the ninjas are on an infinitely sized grid, where ninja \(i\) initially stands at coordinates \((i,0)\).</p>
+<p>Mr. Lim will move a total of \(Q\) times. His moves are described by the string \(M\).</p>
+<p>Suppose that before the \(j\)-th move, Mr. Lim is currently at cell \((x,y)\). If \(M_j\) is equal to:</p>
+<ul>
+<li>\(\texttt{L}\): he will move to cell \((x-1,y)\);</li>
+<li>\(\texttt{R}\): he will move to cell \((x+1,y)\);</li>
+<li>\(\texttt{D}\): he will move to cell \((x,y-1)\);</li>
+<li>\(\texttt{U}\): he will move to cell \((x,y+1)\).</li>
+</ul>
+<p>After Mr. Lim has moved, ninja \(i\) (\(1 \le i \le N-1\)) will move to occupy the space originally occupied by ninja \((i-1)\). <strong>It is guaranteed that no two ninjas will be in the same position after everyone has moved.</strong></p>
+<p>The ninjas will perform high-fives based on a binary string \(P\) of length \(Q\). If \(P_j=\texttt{1}\), all ninjas (including Mr. Lim) will perform a high-five after the \(j\)-th move. All ninjas will high-five every ninja who is <strong>close</strong> to him. Two ninjas on \((x_a,y_a)\) and position \((x_b,y_b)\) respectively are <strong>close</strong> if \(|x_a-x_b|+|y_a-y_b|=1\).</p>
+<p>After all \(Q\) moves, you want to know for each ninja, how many times has he high-fived in total?</p>
+
+<ul>
+<li>\(1 \le N,Q \le 50\;000\)</li>
+<li>\(|M|=|P|=Q\)</li>
+<li>\(M_j \in \{\texttt{L},\texttt{R},\texttt{D},\texttt{U} \}\)</li>
+<li>\(P_j  \in \{\texttt{0}, \texttt{1}\} \)</li>
+</ul>
+
+<pre>
+N Q
+M<sub>1</sub>M<sub>2</sub>…M<sub>Q</sub>
+P<sub>1</sub>P<sub>2</sub>…P<sub>Q</sub>
+</pre>
+
+<p>Output \(N\) lines, where the \(i\)-th line is the number of high-fives by the \(i\)-th ninja.</p>
+
+<pre>
+<code>4 4
+LURD
+0101</code></pre>
+
+<pre>
+<code>3
+4
+4
+3</code></pre>
+
+<pre>
+<code>3 1
+U
+1</code></pre>
+
+<pre>
+<code>1
+2
+1</code></pre>
+<p>In the first sample, the number of high-fives by each ninja after each move is given by the following table.</p>
+<table>
+<tbody>
+<tr>
+<td> </td>
+<td>Move 2</td>
+<td>Move 4</td>
+</tr>
+<tr>
+<td>Ninja 0</td>
+<td>1</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Ninja 1</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Ninja 2</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Ninja 3</td>
+<td>1</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>

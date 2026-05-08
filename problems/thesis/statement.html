@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+            The lovely WrongAnswer is very fond of independent set problems. For his thesis defense in CTSC2017, he prepared a paper on independent sets.
+            <br/><br/>
+            One day, WrongAnswer decided he would use this paper to set a question. The question he eventually came up with was:
+            </p><ul>
+<li>Given a tree of \(n\) vertices \(T = (V, E)\) and an independent set \(I\), find the independent set whose lexicographical order is exactly \(k\) larger than \(I\).</li>
+</ul>
+            WrongAnswer asks you to test this problem for him. Here are some definitions that may be useful:
+            <ul>
+<li>An independent set \(I\) is a subset of \(V\) satisfying the condition that any two vertices in \(I\) are not adjacent in the tree. In other words, there are no two vertices \(x, y \in I\) with \((x, y) \in E\).</li>
+<li>Suppose you have two vertex sets \(A, B\). Let the vertex indices in \(A\) be \(a_1, a_2, \ldots, a_{|A|}\) in ascending order; and similarly, let the indices in \(B\) be \(b_1, b_2, \ldots, b_{|B|}\) in ascending order. Then, \(A\) is lexicographically smaller than \(B\) if on the lowest \(i\) where \(a_i\) and \(b_i\) differ, \(a_i &lt; b_i\).</li>
+</ul>
+            If all independent sets of \(T\) were sorted lexicographically under these definitions, \(I\) would be the \(x^{th}\) set in the order. Output the \((x + k)^{th}\) set in the order, or the empty set if no such set exists.
+        
+        
+        \(1 \leq n \leq 10^6\)<br/>
+        \(1 \leq k \leq 10^{18}\)
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtasks #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>6</td>
+<td>\(1 \leq n \leq 20\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>17</td>
+<td>\(1 \leq n \leq 2000\)<br/>\(1 \leq k \leq 10000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>21</td>
+<td>\(1 \leq n \leq 2000\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>27</td>
+<td>The tree is a line; every vertex has degree at most 2.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>29</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+
+<p>
+            The first line contains one integer \(n\).
+<br/><br/>
+The second line contains one integer \(k\).
+<br/><br/>
+The third line contains \(n - 1\) integers, the \(i^{th}\) of which represents the first endpoint of the \(i^{th}\) edge (vertices 0-indexed).
+<br/><br/>
+The fourth line contains \(n - 1\) integers, the \(i^{th}\) of which represents the second endpoint of the \(i^{th}\) edge.
+<br/><br/>
+The fifth line contains one integer \(|I|\), the size of \(I\).
+<br/><br/>
+The sixth line contains \(I\) integers \(I_1, I_2, \ldots, I_{|I|}\), representing the elements of \(I\). It is guaranteed that \(I\) is a valid independent set.
+        </p>
+
+<p>
+            Let your answer be the independent set \(S\) (If there is no valid \(S\), let \(S = \emptyset\)). Output one line containing \(|S|\) integers, the elements of \(S\) in ascending order.</p>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>10
+                    4<br/>
+                    0 1 1 1 1 4 0 7 0<br/>
+                    1 2 3 4 5 6 7 8 9<br/>
+                    3<br/>
+                    5 8 9</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>6 7 9</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

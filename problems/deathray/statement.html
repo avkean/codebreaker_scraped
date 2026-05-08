@@ -1,0 +1,53 @@
+<h2>Problem Statement</h2>
+<p>The nefarious Physicist S has constructed a death ray! Being the evil mastermind he is, he has gathered <i>N</i> willing volunteers to test the death ray.</p>
+<p>The <i>N</i> volunteers stand in a line, each of them having life <i>L<sub>i</sub></i>.</p>
+<p>Physicist S will perform <i>Q</i> actions. There are two actions he can perform:</p>
+<ul>
+<li>hit all N volunteers with the death ray at power <i>P<sub>i</sub></i>, making each of them lose <i>P<sub>i</sub></i> life. If a volunteer has no life remaining, he faints.</li>
+<li>give the conscious (i.e. not fainted) volunteer with the least life a drink which restores <i>D<sub>i</sub></i> life. If all volunteers are unconscious, this operation has no effect. If multiple volunteers have the same amount of life, it is effective on any one of them (it can be shown that this does not affect final result).</li>
+</ul>
+<p>His supervisor, H, is trying to determine the number of volunteers they have to send to the hospital after the experiment (i.e. the number of volunteers who will faint during the course of the experiment). Code a program to help her!</p>
+<h2>Input</h2>
+<p>The first line of input contains two integers, <i>N</i> and <i>Q</i>.</p>
+<p>The next line of input contains <i>N</i> integers, representing the array L.</p>
+<p>The next Q lines of input indicate Physicist S's actions. They contain a character <i>C<sub>i</sub></i> and an integer as follows:</p>
+<ul>
+<li><i>C<sub>i</sub></i> = 'A' will be followed by an integer <i>P<sub>i</sub></i>. This indicates an attack operation with the death ray at power <i>P<sub>i</sub></i>.</li>
+<li><i>C<sub>i</sub></i> = 'B' will be followed by an integer <i>D<sub>i</sub></i>. This indicates a healing operation which restores <i>D<sub>i</sub></i> life to the conscious volunteer with least life, if such a volunteer exists.</li>
+</ul>
+<h2>Output</h2>
+<p>The first and only line of output should contain a single integer, denoting the number of volunteers who faint during the experiment.</p>
+<h2>Limits</h2>
+<p>For all subtasks, 1 ≤ <i>N</i>, <i>Q</i> ≤ 100000 and 1 ≤ <i>L<sub>i</sub></i>, <i>P<sub>i</sub></i>, <i>D<sub>i</sub></i> ≤ 10<sup>9</sup>. <i>C<sub>i</sub></i> will be either 'A' or 'B'.</p>
+<p>Subtask 1 (30%): <i>N</i>, <i>Q</i> ≤ 1000</p>
+<p>Subtask 2 (10%): <i>C<sub>i</sub></i> = 'A' for all updates.</p>
+<p>Subtask 3 (20%): Physicist S fires his death ray at most 10 times.</p>
+<p>Subtask 4 (40%): No additional constraints.</p>
+<p>Subtask 5 (0%): Sample test cases.</p>
+<h2>Sample Input</h2>
+<pre>
+5 7
+1 2 3 4 5
+A 1
+B 3
+A 2
+B 2
+A 2
+B 3
+A 1
+</pre>
+<h2>Sample Output</h2>
+<pre>
+4
+</pre>
+<h2>Explanation</h2>
+<p>Health after each operation is indicated below. Bold indicates the person healed on a type B operation. A person with 0 health has fainted.</p>
+<ol>
+<li>0 1 2 3 4</li>
+<li>0 <b>4</b> 2 3 4</li>
+<li>0 2 0 1 2</li>
+<li>0 2 0 <b>3</b> 2</li>
+<li>0 0 0 1 0</li>
+<li>0 0 0 <b>4</b> 0</li>
+<li>0 0 0 3 0</li>
+</ol>

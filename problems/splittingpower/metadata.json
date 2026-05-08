@@ -1,0 +1,91 @@
+{
+  "slug": "splittingpower",
+  "title": "splittingpower",
+  "source_text": "AOI 2024 Day 2 ( shoryu386 )",
+  "source_contest_link": "aoi24d2open",
+  "authors": [
+    "shoryu386"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 2048,
+  "subtask_scores": [
+    0,
+    9,
+    14,
+    32,
+    45
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1RLReFwMFKfzXqUzVAcI5ToYMzDfbvanT/view?usp=sharing"
+  ],
+  "no_acs": 20,
+  "tags": [
+    "Data Structures",
+    "Dynamic Programming",
+    "Greedy",
+    "Math"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-4",
+    "1,5-10",
+    "2,11-20",
+    "3,21-35,56-57,61-62",
+    "1-70"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 70 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:13:11Z",
+  "troll_flags": []
+}

@@ -1,0 +1,64 @@
+<h2>Problem Description</h2>
+<p>Rar lives in a town with <i>N</i> blocks and <i>E</i> roads connecting two blocks <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i>.</p>
+<p>To be healthy, Rar has created an exercise regime for himself, lasting <i>D</i> days. Each day, Rar will travel a route from block <i>X<sub>i</sub></i> to block <i>Y<sub>i</sub></i>. A valid route is defined as a sequence of blocks, starting with <i>X<sub>i</sub></i> and ending with <i>Y<sub>i</sub></i>, such that Rar will travel from one block to the next in order.</p>
+<p>Rar is weird. On some days, he feels like picking a route with an <i>odd</i> number of roads, and on other days he feels like picking one with an <i>even</i> number of roads.</p>
+<p>For each day, help Rar determine whether there exists an odd and/or even length path from his designated start and end blocks.</p>
+<h2>Input</h2>
+<p>The first line of input will contain three integers, <i>N</i>, <i>E</i> and <i>D</i>.</p>
+<p>The next <i>E</i> lines of input will contain two integers each, <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i>.</p>
+<p>The next <i>D</i> lines of input will contain two integers each, <i>X<sub>i</sub></i> and <i>Y<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>For each day, the output should contain a string ("odd", "even", "none" or "both"), describing the parity of the available paths.</p>
+<h2>Limits</h2>
+<p>0 ≤ A<sub>i</sub>, B<sub>i</sub>, X<sub>i</sub>, Y<sub>i</sub> &lt; N.</p>
+<p>Subtask 1 (15%): 1 ≤ N, E ≤ 1000. 1 ≤ Q ≤ 10<sup>6</sup>.</p>
+<p>Subtask 2 (16%): 1 ≤ N, E ≤ 500000. Q = 1.</p>
+<p>Subtask 3 (20%): 1 ≤ N ≤ 500000. 1 ≤ Q ≤ 10<sup>6</sup>. E = N - 1. The graph is a <b>tree</b>.</p>
+<p>Subtask 4 (23%): 1 ≤ N ≤ 500000. 1 ≤ Q ≤ 10<sup>6</sup>. E = N. The graph is connected. </p>
+<p>Subtask 5 (26%): 1 ≤ N, E ≤ 500000. 1 ≤ Q ≤ 10<sup>6</sup>.</p>
+<p>Subtask 6 (0%): Sample Testcases.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>
+6 5 3
+0 1
+1 5
+1 2
+2 4
+2 3
+3 5
+2 1
+1 4
+</pre>
+
+<pre>
+odd
+odd
+even
+</pre>
+<h2>Sample Testcase 2</h2>
+
+<pre>
+9 8 5
+0 1
+1 2
+4 7
+4 5
+5 6
+5 8
+6 7
+0 2
+3 7
+1 2
+5 7
+4 5
+3 0
+</pre>
+
+<pre>
+none
+both
+even
+odd
+none
+</pre>

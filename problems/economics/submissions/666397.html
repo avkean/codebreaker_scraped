@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/economics"> economics </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/Shadow1"> Shadow1 </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2025-05-14 01:05:35 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.01 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>7.6 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>x = int(input())
+
+if x == 1:
+	print(&#34;&#34;&#34;A government makes rational spending decisions on quantity of food vouchers by considering the cost and benefits, constraints and intended and unintended consequences of such actions.
+
+The benefits on providing a larger quantity of food vouchers is the improved equity within the society as those of lower income will be able to afford food easier due to the aid of food vouchers, and food is an necessity as humans need to consume it to survives. The other benefit is the increase in consumer surplus as consumers are paying lesser money in order to obtain the food, hence improving their well being. The costs include the monetary costs of providing such quantities of food vouchers, such as Italy spend $400 million to give food vouchers to the households. There is also opportunity costs associated with the decision as such large amount of money could have been used in other areas such as building more hospitals to combat against disease outbreaks like COVID or schools to improve education quality and quantity which will also benefit society as it meets their needs.
+
+The constraints with such a decision is the monetary constraints associated with providing such amount of vouchers since there is limited government budget. Providing a large quantity of food vouchers may cause a large strain on the budget or cause them to have to tap into their reserves. The government would then have to try and regain the spent expenditure through higher taxes on citizens or have to borrow more money which would lead to greater public dept.
+
+The intended consequences of such a decision would be the cost and benefits. The unintended consequences would be the increase in taxes of the people or greater public dept. Providing a large amount of food vouchers may also disincentivise people from working as hard to earn more money to survive as through the food vouchers, they will be able to achieve their basic needs of food and water and may be contended with what they have. This may lead to a less efficient workforce and impacting the productive capacity of the country. If they provide too less of food vouchers, inequity may also be bigger due to lower income being unable to afford the increasing food prices, and protests or riots may occur along with political dissatisfaction.
+
+Therefore, when deciding to provide the quantity of food vouchers, the government should consider the costs and benefits, constraints along with intended and unintended consequences. The government will only decide to provide more quantity of food vouchers if the marginal social benefit (such as lower prices) (MSB) outweighs the marginal social costs (such as opportunity costs to build hospitals) (MSC). It will provide food vouchers at Qs, where MSB = MSC in fig 1 in order to maximise societal well being with its given constraints.
+
+Subsidies and price ceilings are both methods that can lead to lower equilibrium price of food hence making them more affordable. But they each have their own shortcomings.
+
+An indirect subsidies to stall owners will lower the costs of production of the stall owners as part of their expenses will be paid for by the government. This will allow the food stalls to be more willing and able to produce more food as they wish to profit maximise. As such, supply of food will increase from S0 to S0 + subsidy as illustrated by a rightward shift of the supply curve from S0 to S0 + tax in Fig 1
+
+There is thus a surplus of food due to the increased supply as illustrated in the distance Q0Q1 - This thus will contribute to a downward pressure on price, hence decreasing the price of food from P0 to P1. This decrease in price would thus make it more affordable for households.
+
+To evaluate, such solutions may be unfeasible in the long run as it does not tackle the root causes in food shortage could be due to soaring net prices, etc in the long run. It also increases the strain on government budget as the subsidies cost a significant amount. There will thus be a limit to how long the government is able to sustain such schemes without introducing an increase in taxes or getting into greater dept.
+
+The price ceiling is implemented at a price below the equilibrium price of food P0, as illustrated by Pceiling in Fig 2.
+
+The government sets a legal limit to the price of the good P0, hence suppliers are unable to sell the good above the set pric. This will thus ensure lower than equilibrium prices at Pceiling allowing more households to purchase the food at lower prices hence improving food affordability. However it does cause a shortage as shown by the distance QsQd, and producers may not be willing to produce more than Qs units due to the low price they can charge. There is also a dead weight loss to society illustrated by the area XE0Y0 due to the shortage of food QsQd as producers are unwilling to sell at Pceiling for quantity more than Qs.
+
+To evaluate, there can also be emergence of black markets where people purchase the goods at Pceiling and sells the good at PB, the maximum price the consumer is willing to pay for. As such the black market sellers will gain a revenue of PBBAPceiling. This will also promote greater inequality as those who are more willing and able to pay for food will attain it over those who may need it most.
+
+In conclusion, both subsidies to stall owners and price ceiling are able to afford the food, but depending on the governments level of budget, one of the strategies will be more appropriate. If the government has high budget, they can afford to provide more subsidies to stall owners for longer periods of time, without having to deal with side effects of deadweight loss and black markets for price ceiling. However, if they have low budget, a subsidy may not be sustainable in the long run and a price ceiling may be the most suitable solution to make good affordable with their given resources.
+&#34;&#34;&#34;)
+else:
+	print(&#34;&#34;&#34;People may not excercise physically at socially optimal level due to positive externalities in consumption of excercising and imperfect information about excercising.
+
+In a logical person who wishes to maximise their welfare, consumers (people) will excercise at Qp, where their marginal private benefits (MPB) such as healtheir body is equals to their maginal private costs (MPC), which is the monetary and opportunity costs of going to the gym or time spent excercising. However, there is positive externalities in consumption for physical excercise as it would lead to people to stay healthy and prevent them from falling sick. This will reduce the healthcare costs for everyone as there will be lesser strain on the healthcare sys&#34;&#34;&#34;+&#34;&#34;&#34;tem from sick people. As such there is a marginal external benefit (MEB) leading to a divergence between the marginal social benefit (MSB) and MPB. Hence, the socially optimal level of consumption will be at Qs where MSB = marginal social costs (MSC). There is thus an underconsumption of physical excercises by QpQs units. Society would be bette off if people excercised more. The potential gain in societal welfare would be area AQPQsE1 whereas the net loss to society would be smaller area E0E1QsQp. This will thus mean society incur a deadweight loss of area AE0E1 as it is the potential net benefit it could have gained if people internalised the external benefit and reduced their underconsumption of physical excercises. There is thus allocative inefficiency leading to market failure due to the deadweight loss and the government would have to intervene the market for socially optimal consumption of excercising.
+
+There is also imperfect information of physical excercising and people may not know the true benefits of excercising such as how it can significantly reduce their chances of falling ill. As such their perceived benefit of excercising, MPBperceived would diverge from their actual benefit from physical excercises MPB actual MPBperceived &lt; MPBactual. A logical consumer would excercise at Qp where MPBpercied = MPC where as one that has perfect knowledge would excercise at Qa where MPBactual = MPC as shown in Fig 2. There is thus an underconsumption of excercising as shown by QpQa, leading to a deadweight loss of area ABC. This will further cause allocative inefficiency forcing the government to intervene.
+
+In conclusion, the government intervenes due to positive externalities in consumption and imperfect information of physical excercises.
+
+The policies to address the market failure associated with physical excercises and should target the 2 root causes of market failure namely the positive externalities in consumption and the imperfect information. Hence this essay will cover subsidy scheme and public education in addressing the market failure.
+
+A government can engage in a subsidy providing a direct subsidy to people in order to increase their MPB as shown by upward shift of MPB from MPB to MPB + subsidy in figure 1. The subsidy should be equal to the MEC at the socially optimal level of consumption at Qs so that MPC + subsidy coincides with the MSC at Qs leading to socially optimal amount of excercises being consumed. The reason for the increase in MPB is because the people excersising now gain both their original MPB of becoming healthier along with the addition benefit of monetary credits given by subsidy when excercising. Such subsidy if successful, will completely eliminate the deadweight loss AE0E1, allowing for allocative efficiency and stopping market failure.
+
+To evaluate, it is difficult for the government of etsimate the exact monetary value of of MEB, which is the controlled healthcare costs for everyone due to less people falling sick and getting healtheir for excercising. There is too many variable factors that assigning accurate monetary value to the MEB at socially optimal level Qs is not very feasible leading to under or over subsidisation of physical activity. The deadweight loss would not be completely eliminated and allocative inefficiency along with market failure will still exist as a result.
+
+Another policy that should be considered is public education and campaigning such as implementing events to encourage people to excercise more or paying celebrities to advocate for people to excercise more and explain its benefits. Such campaigns would lead to people being more aware of the actual benefits associated with physical excercises and reduces the imperfect information and change their mindsets. The MPBperceived of physical excercises will thus shift towards the MPBactual of physical excercises for consumers in Figure 2. This will thus reduce the deadweight loss area ABC leading to lesser allocative inefficiency and addressing market failure. If successful, the effects of such schemes would be long lasting as people all start to realise the positive impacts of doing more physical excercises due to the change in their mindsets.
+
+To evaluate, such strategy may take a long period of time before being effective due to people being unwilling to change their mindsets in the short run. The effectiveness would also be dependent on the people themselves as they are the ones who decide if they will start excercising more even if they have perfect information.
+
+In conclusion, subsidies and public education are both effective schemes in addressing the market failure associated with excercises. Regarding which policy is better would have to depend on the root causes of market failure itself. If the root cause is the country is not well informed about actual benefits of excercising, public education would be more suitable. But if the public is already well informed about the true benefits such as the case for developed countries, a subsidy is not only more feasible due to larger budget, but likely more effective as the root cause of market failure will likely come from the positive externalities in consumption.
+&#34;&#34;&#34;)
+</textarea> 
+							<p id="codestorage" hidden>x = int(input())
+
+if x == 1:
+	print(&#34;&#34;&#34;A government makes rational spending decisions on quantity of food vouchers by considering the cost and benefits, constraints and intended and unintended consequences of such actions.
+
+The benefits on providing a larger quantity of food vouchers is the improved equity within the society as those of lower income will be able to afford food easier due to the aid of food vouchers, and food is an necessity as humans need to consume it to survives. The other benefit is the increase in consumer surplus as consumers are paying lesser money in order to obtain the food, hence improving their well being. The costs include the monetary costs of providing such quantities of food vouchers, such as Italy spend $400 million to give food vouchers to the households. There is also opportunity costs associated with the decision as such large amount of money could have been used in other areas such as building more hospitals to combat against disease outbreaks like COVID or schools to improve education quality and quantity which will also benefit society as it meets their needs.
+
+The constraints with such a decision is the monetary constraints associated with providing such amount of vouchers since there is limited government budget. Providing a large quantity of food vouchers may cause a large strain on the budget or cause them to have to tap into their reserves. The government would then have to try and regain the spent expenditure through higher taxes on citizens or have to borrow more money which would lead to greater public dept.
+
+The intended consequences of such a decision would be the cost and benefits. The unintended consequences would be the increase in taxes of the people or greater public dept. Providing a large amount of food vouchers may also disincentivise people from working as hard to earn more money to survive as through the food vouchers, they will be able to achieve their basic needs of food and water and may be contended with what they have. This may lead to a less efficient workforce and impacting the productive capacity of the country. If they provide too less of food vouchers, inequity may also be bigger due to lower income being unable to afford the increasing food prices, and protests or riots may occur along with political dissatisfaction.
+
+Therefore, when deciding to provide the quantity of food vouchers, the government should consider the costs and benefits, constraints along with intended and unintended consequences. The government will only decide to provide more quantity of food vouchers if the marginal social benefit (such as lower prices) (MSB) outweighs the marginal social costs (such as opportunity costs to build hospitals) (MSC). It will provide food vouchers at Qs, where MSB = MSC in fig 1 in order to maximise societal well being with its given constraints.
+
+Subsidies and price ceilings are both methods that can lead to lower equilibrium price of food hence making them more affordable. But they each have their own shortcomings.
+
+An indirect subsidies to stall owners will lower the costs of production of the stall owners as part of their expenses will be paid for by the government. This will allow the food stalls to be more willing and able to produce more food as they wish to profit maximise. As such, supply of food will increase from S0 to S0 + subsidy as illustrated by a rightward shift of the supply curve from S0 to S0 + tax in Fig 1
+
+There is thus a surplus of food due to the increased supply as illustrated in the distance Q0Q1 - This thus will contribute to a downward pressure on price, hence decreasing the price of food from P0 to P1. This decrease in price would thus make it more affordable for households.
+
+To evaluate, such solutions may be unfeasible in the long run as it does not tackle the root causes in food shortage could be due to soaring net prices, etc in the long run. It also increases the strain on government budget as the subsidies cost a significant amount. There will thus be a limit to how long the government is able to sustain such schemes without introducing an increase in taxes or getting into greater dept.
+
+The price ceiling is implemented at a price below the equilibrium price of food P0, as illustrated by Pceiling in Fig 2.
+
+The government sets a legal limit to the price of the good P0, hence suppliers are unable to sell the good above the set pric. This will thus ensure lower than equilibrium prices at Pceiling allowing more households to purchase the food at lower prices hence improving food affordability. However it does cause a shortage as shown by the distance QsQd, and producers may not be willing to produce more than Qs units due to the low price they can charge. There is also a dead weight loss to society illustrated by the area XE0Y0 due to the shortage of food QsQd as producers are unwilling to sell at Pceiling for quantity more than Qs.
+
+To evaluate, there can also be emergence of black markets where people purchase the goods at Pceiling and sells the good at PB, the maximum price the consumer is willing to pay for. As such the black market sellers will gain a revenue of PBBAPceiling. This will also promote greater inequality as those who are more willing and able to pay for food will attain it over those who may need it most.
+
+In conclusion, both subsidies to stall owners and price ceiling are able to afford the food, but depending on the governments level of budget, one of the strategies will be more appropriate. If the government has high budget, they can afford to provide more subsidies to stall owners for longer periods of time, without having to deal with side effects of deadweight loss and black markets for price ceiling. However, if they have low budget, a subsidy may not be sustainable in the long run and a price ceiling may be the most suitable solution to make good affordable with their given resources.
+&#34;&#34;&#34;)
+else:
+	print(&#34;&#34;&#34;People may not excercise physically at socially optimal level due to positive externalities in consumption of excercising and imperfect information about excercising.
+
+In a logical person who wishes to maximise their welfare, consumers (people) will excercise at Qp, where their marginal private benefits (MPB) such as healtheir body is equals to their maginal private costs (MPC), which is the monetary and opportunity costs of going to the gym or time spent excercising. However, there is positive externalities in consumption for physical excercise as it would lead to people to stay healthy and prevent them from falling sick. This will reduce the healthcare costs for everyone as there will be lesser strain on the healthcare sys&#34;&#34;&#34;+&#34;&#34;&#34;tem from sick people. As such there is a marginal external benefit (MEB) leading to a divergence between the marginal social benefit (MSB) and MPB. Hence, the socially optimal level of consumption will be at Qs where MSB = marginal social costs (MSC). There is thus an underconsumption of physical excercises by QpQs units. Society would be bette off if people excercised more. The potential gain in societal welfare would be area AQPQsE1 whereas the net loss to society would be smaller area E0E1QsQp. This will thus mean society incur a deadweight loss of area AE0E1 as it is the potential net benefit it could have gained if people internalised the external benefit and reduced their underconsumption of physical excercises. There is thus allocative inefficiency leading to market failure due to the deadweight loss and the government would have to intervene the market for socially optimal consumption of excercising.
+
+There is also imperfect information of physical excercising and people may not know the true benefits of excercising such as how it can significantly reduce their chances of falling ill. As such their perceived benefit of excercising, MPBperceived would diverge from their actual benefit from physical excercises MPB actual MPBperceived &lt; MPBactual. A logical consumer would excercise at Qp where MPBpercied = MPC where as one that has perfect knowledge would excercise at Qa where MPBactual = MPC as shown in Fig 2. There is thus an underconsumption of excercising as shown by QpQa, leading to a deadweight loss of area ABC. This will further cause allocative inefficiency forcing the government to intervene.
+
+In conclusion, the government intervenes due to positive externalities in consumption and imperfect information of physical excercises.
+
+The policies to address the market failure associated with physical excercises and should target the 2 root causes of market failure namely the positive externalities in consumption and the imperfect information. Hence this essay will cover subsidy scheme and public education in addressing the market failure.
+
+A government can engage in a subsidy providing a direct subsidy to people in order to increase their MPB as shown by upward shift of MPB from MPB to MPB + subsidy in figure 1. The subsidy should be equal to the MEC at the socially optimal level of consumption at Qs so that MPC + subsidy coincides with the MSC at Qs leading to socially optimal amount of excercises being consumed. The reason for the increase in MPB is because the people excersising now gain both their original MPB of becoming healthier along with the addition benefit of monetary credits given by subsidy when excercising. Such subsidy if successful, will completely eliminate the deadweight loss AE0E1, allowing for allocative efficiency and stopping market failure.
+
+To evaluate, it is difficult for the government of etsimate the exact monetary value of of MEB, which is the controlled healthcare costs for everyone due to less people falling sick and getting healtheir for excercising. There is too many variable factors that assigning accurate monetary value to the MEB at socially optimal level Qs is not very feasible leading to under or over subsidisation of physical activity. The deadweight loss would not be completely eliminated and allocative inefficiency along with market failure will still exist as a result.
+
+Another policy that should be considered is public education and campaigning such as implementing events to encourage people to excercise more or paying celebrities to advocate for people to excercise more and explain its benefits. Such campaigns would lead to people being more aware of the actual benefits associated with physical excercises and reduces the imperfect information and change their mindsets. The MPBperceived of physical excercises will thus shift towards the MPBactual of physical excercises for consumers in Figure 2. This will thus reduce the deadweight loss area ABC leading to lesser allocative inefficiency and addressing market failure. If successful, the effects of such schemes would be long lasting as people all start to realise the positive impacts of doing more physical excercises due to the change in their mindsets.
+
+To evaluate, such strategy may take a long period of time before being effective due to people being unwilling to change their mindsets in the short run. The effectiveness would also be dependent on the people themselves as they are the ones who decide if they will start excercising more even if they have perfect information.
+
+In conclusion, subsidies and public education are both effective schemes in addressing the market failure associated with excercises. Regarding which policy is better would have to depend on the root causes of market failure itself. If the root cause is the country is not well informed about actual benefits of excercising, public education would be more suitable. But if the public is already well informed about the true benefits such as the case for developed countries, a subsidy is not only more feasible due to larger budget, but likely more effective as the root cause of market failure will likely come from the positive externalities in consumption.
+&#34;&#34;&#34;)
+</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (50/50) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.01s</td>
+										<td class = "text-center">8MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (50/50) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.01s</td>
+										<td class = "text-center">8MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

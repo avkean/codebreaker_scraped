@@ -1,0 +1,79 @@
+{
+  "slug": "perm2",
+  "title": "Encoding a Permutation",
+  "source_text": "SEATST 2025 (Day 2)",
+  "source_contest_link": "seatst2025d2",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 2048,
+  "subtask_scores": [
+    100,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 2,
+  "tags": [
+    "Graph Theory",
+    "Information Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-20",
+    "21"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 21 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": "encode",
+  "name_b": "decode",
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:02:34Z",
+  "troll_flags": []
+}

@@ -1,0 +1,37 @@
+<h2>Problem Description</h2>
+<p>
+	There are a total of <i>N</i> towns, connected by a total of <i>R</i> roads. Each road <i>i</i> connects cities <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i>, and is either coloured red or blue. If the road is coloured red, <i>C<sub>i</sub></i> = 0, and otherwise <i>C<sub>i</sub></i> = 1. It is guaranteed that it is possible to travel between any two towns using only these roads.
+</p>
+<p>
+	The mayor, wanting to save money, has decided to close some of these roads, keeping only <i>N</i> - 1 roads. It must still be possible to travel between any two towns using open roads, and to preserve the scenic beauty of the city, there must be an equal number of red roads and blue roads remaining. Help the mayor decide if this is possible, and if so, construct a possible set of roads to keep such that the above conditions are fulfilled.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>R</i>.</p>
+<p>The next <i>R</i> lines of input will contain three integers each, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> and <i>C<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The first line of output should contain a string, 'YES' or 'NO', indicating whether it is possible to construct a subset of roads to keep to fulfill the mayor's conditions.</p>
+<p>If it is possible, the second line of output should contain a space-seperated list of integers, listing the IDs of the roads to keep. The roads are numbered from 0 to <i>R</i> - 1 in the order of input.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ A<sub>i</sub>, B<sub>i</sub> &lt; N, 0 ≤ C<sub>i</sub> ≤ 1.</p>
+<p>Subtask 1 (29%): 2 ≤ N = R ≤ 1000.</p>
+<p>Subtask 2 (30%): 2 ≤ N ≤ 1000, 1 ≤ R ≤ 2500.</p>
+<p>Subtask 3 (41%): 2 ≤ N ≤ 2000, 1 ≤ R ≤ 500000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>3 3
+0 1 0
+0 2 1
+1 2 0</pre>
+<h2>Sample Output 1</h2>
+<pre>YES
+0 1</pre>
+<h2>Sample Input 2</h2>
+<pre>5 6
+0 0 0
+0 1 1
+0 2 0
+0 3 1
+0 4 1
+1 1 0</pre>
+<h2>Sample Output 2</h2>
+<pre>NO</pre>

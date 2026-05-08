@@ -1,0 +1,83 @@
+{
+  "slug": "lemon",
+  "title": "lemon",
+  "source_text": "NOI 2026 Finals ( TheRaptor , zyq69 )",
+  "source_contest_link": "noi2026",
+  "authors": [
+    "TheRaptor",
+    "zyq69"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 5.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    10,
+    30,
+    60
+  ],
+  "editorials": [],
+  "no_acs": 6,
+  "tags": [
+    "Information Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-30",
+    "31-60",
+    "61-120"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 120 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, Both PDF and HTML statements found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": "statement.html",
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:53:33Z",
+  "troll_flags": []
+}

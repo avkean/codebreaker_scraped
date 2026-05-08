@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+
+<!-- saved from url=(0091)https://codingcompetitions.withgoogle.com/kickstart/round/00000000001a0069/0000000000414a24 -->
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+
+<p>
+  Panko is playing a game with <b>N</b> cards laid out in a row. The i-th card has the integer <b>A<sub>i</sub></b> written on it.
+</p><p>
+  The game is played in <b>N</b> - 1 rounds. During each round Panko will pick an adjacent pair of cards and <i>merge</i> them. Suppose that the cards have the integers X and Y written on them. To merge two cards, Panko creates a new card with X + Y written on it. He then removes the two original cards from the row and places the new card in their old position. Finally Panko receives X + Y points for the merge. During each round Panko will pick a pair of adjacent cards uniformly at random amongst the set of all available adjacent pairs.
+</p><p>
+  After all <b>N</b> - 1 rounds, Panko's total score is the sum of points he received for each merge. What is the <a href="https://en.wikipedia.org/wiki/Expected_value">expected value</a> of Panko's total score at the end of the game?
+</p>
+
+<p>
+  The first line of the input gives the number of test cases, <b>T</b>. <b>T</b> test cases follow.
+  Each test case begins with a line containing the integer <b>N</b>.
+  A second line follows containing <b>N</b> integers, describing the initial row of cards.
+  The i-th integer is <b>A<sub>i</sub></b>.
+</p>
+
+<p>
+  For each test case, output one line containing <code>x</code>, the expected total score at the end of the game. <code>x</code> will be considered correct if it is within an absolute or relative error of 10<sup>-6</sup> of the correct answer.
+</p>
+
+<p>
+Time limit: 1 second.<br/>
+Memory limit: 1 GB.<br/>
+
+1 ≤ <b>T</b> ≤ 100.<br/>
+1 ≤ <b>A<sub>i</sub></b> ≤ 10<sup>9</sup> for all i.<br/>
+</p>
+<h4>Test Set 1</h4>
+<p>
+
+  2 ≤ <b>N</b> ≤ 9.<br/>
+</p>
+<h4>Test Set 2</h4>
+<p>
+
+2 ≤ <b>N</b> ≤ 100.<br/>
+</p>
+<h4>Test Set 3</h4>
+<p>
+
+2 ≤ <b>N</b> ≤ 1000.<br/>
+</p>
+
+<table style="border: 1px solid black; border-collapse: collapse;">
+<tr>
+<th style="border: 1px solid black">Input</th>
+<th style="border: 1px solid black">Output</th>
+</tr>
+<tr>
+<td style="border: 1px solid black; border-collapse: collapse; padding: 0px 20px;">
+<pre>
+2
+3
+2 1 10
+5
+19 3 78 2 31</pre>
+</td>
+<td style="border: 1px solid black; border-collapse: collapse; padding: 0px 20px;">
+<pre>
+20.000000
+352.333333</pre>
+</td>
+</tr>
+</table>
+<p>
+In sample case #1, <b>N</b> = 3. The initial row of cards is <code>[2, 1, 10]</code>. In the first round, Panko has two choices, of which he will choose one at random.
+</p><ul>
+<li>If Panko merges the first pair (<code>2, 1</code>), then the row of cards becomes <code>[3, 10]</code>, adding 2 + 1 = 3 points to his total score. In the second round, there is only one pair remaining (<code>3, 10</code>). If he merges them, the row of cards becomes <code>[13]</code>, adding 3 + 10 = 13 points to his total score. Panko ends the game with 3 + 13 = 16 points.</li>
+<li>If Panko merges the second pair (<code>1, 10</code>), then the row of cards becomes <code>[2, 11]</code>, adding 1 + 10 = 11 points to his total score. In the second round, there is only one pair remaining (<code>2, 11</code>). If he merges them, the row of cards becomes <code>[13]</code>, adding 2 + 11 = 13 points to his total score.Panko ends the game with 11 + 13 = 24 points.</li>
+</ul>
+Thus, the expected number of points Panko ends the game with is (16 + 24)/2 = 20.
+<p></p>
+<p>
+In sample case #2, <b>N</b> = 5. The initial row of cards is <code>[19, 3, 78, 2, 31]</code>. There are too many possibilities to list here, so we will only go through one possible game:
+
+</p><ul>
+<li>In the first round, if Panko merges the pair (<code>78, 2</code>), then the row of cards becomes <code>[19, 3, 80, 31]</code>, adding 78 + 2 = 80 to his score.</li>
+<li>In the second round, if Panko merges the pair (<code>80, 31</code>), then the row of cards becomes <code>[19, 3, 111]</code>, adding 80 + 31 = 111 to his score.</li>
+<li>In the third round, if Panko merges the pair (<code>19, 3</code>), then the row of cards becomes <code>[22, 111]</code>, adding 19 + 3 = 22 to his score.</li>
+<li>In the fourth round, if Panko merges the pair (<code>22, 111</code>), then the row of cards becomes <code>[133]</code>, adding 22 + 111 = 133 to his score.</li>
+</ul>
+At the end of the game explained above, Panko's total score is 80 + 111 + 22 + 133 = 346.
+<p></p>

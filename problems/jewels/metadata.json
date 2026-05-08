@@ -1,0 +1,92 @@
+{
+  "slug": "jewels",
+  "title": "Nanyang Jewels",
+  "source_text": "NYOI 2024 Final Round ( Shadow1 )",
+  "source_contest_link": "nyoi2024",
+  "authors": [
+    "Shadow1"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    3,
+    10,
+    15,
+    20,
+    27,
+    25,
+    0
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1Vrfvv7t8jhIQAXn2ef0uMYm23vCoRCfw/view"
+  ],
+  "no_acs": 44,
+  "tags": [
+    "Line Sweep/Sliding Window"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-10,116",
+    "1-38,51-56,75-81,84-87",
+    "1-50,51-63,75-87",
+    "51-74",
+    "75-101,69-70,118",
+    "1-120",
+    "114-117"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 120 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:51:44Z",
+  "troll_flags": []
+}

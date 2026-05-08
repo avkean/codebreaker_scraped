@@ -1,0 +1,91 @@
+{
+  "slug": "clocktower",
+  "title": "Clock Tower",
+  "source_text": "RI December Course Selection Test 2021 ( Deadeye )",
+  "source_contest_link": "ridecsel2021",
+  "authors": [
+    "Deadeye"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    10,
+    10,
+    50,
+    25,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1yz1kIYo6LVOZB0quP4ZqcLNG6jc9xffj76113joS7oM/edit?usp=sharing"
+  ],
+  "no_acs": 281,
+  "tags": [
+    "Math",
+    "Syntax"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-12",
+    "13-35",
+    "2,13-56",
+    "1-2,57-87",
+    "1-98",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 98 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:14:20Z",
+  "troll_flags": []
+}

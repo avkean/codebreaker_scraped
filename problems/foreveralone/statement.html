@@ -1,0 +1,58 @@
+<h2>Problem Description</h2>
+<p>There are <i>N</i> cats with <i>M</i> friendships between them. As a friendship is mutual, when cat A is friends with cat B, cat B is also friends with cat A.</p>
+<p>A cat is called <i>Forever Alone</i> if it does not have any friends. Rar the Cat wants to know how many cats are forever alone.</p>
+<p>However, Rar the Cat noticed that some cat claims that they are friends with themselves. These friendships are not legitimate and are termed as <i>Alternative Friendships</i>. Rar the Cat wants you to ignore such alternative friendships and still consider them as <i>Forever Alone</i> if they do not have any other friends.</p>
+<h2>Limits</h2>
+<p>For all testcases, 0 ≤ M ≤ N*(N+1)/2 in addition to the limits below.</p>
+<p>Subtask 1 (19%): 1 ≤ N ≤ 100, 0 ≤ M ≤ N*(N+1)/2.</p>
+<p>Subtask 2 (31%): 1 ≤ N ≤ 10000, 0 ≤ M ≤ 1000000.</p>
+<p>Subtask 3 (39%): 1 ≤ N ≤ 100000, 0 ≤ M ≤ 1000000.</p>
+<p>Subtask 4 (11%): 1 ≤ N ≤ 10<sup>9</sup>, 0 ≤ M ≤ 1000000.</p>
+<p>Subtask 5 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>M</i>.</p>
+<p><i>M</i> lines will follow with 2 integers each, <i>A</i> and <i>B</i>, each ranging from <i>0</i> to <i>N-1</i>. This means that there is a friendship between cat A and cat B. This friendship can either be a legitimate friendship or an alternative friendship.</p>
+<p>For every pair of cat (A, B), there will not be more than one friendship.</p>
+<h2>Output</h2>
+<p>The output should contain a single integer, the number of cats that are forever alone.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>10 5
+0 1
+2 3
+4 5
+6 7
+8 9
+</pre>
+
+<pre>0</pre>
+
+<p>Every cat from 0 to 9 has a friendship. Thus, no cats are forever alone.</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>10 5
+0 1
+1 2
+3 4
+5 6
+7 8
+</pre>
+
+<pre>1</pre>
+
+<p>Cat 9 is not in any friendships. Hence, it is forever alone.</p>
+<h2>Sample Testcase 3</h2>
+
+<pre>10 5
+0 0
+1 1
+2 2
+3 2
+3 3
+</pre>
+
+<pre>8</pre>
+
+<p>Cat 4, 5, 6, 7, 8 and 9 do not have any friendships. They are forever alone.</p>
+<p>Cat 0 and 1 are only in a friendship with itself. Hence, they are considered forever alone.</p>
+<p>Although Cats 2 and 3 are in a friendship with itself, they also have a friendship between them. As such, they are not considered forever alone.</p>

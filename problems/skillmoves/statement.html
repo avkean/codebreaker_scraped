@@ -1,0 +1,29 @@
+<h2>Problem Description</h2>
+<p>
+	Peanut is trying out a new, and very simple game. He starts off with 0 skill points in this game. There are a total of <i>N</i> skill moves he can choose to perform, with the <i>i</i>th skill move requiring a minimum of <i>M<sub>i</sub></i> skill points to perform, and earns him <i>E<sub>i</sub></i> skill points if he performs it. Each skill move can only be performed once.
+</p>
+<p>
+	Peanut does not have all the time in the world, and so can only perform up to <i>K</i> skill moves before he gets tired. Help him figure out what is the maximum number of skill points he can get by the end of the game.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>K</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>M</i>.</p>
+<p>The third line of input will contain <i>N</i> integers, representing the array <i>E</i>.</p>
+<h2>Output</h2>
+<p>The output should contain exactly one integer, the maximum number of skill points Peanut can have at the end of the game.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 &amp;leq; K &amp;leq; N &amp;leq; 300 000, 0 &amp;leq; M<sub>i</sub>, E<sub>i</sub> &amp;leq; 10<sup>9</sup>.</p>
+<p>Subtask 1 (37%): 1 &amp;leq; K &amp;leq; N &amp;leq; 1000.</p>
+<p>Subtask 2 (19%): M<sub>i</sub> = 0.</p>
+<p>Subtask 3 (44%): No additional constraints.</p>
+<h2>Sample Input</h2>
+<pre>4 3
+0 3 4 5
+4 1 2 7</pre>
+<h2>Sample Output</h2>
+<pre>13</pre>
+<h2>Explanation</h2>
+<p>Peanut can first start by performing move 1 (requiring 0 points), giving him 4 points.</p>
+<p>He then chooses to perform move 3 (requiring 4 points), giving him 2 points.</p>
+<p>Lastly, he performs move 4 (requiring 5 points), giving him 7 points.</p>
+<p>Therefore, in total he would have gained 4+2+7=13 points.</p>

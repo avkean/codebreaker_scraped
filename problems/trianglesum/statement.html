@@ -1,0 +1,31 @@
+<p>Some crazy guy shows you a <i>n</i> x <i>n</i> grid of integers.</p>
+<p>He then asks you to find the maximum value of the sum of all integers inside any <i>k</i> x <i>k</i> northwest oriented right angled triangle in the grid.</p>
+<p>The <i>k</i> x <i>k</i> triangle must reside FULLY in the grid.</p>
+<p>Being a smart programmer, you decide to use a computer to solve the madman's question.</p>
+<h2>Input</h2>
+<p>The first line of input will consist of 2 integers <i>n</i> (1 ≤ <i>n</i> ≤ 5,000) and k (1 ≤ <i>k</i> ≤ <i>n</i>).</p>
+<p>The following <i>n</i> lines will contain <i>n</i> integers each. Each integer <i>a</i> will satisfy 1 ≤ <i>a</i> ≤ 400.</p>
+<h2>Output</h2>
+Output the maximum sum possible as described above.
+<h2>Grading</h2>
+<p>For 20% of the test cases, <i>n</i> ≤ 50.</p>
+<p>For 50% of the cases (including the above 20%), <i>n</i> ≤ 300.</p>
+<h2>Sample Input 1 </h2>
+<pre>5 3
+1 2 3 1 3
+3 1 1 1 4
+1 2 3 1 5
+5 5 5 5 5
+5 5 3 5 5</pre>
+<h2>Sample Output 1</h2>
+<pre>22</pre>
+<h2>Explanation for Sample Output 1</h2>
+The <i>k</i> x <i>k</i> northwest oriented right angled triangle that gives the maximum sum is this portion:
+<p></p><pre>3 1 5
+5 5
+3</pre>
+<p>which gives 22.</p>
+<p>Notice that the incomplete triangle bit which gives a better sum of 23:</p>
+<p></p><pre>5 5 5
+3 5</pre>
+<p>is not allowed.</p>

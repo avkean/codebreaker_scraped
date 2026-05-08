@@ -1,0 +1,49 @@
+<h2>Problem Description</h2>
+<p>Ranald the cat is coding a flybot today! The main objective of this flybot is to get from the top left hand corner of the wall to the bottom right hand corner. The flybot will be at the top left hand corner initially. </p>
+<p>Walls are described using a grid system where each cell represents a centimetre square, where by '.' denotes a empty section of a wall and 'X' denotes an object (such as posters or pictures pinned to the wall). The flybot cannot pass through such objects.</p>
+<p>The flybot can only move right since it is poorly coded, it also can only move downwards as it does not have enough power to overcome gravity.</p>
+<p>Ranald the cat wonders how many different routes are there for his flybot to complete its objective. As this number can be very huge, he just needs to know the remainder of that number when divided by 1000000007.</p>
+<p>It should be also noted that the top left hand corner and the bottom right hand corner of the wall will only be '.' and not 'X'.</p>
+<h2>Input</h2>
+<p>The first line of input contains <i>H</i> and <i>W</i>, which is the height and width of the wall in centimeteres respectively.</p>
+<p>The following <i>H</i> lines of input will contain <i>W</i> characters each, either '.' or 'X'. These lines describe Ranald the cat's wall.</p>
+<h2>Output</h2>
+<p>A single integer, the remainder of the number of ways Ranald's flybot can complete its objective when divided by 1000000007.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (30%): 0 &lt; <i>H</i>, <i>W</i> ≤ 10. </p>
+<p>Subtask 2 (20%): 0 &lt; <i>H</i>, <i>W</i> ≤ 100. </p>
+<p>Subtask 3 (20%): 0 &lt; <i>H</i>, <i>W</i> ≤ 1000. However, the grid will only contain '.'s.</p>
+<p>Subtask 4 (30%): 0 &lt; <i>H</i>, <i>W</i> ≤ 1000. The grid will contain both 'X's and '.'s.</p>
+<h2>Sample Input 1</h2>
+<pre>
+3 3
+...
+...
+...
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+6
+</pre>
+<h2>Sample Input 2</h2>
+<pre>
+3 3
+.X.
+.X.
+...
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+1
+</pre>
+<h2>Sample Input 3</h2>
+<pre>
+3 3
+...
+.X.
+...
+</pre>
+<h2>Sample Output 3</h2>
+<pre>
+2
+</pre>

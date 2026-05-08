@@ -1,0 +1,85 @@
+{
+  "slug": "streetlamps",
+  "title": "Street Lamps",
+  "source_text": "APIO 2019",
+  "source_contest_link": "apio2019",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 5.0,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    20,
+    20,
+    20,
+    20,
+    20
+  ],
+  "editorials": [],
+  "no_acs": 18,
+  "tags": [
+    "Data Structures",
+    "Divide and Conquer"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-8",
+    "6,9-16",
+    "7-8,15-17,20,24,28-29,44-45",
+    "7-8,14-16,20,24,28-45",
+    "1-55"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 55 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:14:00Z",
+  "troll_flags": []
+}

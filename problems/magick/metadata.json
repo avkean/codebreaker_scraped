@@ -1,0 +1,88 @@
+{
+  "slug": "magick",
+  "title": "Magick",
+  "source_text": "RI-HCI NOI Selection Test 2019",
+  "source_contest_link": "noisel2019",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    17,
+    24,
+    13,
+    5,
+    41,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 16,
+  "tags": [
+    "Adhoc",
+    "Information Theory",
+    "Math"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-125",
+    "126-250",
+    "251-360",
+    "361-410",
+    "411-560",
+    "561-566"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 566 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": "cover",
+  "name_b": "guess",
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:55:12Z",
+  "troll_flags": []
+}

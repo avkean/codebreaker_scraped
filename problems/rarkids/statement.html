@@ -1,0 +1,147 @@
+<h2>Rar Kids</h2>
+<p style="color:red">Warning, the subtasks are not in order of difficulty.</p>
+<p>Rar wants to impress Jacq the Dinosaur and wants to show her how <i>good</i> he is with kids. As such he has invited an <b>entire</b> kindergarten to his wedding. Rar also wants to impress Jacq with his computing skills. So, he wants to make <b>his</b> kindergarteners compute things.</p>
+<p>Rar will arrange the kindergarteners in an <var>N</var> × <var>M</var> grid. Each cell of the grid will either contain a wall, or a kindergartener. Each kindergartener can choose to raise up an object, or not raise up anything. This is represented by a number that ranges from 0 to 3. The meaning of those numbers are:</p>
+<ul>
+<li>0: nothing</li>
+<li>1: apple</li>
+<li>2: wall (no kindergartener)</li>
+<li>3: flag</li>
+</ul>
+<p>Flags will only be used in subtask 5. Do <b>not</b> use it in any other subtask.</p>
+<p>Rar will first instruct each kindergartener to raise up a specific object (or nothing), based on the problem he wishes to solve (this will be further elaborated below). In other words, Rar will set the initial configuration of the grid.</p>
+<p>Every second, the kindergartener will look around themselves, observe their surroundings and what their fellow friends are holding up, after which Rar will blow a whistle, and every kindergartener will simultaneously raise an object (or show nothing) based on their observations. Their objective is to transform the grid to the answer of the specific case.</p>
+<p>Each kindergartener can only see the <var>X</var> × <var>Y</var> grid surrounding them (<var>X</var> and <var>Y</var> are odd numbers) as they are very short. Any cells not in the grid is assumed to be a wall, and will contain the value "2".</p>
+<p>For example, in this grid:</p>
+<pre>1 1
+1 0</pre>
+<p>There are 4 kindergarteners, and if <var>X</var> = <var>Y</var> = 3, these are their views:</p>
+<pre>2 2 2   2 2 2
+2 1 1   1 1 2
+2 1 0   1 0 2
+
+2 1 1   1 1 2
+2 1 0   1 0 2
+2 2 2   2 2 2</pre>
+<p>In this grid:</p>
+<pre>1 0 1</pre>
+<p>There are 3 kindergarteners, and if <var>X</var> = 3, <var>Y</var> = 5, these are their views:</p>
+<pre>2 2 2 2 2   2 2 2 2 2   2 2 2 2 2
+2 2 1 0 1   2 1 0 1 2   1 0 1 2 2
+2 2 2 2 2   2 2 2 2 2   2 2 2 2 2</pre>
+<p>Help them complete their task by coding the functions <code>subtask1</code>, <code>subtask2</code>, <code>subtask3</code>, <code>subtask4</code> and <code>subtask5</code> for the respective subtasks. The function will be of the form:</p>
+<pre>int subtaskX(std::vector&lt; std::vector&lt;int&gt; &gt; grid){
+    return 0;
+}</pre>
+<p>The variable <code>grid</code> will be the <var>X</var> × <var>Y</var> grid visible by the kindergarteners. <code>grid[0][0]</code> will be the top left cell, and <code>grid[X-1][0]</code> will be the bottom left cell. The value returned will be what that kindergartener will raise up. Do not return a value not in the range of 0-3, such an object does not exist. Also, kindergarteners cannot raise up walls (that would be <i>mildly</i> terrifying). Please make sure that this function will return the same value if the function is called multiple times with the same input, otherwise it might give you a "Wrong Answer". Basically, 2 kindergarteners who see the same thing should raise up the same object.</p>
+<p>Once the grid is stable (the grid no longer changes after an iteration), the program will terminate and you will be given full credit if the final grid is identical to the answer. The max number of iterations the kindergarteners are allowed to run for is 500 for all subtasks, otherwise the kindergarteners die of exhaustion, and Rar will be deemed to be bad with kids.</p>
+<p>For all subtasks, 1 ≤ <var>N</var>, <var>M</var> ≤ 30</p>
+<h2>Subtask 1: Sorting (10%)</h2>
+<p>There are <var>M</var> numbers, <var>A<sub>0</sub></var>, <var>A<sub>1</sub></var>, ..., <var>A<sub>M-1</sub></var>. The grid in the initial configuration will be a histogram. More specifically, each column will represent a number <var>A<sub>i</sub></var>, and will contain <var>A<sub>i</sub></var> down-justified objects. Sort the columns in descending order. </p>
+
+<p>Before: <var>A</var> = [3, 4, 1, 0, 2]</p>
+<pre>0 1 0 0 0
+1 1 0 0 0
+1 1 0 0 1
+1 1 1 0 1</pre>
+<p>After: <var>A</var> = [4, 3, 2, 1, 0]</p>
+<pre>1 0 0 0 0
+1 1 0 0 0
+1 1 1 0 0
+1 1 1 1 0</pre>
+
+<ul>
+<li><var>X</var> = <var>Y</var> = 3</li>
+<li>1 ≤ <var>N</var>, <var>M</var> ≤ 30</li>
+<li>0 ≤ <var>A<sub>i</sub></var> ≤ N</li>
+</ul>
+<h2>Subtask 2: Unary Addition (15%)</h2>
+<p>There are <var>M</var> numbers, <var>A<sub>0</sub></var>, <var>A<sub>1</sub></var>, ..., <var>A<sub>M-1</sub></var>. The grid in the initial configuration will be a histogram. More specifically, each column will represent a number <var>A<sub>i</sub></var>, and will contain <var>A<sub>i</sub></var> down-justified objects. In the result, leftmost column should contain the sum of all <var>A<sub>i</sub></var>, and every other column should contain only blanks. It is guaranteed that the number of objects that can fit in one column is <b>strictly greater</b> than the sum of all <var>A<sub>i</sub></var>.</p>
+
+<p>Before: <var>A</var> = [1, 0, 0, 0, 2]</p>
+<pre>0 0 0 0 0
+0 0 0 0 0
+0 0 0 0 1
+1 0 0 0 1</pre>
+<p>After: <var>A</var> = [3, 0, 0, 0, 0]</p>
+<pre>0 0 0 0 0
+1 0 0 0 0
+1 0 0 0 0
+1 0 0 0 0</pre>
+
+<ul>
+<li><var>X</var> = <var>Y</var> = 3</li>
+<li>1 ≤ <var>N</var>, <var>M</var> ≤ 30</li>
+<li>0 ≤ <var>A<sub>i</sub></var> &lt; N</li>
+<li>Sum of <var>A<sub>i</sub></var> &lt; N.</li>
+</ul>
+<h2>Subtask 3: Binary Subtraction (15%)</h2>
+<p>There are 2 numbers, <var>A<sub>0</sub></var> and <var>A<sub>1</sub></var>. Each column will represent a number <var>A<sub>i</sub></var>, and will contain objects that will represent <var>A<sub>i</sub></var> in binary, with the most significant bit at the top. In the result, leftmost column should contain <var>A<sub>0</sub> - A<sub>1</sub></var>, and the rightmost column should contain only blanks. </p>
+
+<p>Before: <var>A</var> = [10, 7]</p>
+<pre>1 0
+0 1
+1 1
+0 1</pre>
+<p>After: <var>A</var> = [3, 0]</p>
+<pre>0 0
+0 0
+1 0
+1 0</pre>
+
+<ul>
+<li><var>X</var> = <var>Y</var> = 3</li>
+<li>1 ≤ <var>N</var> ≤ 30</li>
+<li><var>M</var> = 2</li>
+<li>0 ≤ <var>A<sub>i</sub></var> &lt; 2<sup><var>N</var></sup></li>
+<li><var>A<sub>0</sub> ≥ A<sub>1</sub></var></li>
+</ul>
+<h2>Subtask 4: Binary Addition (40%)</h2>
+<p>Now, the kindergarteners' eyesights are <b>upgraded</b> to a 3 × 5 grid.</p>
+<p>There are <var>M</var> numbers, <var>A<sub>0</sub></var>, <var>A<sub>1</sub></var>, ..., <var>A<sub>M-1</sub></var>. Each column will represent a number <var>A<sub>i</sub></var>, and will contain objects that will represent <var>A<sub>i</sub></var> in binary, with the most significant bit at the top. In the result, leftmost column should contain the sum of all <var>A<sub>i</sub></var>, and every other column should contain only blanks. It is guaranteed that the maximum value one column can represent is <b>strictly greater than or equal to</b> the sum of all <var>A<sub>i</sub></var>.</p>
+
+<p>Before: <var>A</var> = [3, 0, 2, 9]</p>
+<pre>0 0 0 1
+0 0 0 0
+1 0 1 0
+1 0 0 1</pre>
+<p>After: <var>A</var> = [14, 0, 0, 0]</p>
+<pre>1 0 0 0
+1 0 0 0
+1 0 0 0
+0 0 0 0</pre>
+
+<ul>
+<li><var>X</var> = 3, <var>Y</var> = 5</li>
+<li>1 ≤ <var>N</var>, <var>M</var> ≤ 30</li>
+<li>0 ≤ sum of <var>A<sub>i</sub></var> &lt; 2<sup><var>N</var></sup></li>
+</ul>
+<h2>Subtask 5: Maze (20%)</h2>
+<p>The kindergarteners' eyesights are again <b>downgraded</b> to a 3 × 3 grid :(</p>
+<p>Rar has created a maze for the kindergarteners. The maze has a property that there is exactly one possible way to reach any blank cell from any other blank cell moving only horizontally or vertically (note that people cannot pass through walls!). This is such a possible grid:</p>
+<pre>0 2 0 0
+0 0 0 2
+2 2 0 2</pre>
+<p>Rar then takes this grid, and adds two flags (labeled 3) on two different blank cells. Rar will be standing at one of the flags, and Jacq at the other. They have to find each other through the maze. To ensure that they do not get lost, the kindergarteners are tasked to raise an apple on the cells that they should not walk over, because <i>an apple a day keeps the programmers away</i>.</p>
+
+<p>Before:</p>
+<pre>3 2 3 0
+0 0 0 2
+2 2 0 2</pre>
+<p>After:</p>
+<pre>3 2 3 1
+0 0 0 2
+2 2 1 2</pre>
+
+<ul>
+<li><var>X</var> = <var>Y</var> = 3</li>
+<li>1 ≤ <var>N</var>, <var>M</var> ≤ 30</li>
+</ul>
+<h2>Testing</h2>
+<p>Download the files under attachments. Compile the code with the command:</p>
+<code>g++ grader.cpp rarkids.cpp -o rarkids</code>
+<h2>Input Format</h2>
+<p>The first line of the input will contain the subtask number.</p>
+<p>The second line will contain <var>N</var> and <var>M</var> separated by a space.</p>
+<p>The next <var>N</var> lines will contain <var>M</var> numbers, the type of the cell. This will be the initial grid given to the kindergarteners.</p>
+<p>The next <var>N</var> lines will contain <var>M</var> numbers, the type of the cell. This is the final grid the kindergarteners should make.</p>

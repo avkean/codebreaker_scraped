@@ -1,0 +1,28 @@
+<h2>Problem Statement</h2>
+<p>Physicist S has an array. He wants to sort the array in increasing order. However, as he is very lazy, he will only swap two adjacent elements in the array, and he wishes to have the array sorted in the minimum number of steps.</p>
+<p>Help Physicist S by writing a program that tells him how to sort his array.</p>
+<h2>Input</h2>
+<p>The first line of input contains a single integer, <i>N</i>, the size of Physicist S's array.</p>
+<p>The second line of input contains <i>N</i> integers, representing Physicist S's array.</p>
+<h2>Output</h2>
+<p>The first line of output should contain a single integer, <i>ans</i>, the minimum number of swaps required to sort the array.</p>
+<p>The next <i>ans</i> lines of input should contain one integer each, <i>i</i>, denoting a swap between the <i>i<sup>th</sup></i> and <i>(i + 1)<sup>th</sup></i> element. If 1 ≤ <i>i</i> &lt; <i>N</i> is not satisfied, you will receive a wrong answer verdict.</p>
+<h2>Limits</h2>
+<p>For all test cases, 1 ≤ <i>N</i> ≤ 100. All elements in the array are distinct and are integers from 1 to <i>N</i>.</p>
+<h2>Scoring</h2>
+<p>If the sequence of swaps you present does not sort the array, you will not receive any points.</p>
+<p>Otherwise, your score for that test case is given by 50 + 50 * <i>opt</i> / <i>ans</i>, where <i>opt</i> is the optimal number of swaps.</p>
+<p>Your final score is the minimum score for all test cases.</p>
+<h2>Sample Input</h2>
+<pre>
+3
+3 1 2
+</pre>
+<h2>Sample Output</h2>
+<pre>
+2
+1
+2
+</pre>
+<h2>Explanation</h2>
+<p>Swapping the 1<sup>st</sup> and 2<sup>nd</sup> elements, followed by the 2<sup>nd</sup> and 3<sup>rd</sup> elements, sorts the array. This is the minimum number of swaps.</p>

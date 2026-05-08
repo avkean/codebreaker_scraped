@@ -1,0 +1,38 @@
+<h2>Problem Description</h2>
+<p>
+	Orange likes infinte loops. He has an infinitely long array <i>A</i> of positive integers. However, as he only has 2 brain cells, the array is periodic with period <i>N</i>. In other words, A<sub>x</sub> = A<sub>x+N</sub>, for x ≥ 0.
+</p>
+<p>
+	Orange will choose a random non-negative integer to start. Let the number be <i>s</i>. He will then write down this number and compute the next number <i>s+A<sub>s</sub></i> and write that down. He will keep repeating that,  i.e. if the last number that was written down was <i>s</i>, the next number written down would be <i>s + A<sub>s</sub></i>.
+</p>
+<p>
+	Given a number <i>X</i>, Orange wants to know, how many possible numbers could he have started with such that it, at some point, writes <i>X</i> on its piece of paper.
+</p>
+<h2>Input</h2>
+<p>
+	The first line of input will contain two integers, <i>N</i> and <i>X</i>.
+</p>
+<p>
+	The second line of input will contain <i>N</i> integers, <i>A<sub>0</sub></i> to <i>A<sub>N-1</sub></i>.
+</p>
+<h2>Output</h2>
+<p>
+	The output should contain one line with one integer, the number of possible starting numbers such that Orange will write the number <i>X</i> on its paper at some point.
+</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ X ≤ 10<sup>18</sup>, 1 ≤ A<sub>i</sub> ≤ 10<sup>6</sup>.</p>
+<p>Subtask 1 (37%): 1 ≤ N ≤ 300000, 0 ≤ X ≤ 10<sup>6</sup>.</p>
+<p>Subtask 2 (10%): N = 1.
+</p><p>Subtask 3 (24%): 1 ≤ N ≤ 2000.</p>
+<p>Subtask 4 (29%): 1 ≤ N ≤ 300000.</p>
+<p>Subtask 5 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>1 4
+2</pre>
+<h2>Sample Output 1</h2>
+<pre>3</pre>
+<h2>Sample Input 2</h2>
+<pre>3 10
+1 4 2</pre>
+<h2>Sample Output 2</h2>
+<pre>6</pre>

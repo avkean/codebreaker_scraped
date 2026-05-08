@@ -1,0 +1,39 @@
+<p>A directed graph is termed <i>semi-connected</i> if for all pairs of nodes (<i>u</i>, <i>v</i>) where <i>u</i> ≠ <i>v</i>, there is at least a directed path from <i>u</i> to <i>v</i> or a directed path from <i>v</i> to <i>u</i>.</p>
+<p>A graph <i>G'</i> with <i>N'</i> nodes and <i>E'</i> edges is considered as a vertex-induced subgraph of <i>G</i> with <i>N</i> nodes and <i>E</i> edges if the following conditions are fulfilled:</p>
+<ul>
+<li><i>N'</i> is a subset of <i>N</i>. In other words, all nodes in subgraph <i>G'</i> are in <i>G</i>.</li>
+<li><i>E'</i> is the set of all edges of the graph <i>G</i> whose endpoints are both in the subset <i>N'</i>.</li>
+</ul>
+<p>Given a graph <i>G</i> with <i>N</i> nodes and <i>E</i> edges, find a semi-connected, vertex-induced subgraph of <i>G</i> with the largest number of nodes, <i>K</i>.
+Also, count how many distinct semi-connected, vertex-induced subgraphs that can be formed from graph <i>G</i> that also has the largest number of nodes <i>K</i>. 
+Two vertex-induced subgraphs are considered distinct if the composition of nodes differ between the sub-graphs.
+As this result can be very large, output the count modulo <i>X</i>.
+</p>
+
+<p>First line of input contains 3 integers: <i>N</i>, <i>E</i> and <i>X</i>.</p>
+<p><i>E</i> lines of input will follow, with each line containing 2 integers, <i>u</i> and <i>v</i>. This indicates that there is a directed edge from node <i>u</i> to node <i>v</i>. It is guaranteed that there will not be more than one line with the same <i>u</i> and <i>v</i>.</p>
+
+<p>On the first line of output, you are to output the largest number of nodes in a semi-connected vertex-induced subgraph, <i>K</i>.</p>
+<p>On the second line of output, you are to output the number of distinct semi-connected vertex-induced subgraphs of <i>G</i> that also have <i>K</i> nodes.</p>
+
+<p>For all testcases, nodes are labelled from 1 to <i>N</i>. Hence, 1 ≤ <i>u</i>, <i>v</i> ≤ <i>N</i>. In addition, 2 ≤ <i>X</i> ≤ 10<sup>18</sup> and 0 &lt; <i>E</i> ≤ <i>N</i>(<i>N</i>-1).</p>
+<p>Subtask 1 (19%): 0 &lt; <i>N</i>, <i>E</i> ≤ 150.</p>
+<p>Subtask 2 (29%): 0 &lt; <i>N</i> ≤ 10000, 0 &lt; <i>E</i> ≤ 10<sup>6</sup>.</p>
+<p>Subtask 3 (52%): 0 &lt; <i>N</i>, <i>E</i> ≤ 10<sup>6</sup>.</p>
+<p>Subtask 4 (0%): Sample Testcase</p>
+
+<h4>Input</h4>
+<pre>
+6 6 20070603
+1 2
+2 1
+1 3
+2 4
+5 6
+6 4
+</pre>
+<h4>Output</h4>
+<pre>
+3
+3
+</pre>

@@ -1,0 +1,25 @@
+<p>An inversion in a sequence <i>A</i>[1..<i>n</i>] is defined as <i>i</i>, <i>j</i>, 1 ≤ <i>i</i> &lt; <i>j</i> ≤ <i>n</i>, such that <i>A</i>[<i>i</i>] &gt; <i>A</i>[<i>j</i>]. For example, the sequence <i>A</i> = {1, 5, 2, 4, 3} contains 4 inversions, from the pairs (5, 2), (5, 4), (5, 3), (4, 3).</p>
+<p>Your task is simple: Given a sequence, determine the number of inversions in the sequence.</p>
+<h2>Input</h2>
+<p>The first line of input will be an integer <i>T</i> (<i>T</i> ≤ 100), stating the number of test cases.</p>
+<p><i>T</i> test cases follow, each in the following format:</p>
+<p>First line: An integer <i>N</i> (<i>N</i> ≤ 50,000),</p>
+<p>Next line: <i>N</i> integers, giving the values of <i>A</i>[1], <i>A</i>[2], ..., <i>A</i>[<i>N</i>]. You may assume that 0 ≤ <i>A</i>[<i>k</i>] ≤ 2,147,483,647 for all <i>k</i> ≤ <i>N</i>.</p>
+<h2>Output</h2>
+For each test case, output a single number: The number of inversions in the sequence. 
+<h2>Sample Input 1</h2>
+<pre>
+3
+5
+1 5 2 4 3
+5
+1 2 3 4 5
+6
+6 5 4 3 2 1
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+4
+0
+15
+</pre>

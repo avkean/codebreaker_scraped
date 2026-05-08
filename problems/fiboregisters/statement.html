@@ -1,0 +1,90 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+<p>This is an output-only problem. You should not read anything from the input.</p>
+
+<p><em>One day, errorgorn was setting problems for TOKI 24 but had no ideas. Suddenly, he remembered that prabowo and icypiggy were both involved in the preparation of IOI Registers. So he thought "won't it be funny to literally set IOI registers". So he did. And now you have to solve it as the final problem in this contest.</em></p>
+<p>Unlike IOI registers, you will be performing your operations on a computer with a very unique way of storing integers. The computer has \(100\) registers, numbered from \(0\) to \(99\), where the \(i\)-th register is referred to as \(reg[i]\).</p>
+<p>However, unlike a regular computer, each register stores a number in base Fibonacci which can be modelled as a binary string of length \(32\). The value, \(v(reg[i])\) of a register is the sum of \(reg[i][j] \cdot f[j]\), where \(f[j]\) is defined with \(f[0]=1\), \(f[1]=2\) and \(f[j]=f[j-1]+f[j-2]\).</p>
+<p>For example \(v(\ldots 0011)=1+2=3\) and \(v(\ldots 00100100)=3+13=16\).</p>
+<p>This computer supports the following <strong>arithmetic</strong> operations:</p>
+<ul>
+<li>and (<code>a = b &amp; c</code>)</li>
+<li>or (<code>a = b | c</code>)</li>
+<li>xor (<code>a = b ^ c</code>)</li>
+<li>not (<code>a = ~b</code>)</li>
+<li>lshift (<code>a = b &lt;&lt; d</code>)</li>
+<li>rshift (<code>a = b &gt;&gt; d</code>)</li>
+</ul>
+<p>where \(a\), \(b\), and \(c\) (\(0 \le a, b, c \le 99\)) are the register ids (not necessarily different) and \(d\) (\(1 \leq d \lt 32\)) is the shift exponent.</p>
+<p>Additionally, the sample grader (explained below) supports another operation to help you test your solution:</p>
+<ul>
+<li>print (<code>.a</code>)</li>
+</ul>
+<p>This operation will be ignored by the actual grader and <strong>will not</strong> contribute to the number of <strong>arithmetic</strong> operations used.</p>
+<p>You will have to write a simple program to add two numbers. There will be two binary strings of length \(10\), \(A\) and \(B\). Initially, all registers will be set to \(0\), then we will set \(reg[0][0 \ldots 9]=A\) and \(reg[1][0 \ldots 9]=B\).</p>
+<p>Let \(reg'\) be the state of the registers after applying all the operations. The grader will check that \(v(reg[0])+v(reg[1])=v(reg'[2])\).</p>
+<p>You can only use \(500\) <strong>arithmetic</strong> operations or the computer will crash. Can you solve this problem?</p>
+
+<p>No input is given on this problem.</p>
+
+<p>The first line contains \(t\) (\(0 \le t \le 1000\)), the number of operations (includes <strong>arithmetic</strong> operations and print operations).</p>
+<p>Each of the next \(t\) lines contains a single operation in the format given from the description.</p>
+<p>Note that spacing does not matter in this problem. You can format <code>99 = 0 &amp; 12</code> as <code>99=0&amp;12</code> or <code>99 = 0&amp;12</code>. But<code>99 = 00 &amp; 12</code>, <code>99 = 0 &amp; 012</code> and <code>99 = 0 &amp;&amp; 12</code> will <strong>not</strong> be accepted. Also, you should not print empty lines between operations.</p>
+
+<pre>
+
+ </pre>
+
+<pre>
+<code>7
+2 = 0 &amp; 1
+42 = 0 | 1
+69 = 0 ^ 1
+.69
+0 = ~0
+0 = 0 &gt;&gt; 1
+2 = 1 &lt;&lt; 1</code></pre>
+
+<p>Although \(7\) operations are used, only \(6\) are counted as <strong>arithmetic</strong> operations.</p>
+<p>The sample will only be tested on the input \(A=000000011\) and \(B=0000000101\). The sample output is correct for this test.</p>
+<p>The sum of values of register \(0\) and \(1\) initially is \(3+4=7\).</p>
+<ul>
+<li><code>2 = 0 &amp; 1</code> applies \(reg[2]=\ldots 00001\)</li>
+<li><code>42 = 0 | 1</code> applies \(reg[42]=\ldots 00111\)</li>
+<li><code>69 = 0 ^ 1</code> applies \(reg[69]=\ldots 00110\)</li>
+<li><code>.69</code> will be ignored in the real grader</li>
+<li><code>0 = ~0</code> applies \(reg[0]=\ldots 11100\)</li>
+<li><code>0 = 0 &gt;&gt; 1</code> applies \(reg[0]=01111 \ldots 11110\)</li>
+<li><code>2 = 1 &lt;&lt; 1</code> applies \(reg[2]=\ldots 01010\)</li>
+</ul>
+<p>After all operations are applied, the value of register \(2\) is \(7\). So this sequence of operations is correct.</p>
+
+<p>A sample grader (written in C++) is provided to aid you in testing. The sample grader reads the operations from a file <code>out.txt</code> and takes in the arguments for \(A\) and \(B\) from stdin.</p>
+<p>The sample grader can be compiled and run by the following commands:</p>
+<pre>
+<code>g++ -std=c++17 -O2 -o grader sample_grader.cpp
+./grader</code></pre>
+<p>The format of the operations in the file <code>out.txt</code> are exactly the same as that described in the output.</p>
+<p>The arguments given in stdin follow the format:</p>
+<pre>
+<code>A B</code></pre>
+<p>where \(A\) and \(B\) are binary strings of length \(10\).</p>

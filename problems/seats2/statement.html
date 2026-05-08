@@ -1,0 +1,46 @@
+<p>There are <var>N</var> seats in a row, numbered 1, 2, …, <var>N</var>.</p>
+<p>The state of the seats is given by a string <var>S</var> of length <var>N</var> consisting of <tt>#</tt> and <tt>.</tt>. If the <var>i</var><sup>th</sup> character of S is <tt>#</tt>, it means seat <var>i</var> is occupied; if it is <tt>.</tt>, seat <var>i</var> is unoccupied.</p>
+<p>Find the number of integers <var>i</var> between 1 and <var>N</var>-2, inclusive, that satisfy the condition that seats <var>i</var> and <var>i</var>+2 are occupied, and seat <var>i</var>+1 is unoccupied.</p>
+<h2> Constraints </h2>
+<p>1 ≤ <var>N</var> ≤ 2 × 10<sup>5</sup> </p>
+<p><var>S</var> is a string of length <var>N</var> consisting solely of <tt>#</tt> and <tt>.</tt>.
+
+</p><h2> Input </h2>
+<p> The input consists of two lines. </p>
+<p> On the first line, there will be a single integer <var>N</var></p>
+<p> On the second line, there will be the string <var>S</var></p>
+<h2> Output </h2>
+<p> Output a single integer, representing the number of integers <var>i</var> between 1 and <var>N</var>-2, inclusive, that satisfy the condition that seats <var>i</var> and <var>i</var>+2 are occupied, and seat <var>i</var>+1 is unoccupied.</p>
+<h2> Subtasks </h2>
+<p> Subtask 1 (100%): No further constraints. </p>
+<p> Subtask 2 (0%): Sample Testcases </p>
+<h2> Sample Input 1 </h2>
+<pre>
+6
+#.##.#
+</pre>
+<h2> Sample Output 1 </h2>
+<pre>
+2
+</pre>
+<h2> Explanation </h2>
+<p> <var>i</var> = 1 and 4 both satisfy the condition.
+
+</p><h2> Sample Input 2 </h2>
+<pre>
+1
+#
+</pre>
+<h2> Sample Output 2 </h2>
+<pre>
+0
+</pre>
+<h2> Sample Input 3 </h2>
+<pre>
+9
+##.#.#.##
+</pre>
+<h2> Sample Output 3 </h2>
+<pre>
+3
+</pre>

@@ -1,0 +1,89 @@
+{
+  "slug": "flooding2",
+  "title": "flooding2",
+  "source_text": "NOI 2025 Finals ( pavement )",
+  "source_contest_link": "noi2025",
+  "authors": [
+    "pavement"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 4.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    7,
+    16,
+    32,
+    40,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 9,
+  "tags": [
+    "Adhoc",
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "26-33,35,56,67,89,100",
+    "1,11,20,22,34,36-52,56,67,78,83,88,89,98,111,112,117,122",
+    "1,2,11,20-22,34,36-60,67-71,78,83-84,88-91,98,100,111-113,117,118,122",
+    "1-3,11,20-23,26,31,34,36-71,78,83-84,86,88-93,98,100-101,111-114,117-119,122",
+    "1-122",
+    "34,45,56"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 122 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:45:39Z",
+  "troll_flags": []
+}

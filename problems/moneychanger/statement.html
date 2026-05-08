@@ -1,0 +1,27 @@
+<p>Josephine the money changer was working at her kiosk one 
+day when she realized how irritating
+it was when she had to give about 20 coins to her customer. Suddenly, she had an idea.
+If she could write a program to instantly tell her how many coins she needs to make the
+value, then she could just refuse to serve her customers if they choose a value that
+requires her to select too many coins.</p>
+<p>Unfortunately, Josephine, being a lazy person, doesn’t want to learn programming all
+by herself. Your task is to write the program for her.</p>
+<p>Given n (1 ≤ <var>n</var> ≤ 100) types of coins, where each type of coin has a value
+<var>A<sub>i</sub></var> (1 ≤ <var>A<sub>i</sub></var> ≤ 10,000), and a value <var>v</var> (1 ≤ <var></var> v ≤ 10,000) which is also an
+integer, calculate the minimum number of coins needed to make <var>v</var> with the <var>n</var> coins provided.
+Note that you are allowed to use the same type of coin multiple times.</p>
+
+<p>The first line of input will be two space-separated integers, <var>n</var> and <var>v</var>.
+The following <var>n</var> lines of input will contain one integer each, representing <var>A<sub>i</sub></var>, the value of the <var>i<sup>th</sup></var> coin.</p>
+<p>Print the the minimum number of coins needed to make the value <var>v</var>.
+If it is impossible to make the value with the set of coins given, print <var>-1.</var></p>
+<pre style="position: relative;">6 99
+1
+2
+5
+10
+25
+50
+</pre>
+<pre style="position: relative;">6</pre>
+<p>6 coins are needed to make 99: 50, 25, 10, 10, 2, 2</p>

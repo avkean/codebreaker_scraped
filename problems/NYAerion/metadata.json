@@ -1,0 +1,92 @@
+{
+  "slug": "NYAerion",
+  "title": "Nanyang Aerion Adventures",
+  "source_text": "NYOI 2024 Final Round ( Pan )",
+  "source_contest_link": "nyoi2024",
+  "authors": [
+    "Pan"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    0,
+    9,
+    15,
+    25,
+    48,
+    3
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1Vrfvv7t8jhIQAXn2ef0uMYm23vCoRCfw/view"
+  ],
+  "no_acs": 18,
+  "tags": [
+    "Data Structures",
+    "Graph Theory",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "52,51",
+    "31-40",
+    "41-50",
+    "1-10,31-40",
+    "1-20,31-50",
+    "1-40"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 52 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T00:06:53Z",
+  "troll_flags": []
+}

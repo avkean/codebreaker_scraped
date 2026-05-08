@@ -1,0 +1,88 @@
+{
+  "slug": "zooqueue",
+  "title": "Zoo Queue",
+  "source_text": "NUS December Training 2021 Diagnostic Test  ( shenxy13 )",
+  "source_contest_link": null,
+  "authors": [
+    "shenxy13"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 0.5,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    13,
+    30,
+    30,
+    27,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1nuBtp9QbSlrLwGV7cPPEC9MK5d3oQNxvqgbk0L-M2sU/edit?usp=sharing"
+  ],
+  "no_acs": 133,
+  "tags": [
+    "Data Structures"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-10,41-43,47",
+    "1-20,41-44,47",
+    "1-30,41-45,47",
+    "1-48",
+    "41-42"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 48 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:21:22Z",
+  "troll_flags": []
+}

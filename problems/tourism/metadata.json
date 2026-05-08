@@ -1,0 +1,92 @@
+{
+  "slug": "tourism",
+  "title": "tourism",
+  "source_text": "HCI November Final Contest 2024 ( Tyx2019 )",
+  "source_contest_link": "hcinovfinal2024",
+  "authors": [
+    "Tyx2019"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    13,
+    21,
+    15,
+    23,
+    19,
+    9,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1V90_KQv3fpVKgeqoSaZ51DEH4afResFqDf6XGuUQbPs/edit#slide=id.p"
+  ],
+  "no_acs": 46,
+  "tags": [
+    "Syntax"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-3,36",
+    "4-8",
+    "9-12",
+    "13-18",
+    "19-24,35-37",
+    "1-37",
+    "35-37"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 37 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:16:30Z",
+  "troll_flags": []
+}

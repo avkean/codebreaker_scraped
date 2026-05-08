@@ -1,0 +1,36 @@
+<h2>Problem Description</h2>
+<p>Coco the Monkey has an array of <i>N</i> integers. Initially, the <i>i<sup>th</sup></i> integer has the value <i>A<sub>i</sub></i>.</p>
+<p>Coco the Monkey wants you to answer queries and updates, there will be a total of <i>M</i> queries and updates, in order.</p>
+<p>For each query, Coco the Monkey will provide you with two integers <i>x</i> and <i>y</i> where 0 ≤ <i>x</i> ≤ <i>y</i> ≤ <i>N</i>. You are to respond with the maximum value of the integers from <i>A[x]</i> to <i>A[y]</i> inclusive.</p>
+<p>For each update, Coco the Monkey will provide you with three integers, <i>a</i>, <i>b</i> and <i>c</i>. This means you have to add <i>c</i> to every integer from <i>A[a]</i> to <i>A[b]</i>.</p>
+<h2>Limits</h2>
+<p>For all testcases, -(10<sup>3</sup>) ≤ A<sub>i</sub>, c ≤ 10<sup>3</sup>, 0 ≤ x ≤ y &lt; N, 0 ≤ a ≤ b &lt; N.</p>
+<p>Subtask 1 (57%): 1 ≤ N ≤ 100000, 0 ≤ M ≤ 200000. For all update commands, <i>a</i> = <i>b</i>.</p>
+<p>Subtask 2 (43%): 1 ≤ N ≤ 100000, 0 ≤ M ≤ 200000. No further restrictions.</p>
+<p>Subtask 3 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>A</i>.</p>
+<p>The next line will contain a single integer, <i>M</i>.</p>
+<p><i>M</i> lines will follow. The first character of each line will be <i>T</i>.</p>
+<p>If <i>T</i> is 0, then it represents a query. 2 integers will then follow, <i>x</i> and <i>y</i>.</p>
+<p>If <i>T</i> is 1, then it represents a update. 3 integers will then follow, <i>a</i>, <i>b</i> followed by <i>c</i>.</p>
+<h2>Output</h2>
+<p>For each line of query, you are to output the maximum value of <i>A[x]</i> to <i>A[y]</i> inclusive, on a single line.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>10
+1 2 9 5 7 6 3 4 2 2
+5
+0 0 1
+0 0 9
+1 1 8 7
+0 0 9
+0 5 7
+</pre>
+
+<pre>2
+9
+16
+13
+</pre>

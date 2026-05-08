@@ -1,0 +1,34 @@
+<p>You are given an integer sequence of length <var>N</var>. The <var>i</var>-th term in the sequence is <var>a<sub>i</sub></var>.
+In one operation, you can select a term and either increment or decrement it by one.</p>
+<p>At least how many operations are necessary to satisfy the following conditions?</p>
+<ul>
+<li>For every <var>i</var> <var>(1≤i≤n)</var>, the sum of the terms from the <var>1</var>-st through <var>i</var>-th term is not zero.</li>
+<li>For every <var>i</var> <var>(1≤i≤n-1)</var>, the sign of the sum of the terms from the <var>1</var>-st through <var>i</var>-th term, is different from the sign of the sum of the terms from the <var>1</var>-st through <var>(i+1)</var>-th term.</li>
+</ul>
+<ul>
+<li><var>2 ≤ n ≤ 10<sup>5</sup></var></li>
+<li><var>|a<sub>i</sub>| ≤ 10<sup>9</sup></var></li>
+<li>Each <var>a<sub>i</sub></var> is an integer.</li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>n</var>
+<var>a<sub>1</sub></var> <var>a<sub>2</sub></var> <var>...</var> <var>a<sub>n</sub></var>
+</pre>
+<p>Print the minimum necessary count of operations.</p>
+<pre>4
+1 -3 1 0
+</pre>
+<pre>4
+</pre>
+<p>For example, the given sequence can be transformed into <var>1, -2, 2, -2</var> by four operations. The sums of the first one, two, three and four terms are <var>1, -1, 1</var> and <var>-1</var>, respectively, which satisfy the conditions.</p>
+<pre>5
+3 -6 4 -5 7
+</pre>
+<pre>0
+</pre>
+<p>The given sequence already satisfies the conditions.</p>
+<pre>6
+-1 4 3 2 -5 4
+</pre>
+<pre>8
+</pre>

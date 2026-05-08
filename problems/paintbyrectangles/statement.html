@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+            After her previous artwork was met with critical acclaim, Bessie was offered a job designing painting sets. She designs these paintings by choosing \(1 \leq N \leq 10^{5}\) axis-aligned rectangles in the plane such that no two edges are collinear. The boundaries of these rectangles define the boundaries of the painting's colored regions.
+            <br/><br/>
+            Still being an avant-garde artist, Bessie decides that the painting should resemble a Holstein cow. More specifically, each region formed by the rectangles is colored either black or white, no two adjacent regions have the same color, and the region outside of all the rectangles is colored white.
+            <br/><br/>
+            After choosing the rectangles, Bessie would like you to output one of two things based on a parameter \(T\):
+            </p><ul>
+<li>If \(T=1\), output the total number of regions.</li>
+<li>If \(T=2\), output the number of white regions followed by the number of black regions.</li>
+</ul>
+
+        \(1 \leq N \leq 10^5\)
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtasks #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>9</td>
+<td>\(1 \leq N \leq 10^3\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>14</td>
+<td>No two rectangle boundaries intersect</td>
+</tr>
+<tr>
+<td>3</td>
+<td>14</td>
+<td>\(T = 1\)<br/>The boundaries of all rectangles are connected</td>
+</tr>
+<tr>
+<td>4</td>
+<td>14</td>
+<td>\(T = 2\)<br/>The boundaries of all rectangles are connected</td>
+</tr>
+<tr>
+<td>5</td>
+<td>24</td>
+<td>\(T = 1\)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>25</td>
+<td>\(T = 2\)</td>
+</tr>
+</table>
+
+<p>
+            The first line contains \(N\) and \(T\).
+<br/><br/>
+The next \(N\) lines each contain the description of a rectangle in the form \((x_1,y_1),(x_2,y_2)\) where \(1 \leq x_1 &lt; x_2 \leq 2N\) and \(1 \leq y_1 &lt; y_2 \leq 2N\). \((x_1,y_1)\) and \((x_2,y_2)\) are the bottom left and top right corners of the rectangle respectively.
+<br/><br/>
+It is guaranteed that all the \(x_i\) form a permutation of \(1 \ldots 2N\), and the same holds for all the \(y_i\).
+        </p>
+
+<p>
+            A single integer if \(T=1\), otherwise two separated by spaces.</p>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2 1<br/>
+                    1 1 3 3<br/>
+                    2 2 4 4</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>4</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<p>There are two white regions and two black regions, for a total of four regions.
+The boundaries of all rectangles are connected, so this input would satisfy the
+conditions of subtask 3.</p>
+<figure><img src="data:image/png;base64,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"/></figure>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>5 2<br/>
+                    1 5 3 6<br/>
+                    5 4 7 9<br/>
+                    4 1 8 3<br/>
+                    9 8 10 10<br/>
+                    2 2 6 7</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>4<br/>5</code>
+</td>
+</tr>
+</table>
+<p>The boundary of the rectangle in the upper-right is not connected to the rest of
+the boundaries, so this input would not satisfy the conditions of subtask 4.</p>
+<figure><img src="data:image/png;base64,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"/></figure>

@@ -1,0 +1,35 @@
+<h2>Problem Description</h2>
+<p>Steven and Felix wrote and then sell "Competitive Programming 2" (CP2) book via lulu.com.<br/>
+Every day, lulu reports the number of book sales (usually not 0 :D) to Steven, the main author.<br/>
+(btw, today, Steven records an additional 8 (eight) books sold locally to CS3233 students :D).<br/>
+Over <b>N</b> days (0 &lt; <b>N</b> &lt;= 2555, or 7 years), Steven enters this sales data into a list <b>L</b>.<br/>
+Thus, list <b>L</b> contains <b>N</b> non-negative integers, each of them less than or equal to 50 (the record sale in one single day via lulu.com is 26 books).</p>
+<p>Now, Steven wants to analyze this data.<br/>
+He wants to know the minimal length of the sublist <b>Lsub</b> of <i>consecutive elements</i> of list <b>L</b>,<br/>
+such that the sum of <b>Lsub</b> is greater than or equal to a positive integer <b>S</b> (0 &lt; <b>S</b> &lt; 10000).</p>
+<p>(fyi, he wants to compute this because he said that the days in <b>Lsub</b> are his "happy days" because many people buy his book beyond his target level <b>S</b>).</p>
+<h2>Input</h2>
+<p>Many test cases will be given.<br/>
+For each test case the program has to read the numbers <b>N</b> and <b>S</b>, separated by a space, from the first line.<br/>
+The <b>N</b> integers of list <b>L</b> are given in the second line of the test case, separated by a space.<br/>
+The input will finish with the end of file (EOF) signal.</p>
+<h2>Output</h2>
+<p>For each test case, print the result on separate line.<br/>
+If there is no such <b>Lsub</b>, simply print 0 in a line by itself.</p>
+<h2>Sample Input</h2>
+<pre>10 15
+5 1 3 5 10 7 4 9 2 8
+5 11
+1 2 3 4 5
+5 16
+1 2 3 4 5
+</pre>
+<h2>Sample Output</h2>
+<pre>2 
+3
+0
+</pre>
+<h2>Explanation</h2>
+<p>For the first test case, <b>Lsub</b> = [10 7] of length 2 in <b>L</b> = 5 1 3 5 [10 7] 4 9 2 8 has sum &gt;= 15, output 2.<br/>
+For the second test case, <b>Lsub</b> = [3 4 5] of length 3 in <b>L</b> = 1 2 [3 4 5] has sum &gt;= 11, output 3.<br/>
+There is no answer in the third test case.</p>

@@ -1,0 +1,90 @@
+{
+  "slug": "paint_apio",
+  "title": "paint_apio",
+  "source_text": "APIO 2020",
+  "source_contest_link": "apio2020",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.5,
+  "memory_limit_mb": 512,
+  "subtask_scores": [
+    12,
+    15,
+    13,
+    23,
+    37,
+    0
+  ],
+  "editorials": [
+    "https://codeforces.com/blog/entry/81505"
+  ],
+  "no_acs": 19,
+  "tags": [
+    "Adhoc",
+    "Line Sweep/Sliding Window",
+    "Square Root Decomposition"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-66",
+    "1-21,67-104",
+    "1-24,67-132",
+    "1-39,67-176",
+    "1-215",
+    "214-214"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 215 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:01:12Z",
+  "troll_flags": []
+}

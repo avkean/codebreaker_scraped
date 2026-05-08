@@ -1,0 +1,41 @@
+<p>
+    There are <var>N</var> cards, numbered 1 to <var>N</var>.
+</p>
+<p>
+    Card <var>i</var> has a positive integer <var>A<sub>i</sub></var> written on it.
+</p>
+<p>
+    You can choose three of these cards and concatenate the integers written on them in any order you like to make a new integer.
+    For example, if you choose cards with 1, 23, and 4 written on them, you can make integers such as 1234 and 4231.
+</p><p>
+    Find the maximum integer you can make.
+</p>
+<ul>
+<li>3 ≤ <var>N</var> ≤ 2×10<sup>5</sup></li>
+<li>1 ≤ <var>A<sub>i</sub></var> &lt; 10<sup>6</sup></li>
+<li>All values in input are integers.</li>
+</ul>
+
+<p>Input is given from Standard Input in the following format:</p>
+<pre style="position: relative;">
+<var>N</var>
+<var>A<sub>1</sub></var> <var>A<sub>2</sub></var> ... <var>A<sub>N</sub></var>
+</pre>
+
+<p>Print the maximum integer you can make.</p>
+<pre style="position: relative;">
+5
+1 4 3 5 8
+</pre>
+<pre style="position: relative;">854</pre>
+<p>
+    If you choose cards with 4, 5, and 8 written on them, you can make 458, 485, 548, 584, 845, or 854.
+</p>
+<p>
+    You can make nothing greater than 854, so the answer is 854.
+</p>
+<pre style="position: relative;">
+8
+813 921 481 282 120 900 555 409    
+</pre>
+<pre style="position: relative;">921900813</pre>

@@ -1,0 +1,96 @@
+{
+  "slug": "devour",
+  "title": "devour",
+  "source_text": "HCI November Final Contest 2023 ( penguin133 )",
+  "source_contest_link": "hcinovfinal2023",
+  "authors": [
+    "penguin133"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    3,
+    12,
+    9,
+    15,
+    16,
+    9,
+    10,
+    26,
+    0
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1xpWFr4YX8GXWPdo3Er08LzFU8SFZzOM4rxiUNgnu3_k/edit#slide=id.p"
+  ],
+  "no_acs": 109,
+  "tags": [
+    "Adhoc"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "3-5",
+    "1-2,6-15",
+    "1-2,6-25",
+    "1-35",
+    "1-45",
+    "46-49",
+    "50-59",
+    "1-69",
+    "1-2"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 69 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:17:36Z",
+  "troll_flags": []
+}

@@ -1,0 +1,69 @@
+<script async="" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML" type="text/javascript">
+</script>
+<script type="text/x-mathjax-config">
+  MathJax.Hub.Config({
+    extensions: [
+      "MathMenu.js",
+      "MathZoom.js",
+      "AssistiveMML.js",
+      "a11y/accessibility-menu.js"
+    ],
+    jax: ["input/TeX", "output/CommonHTML"],
+    TeX: {
+      extensions: [
+        "AMSmath.js",
+        "AMSsymbols.js",
+        "noErrors.js",
+        "noUndefined.js",
+      ]
+    }
+  });
+</script>
+
+<p>Solve the problem below for \(T\) test cases.</p>
+<p>You have a chess board of dimension \(1 \times M\) with positions numbered from \(1\) to \(M\) from left to right. You have \(N\) identical pawns, initially lined up from position \(1\) to \(N\) on the chess board. You can do any of the following operations as many number of times in any order:</p>
+<ul>
+<li>Select the \(i\)-th pawn from the left (\(1 \le i \le N - 2\)) such that the right of the \((i + 2)\)-th pawn is inside the chessboard, and move the \(i\)-th pawn one position to the right of the \((i+2)\)-th pawn. While there are two pawns on the same position, move one of the pawns one position to the left.</li>
+<li>Rotate the board \(180\) degrees, i.e., a pawn at position \(x\) will end up at position \(M - x + 1\).</li>
+</ul>
+<p>Find the number of distinct configurations of pawns that you can end up with after doing the above operations modulo \(998244353\).</p>
+<p>Two configurations are considered distinct if there is at least one position where one configuration has a pawn but not the other.</p>
+
+<ul>
+<li>\(1 \le T \le 10000\)</li>
+<li>\(3 \le N \le M \le 200\;000\)</li>
+</ul>
+
+<p>The first line contains the number of test cases is in the following format:</p>
+<pre>
+<code>T</code></pre>
+<p>Then \(T\) test cases follow, each in the following format:</p>
+<pre>
+N M
+</pre>
+
+<p>For each test case, output an integer representing the number of distinct configurations modulo \(998244353\).</p>
+
+<pre>
+<code>2
+4 6
+69 420</code></pre>
+
+<pre>
+<code>11
+440614405</code></pre>
+
+<p>By letting \(\texttt{1}\) denote pawns and \(\texttt{0}\) denote empty positions, the possible configurations for the first example are:</p>
+<ul>
+<li>\(\texttt{111100}\)</li>
+<li>\(\texttt{111010}\)</li>
+<li>\(\texttt{111001}\)</li>
+<li>\(\texttt{110101}\)</li>
+<li>\(\texttt{101110}\)</li>
+<li>\(\texttt{101011}\)</li>
+<li>\(\texttt{100111}\)</li>
+<li>\(\texttt{011110}\)</li>
+<li>\(\texttt{011101}\)</li>
+<li>\(\texttt{010111}\)</li>
+<li>\(\texttt{001111}\)</li>
+</ul>

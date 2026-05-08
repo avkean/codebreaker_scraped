@@ -1,0 +1,2311 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Home </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							yhplod (admin)
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/yhplod"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+<br>
+
+<div class="container-fluid col">
+        <script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+	
+	<div class="container">
+		<br>
+		<h1 style="text-align:center;">Welcome to Codebreaker!</h1>
+		<p> Codebreaker is the official platform for Singapore Informatics Olympiad training and contests. We have run selection for the International Olympiad in Informatics for the delegations of Singapore and Indonesia, as well as countless official national and school training programmes. </p>
+	</div>
+
+	<div class="row">
+		<div class="col-md home-box m-2 d-flex flex-column justify-content-end" id="problems-card">
+			<div class="row d-flex flex-row justify-content-center p-2 pt-5">
+				<h2 style="text-align: center;">2190 problems</h2>
+			</div>
+			<a href="/problems" class="row home-click p-2">
+				<p style="margin:0;">
+					All problems
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+					</svg>
+				</p>
+			</a>
+		</div>
+		<div class="col-md home-box m-2 d-flex flex-column justify-content-end">
+			<div class="row d-flex flex-row justify-content-center p-2 pt-5">
+				<h2 style="text-align: center;">888000 submissions</h2>
+			</div>
+			<a href="/submissions" class="row home-click p-2">
+				<p style="margin:0;">
+					Recent submissions
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+					</svg>
+				</p>
+			</a>
+		</div>
+		<div class="col-md home-box m-2 d-flex flex-column justify-content-end">
+			<div class="row d-flex flex-row justify-content-center p-2 pt-5">
+				<h2 style="text-align: center;">8931 users</h2>
+			</div>
+			<a href="/rankings" class="row home-click p-2">
+				<p style="margin:0;">
+					Rankings
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+					</svg>
+				</p>
+			</a>
+		</div>
+		<div class="col-md home-box m-2 d-flex flex-column justify-content-end">
+			<div class="row d-flex flex-row justify-content-center p-2 pt-5">
+				<h2 style="text-align: center;">105 countries</h2>
+			</div>
+			<a href="https://en.wikipedia.org/wiki/Lists_of_countries_and_territories" class="row home-click p-2">
+				<p style="margin:0;">
+					Countries of the World
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+					</svg>
+				</p>
+			</a>
+		</div>
+		<div class="col-md home-box m-2 d-flex flex-column justify-content-end" id="new-user-box">
+			<div class="row d-flex flex-row justify-content-center p-2 pt-5">
+				<h2 style="text-align: center;">New to Codebreaker?</h2>
+			</div>
+			<a href="#" class="row home-click p-2" id="start-tour-btn">
+				<p style="margin:0;">
+					Click here to start tour
+					<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+						<path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+					</svg>
+				</p>
+				<script type="text/javascript">
+					$("#start-tour-btn").click(function(){tour.restart();});
+				</script>
+			</a>
+		</div>
+	</div>
+	<div class="row">
+		<div class="col-md-5" id="calendar-div" style="padding: 20px;">
+			<div class="card text-left" style="margin-bottom: -1px; margin-right: 12px;">
+				<div class="card-header bg-white" data-toggle="collapse" data-target="#contests" aria-expanded="true"><b>Public Contests</b></div>
+				<div id="contests" class="collapse show" style="">
+					<div class="card-body" style="height: auto;">
+						<div id="calendar"></div>
+						<script>
+							function decodeHtml(html) {
+							    var txt = document.createElement("textarea");
+							    txt.innerHTML = html;
+							    return txt.value;
+							}
+							function getDateString(date){
+							    return date.toLocaleString('en-GB');
+							}
+							document.addEventListener('DOMContentLoaded', function() {
+								var calendarEl = document.getElementById('calendar');
+								var calendar = new FullCalendar.Calendar(calendarEl, {
+									initialView: 'dayGridMonth',
+									eventClick: function(info){
+										info.jsEvent.preventDefault();
+										if(info.event.url){
+											window.open(info.event.url);
+										}
+									},
+									eventDidMount: function(info){
+										var tooltip = new bootstrap.Tooltip(info.el, {
+											title: `<b>${info.event.title}</b> <br> ${getDateString(info.event.start)} to ${getDateString(info.event.end)}`,
+											html: true
+										});
+									}
+								});
+								calendar.render();
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools&#39; 2022"),
+										start: "2022-04-01 15:00:00",
+										end: "2022-04-03 23:59:59",
+										url: "/contest/aprilfools2022",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 8 (DP I)"),
+										start: "2021-12-20 10:00:00",
+										end: "2021-12-20 12:00:00",
+										url: "/contest/dec2021ec8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Contest Mode Testing Contest A"),
+										start: "2024-11-30 12:45:00",
+										end: "2024-11-30 13:45:00",
+										url: "/contest/contestModeA",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 6 (DP III)"),
+										start: "2024-12-18 09:00:00",
+										end: "2024-12-18 12:00:00",
+										url: "/contest/dec2024ac6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 2 (Greedy) (Lab 1)"),
+										start: "2024-12-09 09:00:00",
+										end: "2024-12-09 12:00:00",
+										url: "/contest/dec2024ac2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools 2026"),
+										start: "2026-04-01 00:00:00",
+										end: "2026-04-12 23:59:59",
+										url: "/contest/aprilfools2026",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 15"),
+										start: "2022-07-13 13:20:00",
+										end: "2022-07-13 18:20:00",
+										url: "/contest/ioitraining22contest15",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI Novcourse Final Contest 2023"),
+										start: "2023-11-20 9:20:00",
+										end: "2023-11-25 23:59:59",
+										url: "/contest/ri2023decsel",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Testing Contest 2"),
+										start: "2021-12-06 15:14:45",
+										end: "2021-12-06 15:25:45",
+										url: "/contest/testingfunnyy",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 4 (DS I, Monostack)"),
+										start: "2024-12-14 09:00:00",
+										end: "2024-12-14 12:00:00",
+										url: "/contest/dec2024ec4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCNY DP"),
+										start: "2025-08-02 10:34:26",
+										end: "2025-08-03 22:00:00",
+										url: "/contest/hcny02082025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 5 (Nonlinear DS + 2 Pointers)"),
+										start: "2025-12-15 9:00:00",
+										end: "2025-12-15 12:00:00",
+										url: "/contest/dec2025ec5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 12"),
+										start: "2022-07-04 12:45:00",
+										end: "2022-07-04 17:45:00",
+										url: "/contest/ioitraining22contest12",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 8"),
+										start: "2022-06-25 13:00:00",
+										end: "2022-06-25 18:00:00",
+										url: "/contest/ioitraining22contest8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NUSH IOT II Test 1 2021"),
+										start: "2021-08-21 14:20:00",
+										end: "2021-08-23 00:00:00",
+										url: "/contest/nushiotiit1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 11 (Trees 2)"),
+										start: "2020-12-26 10:00:00",
+										end: "2020-12-26 13:00:00",
+										url: "/contest/dec2020c11",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 4"),
+										start: "2022-06-10 12:30:00",
+										end: "2022-06-10 17:30:00",
+										url: "/contest/ioitraining22contest4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools 2024"),
+										start: "2024-04-01 00:00:00",
+										end: "2024-04-07 23:59:59",
+										url: "/contest/aprilfools2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 8 (Trees III)"),
+										start: "2022-12-21 09:00:00",
+										end: "2022-12-21 12:00:00",
+										url: "/contest/dec2022c8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 2 (Data Structures II)"),
+										start: "2021-12-08 10:00:00",
+										end: "2021-12-08 13:00:00",
+										url: "/contest/dec2021c3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 9e"),
+										start: "2022-12-27 09:00:00",
+										end: "2022-12-27 12:00:00",
+										url: "/contest/dec2022c9e",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("ANDSS Welcome 2023 Day 1"),
+										start: "2023-01-18 16:20:00",
+										end: "2023-01-18 17:50:00",
+										url: "/contest/andsswelcome2023d1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 6"),
+										start: "2022-06-18 13:00:00",
+										end: "2022-06-18 18:00:00",
+										url: "/contest/ioitraining22contest6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI CSS Contest 1"),
+										start: "2021-07-14 09:00:00",
+										end: "2021-07-21 09:00:00",
+										url: "/contest/ricsscontest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 8 (Trees III)"),
+										start: "2023-12-23 09:00:00",
+										end: "2023-12-23 12:00:00",
+										url: "/contest/dec2023ac8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 7 (Dynamic Programming III)"),
+										start: "2021-12-20 10:00:00",
+										end: "2021-12-20 13:00:00",
+										url: "/contest/dec2021c8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 5"),
+										start: "2021-07-22 00:00:00",
+										end: "2021-07-30 23:59:59",
+										url: "/contest/edu5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP 2026 Contest 2"),
+										start: "2026-02-09 16:00:00",
+										end: "2026-02-09 17:30:00",
+										url: "/contest/ricp2026c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 7"),
+										start: "2021-08-28 00:00:00",
+										end: "2021-09-12 23:59:59",
+										url: "/contest/edu7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NJ SH Training Contest 2 (Greedy)"),
+										start: "2021-10-31 13:00:00",
+										end: "2021-10-31 16:10:00",
+										url: "/contest/NJSH1031",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("EGOI Training &#39;22 Contest 3"),
+										start: "2022-09-24 08:00:00",
+										end: "2022-09-26 08:00:00",
+										url: "/contest/egoitraining22contest3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 5 (Dynamic Programming II)"),
+										start: "2021-12-15 10:00:00",
+										end: "2021-12-15 13:00:00",
+										url: "/contest/dec2021c6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Lab 2 Contest 8 (Review II)"),
+										start: "2024-12-23 09:00:00",
+										end: "2024-12-23 12:00:00",
+										url: "/contest/dec2024lab28",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Hello 2025"),
+										start: "2025-01-01 00:00:00",
+										end: "2025-01-07 23:59:59",
+										url: "/contest/hello2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Selection Test"),
+										start: "2023-12-02 13:00:00",
+										end: "2023-12-02 18:00:00",
+										url: "/contest/dec2023sel",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("EGOI Training &#39;22 Contest 2"),
+										start: "2022-09-17 08:00:00",
+										end: "2022-09-19 08:00:00",
+										url: "/contest/egoitraining22contest2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 6 (DP III)"),
+										start: "2023-12-18 09:00:00",
+										end: "2023-12-18 12:00:00",
+										url: "/contest/dec2023ac6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYOI 2024 Final Round (Public Mirror)"),
+										start: "2024-11-11 09:00:00",
+										end: "2024-11-13 13:00:00",
+										url: "/contest/nyoi2024mirror",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2024 Day 1 Open Mirror"),
+										start: "2024-07-29 15:40:00",
+										end: "2024-08-05 23:40:00",
+										url: "/contest/aoi24d1open",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Selection Test"),
+										start: "2025-12-01 13:05:00",
+										end: "2025-12-01 18:05:00",
+										url: "/contest/dec2025sel",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYOI 2024 Final Round"),
+										start: "2024-11-11 09:00:00",
+										end: "2024-11-11 13:10:00",
+										url: "/contest/nyoi2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("December Course Mock Selection Test 2023"),
+										start: "2023-11-11 11:11:11",
+										end: "2023-12-02 09:00:00",
+										url: "/contest/mockdiag2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NUSH Training Contest"),
+										start: "2025-11-14 13:20:00",
+										end: "2025-11-14 17:20:00",
+										url: "/contest/14112025nush",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 2 (Big O Notation, Algorithmic Thinking, Sorting)"),
+										start: "2024-12-09 09:00:00",
+										end: "2024-12-09 12:00:00",
+										url: "/contest/dec2024ec2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYOI 2024 Practice Round"),
+										start: "2024-10-29 13:00:00",
+										end: "2024-11-10 23:59:59",
+										url: "/contest/nyoi2024practice",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 7 (Classic Techniques)"),
+										start: "2020-12-16 10:00:00",
+										end: "2020-12-16 13:00:00",
+										url: "/contest/dec2020c7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Advanced Contest 2 (DP II)"),
+										start: "2024-11-12 08:40:00",
+										end: "2024-11-12 11:40:00",
+										url: "/contest/rinov2024ac2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2023 Day 1"),
+										start: "2023-08-14 15:50:00",
+										end: "2023-08-14 17:50:00",
+										url: "/contest/aoi2023day1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("ANDSS Training Minicontest 1"),
+										start: "2026-04-15 15:30:00",
+										end: "2026-04-15 18:00:00",
+										url: "/contest/andsstrngminicontest2026",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2022 Day 2 (Contest)"),
+										start: "2022-11-10 14:20:00",
+										end: "2022-11-10 15:50:00",
+										url: "/contest/ovcourse2022contestd2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 6 (Greedy)"),
+										start: "2021-12-15 10:00:00",
+										end: "2021-12-15 12:00:00",
+										url: "/contest/dec2021ec6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 6 (DS II)"),
+										start: "2020-12-14 10:00:00",
+										end: "2020-12-14 13:00:00",
+										url: "/contest/dec2020c6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 6 (Bruteforce + Greedy)"),
+										start: "2025-12-17 9:00:00",
+										end: "2025-12-17 12:00:00",
+										url: "/contest/dec2025ec6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 4 (Data Structures III)"),
+										start: "2021-12-13 10:00:00",
+										end: "2021-12-13 13:00:00",
+										url: "/contest/dec2021c5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Elementary Contest 1 (Syntax)"),
+										start: "2024-11-08 08:30:00",
+										end: "2024-11-08 11:30:00",
+										url: "/contest/rinov2024ec1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 7.1"),
+										start: "2022-08-04 20:00:00",
+										end: "2022-08-05 01:00:00",
+										url: "/contest/ioitraining22random7mirror",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Lab 2 Contest 9 (Review III)"),
+										start: "2024-12-28 09:00:00",
+										end: "2024-12-28 12:00:00",
+										url: "/contest/dec2024ac9b",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2024 Day 2 Open Mirror"),
+										start: "2024-07-31 15:40:00",
+										end: "2024-08-07 15:40:00",
+										url: "/contest/aoi24d2open",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2025 Day 2 Open"),
+										start: "2025-08-06 15:40:00",
+										end: "2025-08-12 15:40:00",
+										url: "/contest/aoi2025day2open",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 5 (Trees I)"),
+										start: "2023-12-16 09:00:00",
+										end: "2023-12-16 12:00:00",
+										url: "/contest/dec2023ac5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Andss 2026 Coding Selection Test "),
+										start: "2026-02-02 15:45:00",
+										end: "2026-02-02 17:25:00",
+										url: "/contest/andsscodingsel2026",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 9 (DP II)"),
+										start: "2021-12-22 10:00:00",
+										end: "2021-12-22 12:00:00",
+										url: "/contest/dec2021ec9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("EGOI Training &#39;22 Contest 5"),
+										start: "2022-10-08 08:00:00",
+										end: "2022-10-10 08:00:00",
+										url: "/contest/egoitraining22contest5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 6 (Trees I)"),
+										start: "2025-12-17 9:00:00",
+										end: "2025-12-17 12:00:00",
+										url: "/contest/dec2025ac6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 (Advanced) Practice Contest 3: Intermediate Data Structures, Greedy"),
+										start: "2025-06-19 09:15:00",
+										end: "2025-06-19 11:30:00",
+										url: "/contest/cpic2025day4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 (Advanced) Practice Contest 2: Basic Data Structures, Prefix Sums"),
+										start: "2025-06-18 9:15:00",
+										end: "2025-06-18 11:15:00",
+										url: "/contest/cpic2025advday3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 3 (DS III)"),
+										start: "2024-12-11 09:00:00",
+										end: "2024-12-11 12:00:00",
+										url: "/contest/dec2024ac3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 6B"),
+										start: "2021-08-08 20:00:00",
+										end: "2021-08-22 20:00:00",
+										url: "/contest/edu6B",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 7 (Trees II)"),
+										start: "2023-12-20 09:00:00",
+										end: "2023-12-20 12:00:00",
+										url: "/contest/dec2023ac7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Final Contest"),
+										start: "2021-12-29 13:00:00",
+										end: "2021-12-29 18:00:00",
+										url: "/contest/dec2021efin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 1 (Classic Techniques and DS II)"),
+										start: "2023-12-06 09:00:00",
+										end: "2023-12-06 12:00:00",
+										url: "/contest/dec2023ac1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 7 (DS II)"),
+										start: "2023-12-20 09:00:00",
+										end: "2023-12-20 12:00:00",
+										url: "/contest/dec2023ec7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 Final Contest"),
+										start: "2025-06-20 12:30:00",
+										end: "2025-06-20 16:30:00",
+										url: "/contest/cpic2025final",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 11"),
+										start: "2022-07-02 13:00:00",
+										end: "2022-07-02 18:00:00",
+										url: "/contest/ioitraining22contest11",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 3 (DS III)"),
+										start: "2025-12-10 9:00:00",
+										end: "2025-12-10 12:15:00",
+										url: "/contest/dec2025ac3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 2 (STL &amp; math)"),
+										start: "2020-12-05 10:00:00",
+										end: "2020-12-05 13:00:00",
+										url: "/contest/dec2020c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 6 (DP III)"),
+										start: "2022-12-17 09:10:00",
+										end: "2022-12-17 12:10:00",
+										url: "/contest/dec2022c6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 7 (Trees II)"),
+										start: "2025-12-19 9:00:00",
+										end: "2025-12-19 12:00:00",
+										url: "/contest/dec2025ac7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2025 Contest 1"),
+										start: "2025-11-17 09:41:11",
+										end: "2025-11-17 11:11:11",
+										url: "/contest/rinov2025c1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 BAPS"),
+										start: "2021-12-29 13:00:00",
+										end: "2021-12-29 18:00:00",
+										url: "/contest/dec2021baps",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 5 (Complete Search, Binary Search)"),
+										start: "2023-12-16 09:00:00",
+										end: "2023-12-16 12:00:00",
+										url: "/contest/dec2023ec5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 4 (GT I)"),
+										start: "2020-12-09 10:00:00",
+										end: "2020-12-09 13:00:00",
+										url: "/contest/dec2020c4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 8 (Trees III)"),
+										start: "2024-12-23 09:00:00",
+										end: "2024-12-23 12:01:00",
+										url: "/contest/dec2024ac8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 BAPS"),
+										start: "2020-12-28 12:30:00",
+										end: "2020-12-28 17:30:00",
+										url: "/contest/dec2020baps",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI November Final Contest 2023"),
+										start: "2023-11-27 13:14:00",
+										end: "2023-11-27 18:14:00",
+										url: "/contest/hcinovfinal2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI November Final Contest 2024"),
+										start: "2024-11-27 12:00:00",
+										end: "2024-11-27 17:00:00",
+										url: "/contest/hcinovfinal2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 13"),
+										start: "2022-07-06 13:10:00",
+										end: "2022-07-06 18:10:00",
+										url: "/contest/ioitraining22contest13",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 8 (DP I)"),
+										start: "2025-12-22 9:00:00",
+										end: "2025-12-22 12:00:00",
+										url: "/contest/dec2025ec8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Advanced Contest 1 (Graph Theory II, Trees I, Math)"),
+										start: "2024-11-08 09:31:10",
+										end: "2024-11-08 12:31:10",
+										url: "/contest/rinov2024ac1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI 2025 EC³ Beginner Contest"),
+										start: "2025-05-07 15:40:00",
+										end: "2025-05-07 17:15:00",
+										url: "/contest/ec3beginner2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 5"),
+										start: "2022-06-13 12:30:00",
+										end: "2022-06-13 17:30:00",
+										url: "/contest/ioitraining22contest5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 3 (STL Functions and Precomputation)"),
+										start: "2021-12-08 10:00:00",
+										end: "2021-12-08 12:00:00",
+										url: "/contest/dec2021ec1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 8 (DP)"),
+										start: "2024-12-23 09:00:00",
+										end: "2024-12-23 12:00:00",
+										url: "/contest/dec2024ec8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 7 (DS II + Two Pointers)"),
+										start: "2024-12-21 09:00:00",
+										end: "2024-12-21 12:00:00",
+										url: "/contest/dec2024ec7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 3 (DS III)"),
+										start: "2023-12-11 09:00:00",
+										end: "2023-12-11 12:00:00",
+										url: "/contest/dec2023ac3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("DHS SHICC 2025 Term 3 C++ Quiz"),
+										start: "2025-08-20 16:10:00",
+										end: "2025-08-20 18:10:00",
+										url: "/contest/dhsshicc2025term3cppquiz",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 1 (Classic Techniques + DS II)"),
+										start: "2025-12-05 9:00:00",
+										end: "2025-12-05 12:00:01",
+										url: "/contest/dec2025ac1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 4 (Linear DS)"),
+										start: "2025-12-12 9:00:00",
+										end: "2025-12-12 12:00:00",
+										url: "/contest/dec2025ec4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 9 (DP II)"),
+										start: "2023-12-27 09:00:00",
+										end: "2023-12-27 12:00:00",
+										url: "/contest/dec2023ec9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 5 (DP II)"),
+										start: "2025-12-15 9:00:00",
+										end: "2025-12-15 12:00:00",
+										url: "/contest/dec2025ac5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 3 (STL, Precomputation) "),
+										start: "2023-12-11 09:00:00",
+										end: "2023-12-11 12:00:00",
+										url: "/contest/dec2023ec3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Valentine&#39;s Day Contest 2023"),
+										start: "2023-02-14 00:00:00",
+										end: "2023-02-21 23:59:59",
+										url: "/contest/valentines2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("ANDSS Welcome 2023 Day 2"),
+										start: "2023-01-27 14:00:00",
+										end: "2023-01-27 18:00:00",
+										url: "/contest/andsswelcome2023d2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 6 (Greedy)"),
+										start: "2023-12-18 09:00:00",
+										end: "2023-12-18 12:00:00",
+										url: "/contest/dec2023ec6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RdeV NOI 2026 Mock Contest 1"),
+										start: "2026-03-04 15:15:00",
+										end: "2026-03-04 17:15:00",
+										url: "/contest/rdev2026c1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 6"),
+										start: "2022-08-01 13:00:00",
+										end: "2022-08-01 18:00:00",
+										url: "/contest/ioitraining22random6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 8 (Greedy)"),
+										start: "2020-12-19 10:00:00",
+										end: "2020-12-19 13:00:00",
+										url: "/contest/dec2020c8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 9 (DP IV)"),
+										start: "2024-12-28 09:00:00",
+										end: "2024-12-28 12:00:00",
+										url: "/contest/dec2024ac9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NUSH IOT II Test 2 2021"),
+										start: "2021-10-09 14:20:00",
+										end: "2021-10-11 00:00:00",
+										url: "/contest/nushiotiit2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2024 Final Contest"),
+										start: "2024-06-21 12:30:00",
+										end: "2024-06-21 16:00:00",
+										url: "/contest/cpic24final",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 5 (DS I)"),
+										start: "2020-12-12 10:00:00",
+										end: "2020-12-12 13:00:00",
+										url: "/contest/dec2020c5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 1 (Syntax)"),
+										start: "2023-12-06 9:00:00",
+										end: "2023-12-06 12:00:00",
+										url: "/contest/dec2023ec1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Diagnostic Test"),
+										start: "2024-11-02 08:00:00",
+										end: "2024-11-05 20:00:00",
+										url: "/contest/rinov2024diag",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI NOI Training 2023 Advanced 1"),
+										start: "2023-11-08 09:45:46",
+										end: "2023-11-08 12:30:00",
+										url: "/contest/hci2023adv1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 4 (DP II)"),
+										start: "2023-12-13 09:00:00",
+										end: "2023-12-13 12:00:00",
+										url: "/contest/dec2023ac4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2023 Day 2"),
+										start: "2023-08-21 15:50:00",
+										end: "2023-08-21 17:50:00",
+										url: "/contest/aoi2023day2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 2 (Big O Notation, Algorithmic Thinking, Sorting)"),
+										start: "2023-12-09 09:00:00",
+										end: "2023-12-09 12:00:00",
+										url: "/contest/dec2023ec2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Hello 2021"),
+										start: "2021-01-01 00:00:00",
+										end: "2021-01-07 23:59:59",
+										url: "/contest/hello2021",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Hello 2023"),
+										start: "2023-01-02 19:45:00",
+										end: "2023-01-02 23:00:00",
+										url: "/contest/hello2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 9 (DP IV)"),
+										start: "2023-12-27 09:00:00",
+										end: "2023-12-27 12:00:00",
+										url: "/contest/dec2023ac9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI EC³ Final Contest"),
+										start: "2022-07-29 14:30:00",
+										end: "2022-07-29 17:30:00",
+										url: "/contest/hciec3final2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 9 (GT I)"),
+										start: "2024-12-28 09:00:00",
+										end: "2024-12-28 12:00:00",
+										url: "/contest/dec2024ec9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Elementary Contest 2 (STL Data Structures)"),
+										start: "2024-11-12 08:30:00",
+										end: "2024-11-12 11:30:00",
+										url: "/contest/rinov2024ec2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 2 (Greedy)"),
+										start: "2022-12-07 09:12:00",
+										end: "2022-12-07 12:12:00",
+										url: "/contest/dec2022c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Novcourse 2023 Day 1 Contest"),
+										start: "2023-11-08 13:00:00",
+										end: "2023-11-08 16:00:00",
+										url: "/contest/novcourse2023d1contest",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Valentines Contest 2021 (dedicated to Shiwei)"),
+										start: "2021-02-14 00:00:00",
+										end: "2021-02-21 00:00:00",
+										url: "/contest/valentines2021",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Codebreaker Cancer Contest 2026"),
+										start: "2026-02-04 06:07:00",
+										end: "2026-02-24 06:07:00",
+										url: "/contest/ccc2026",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 8 (Recursion + DP I)"),
+										start: "2023-12-23 09:00:00",
+										end: "2023-12-23 12:00:00",
+										url: "/contest/dec2023ec8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 2"),
+										start: "2022-06-06 13:00:00",
+										end: "2022-06-06 18:00:00",
+										url: "/contest/ioitraining22contest2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP 2026 Contest 3"),
+										start: "2026-02-23 16:00:00",
+										end: "2026-02-23 17:29:00",
+										url: "/contest/ricp2026c3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Andss 2025 Coding Selection Test"),
+										start: "2025-01-27 16:05:00",
+										end: "2025-01-27 17:35:00",
+										url: "/contest/andsscodingsel2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 4"),
+										start: "2022-07-25 13:00:00",
+										end: "2022-07-25 18:00:00",
+										url: "/contest/ioitraining22random4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI Grab Fest 2023"),
+										start: "2023-02-10 13:30:00",
+										end: "2023-02-10 16:00:00",
+										url: "/contest/rigrabfest2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI EC³ Beginner Contest"),
+										start: "2023-05-05 14:30:00",
+										end: "2023-05-05 17:05:00",
+										url: "/contest/hciec3beginner",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP 2026 Contest 1"),
+										start: "2026-02-02 16:00:00",
+										end: "2026-02-02 17:30:00",
+										url: "/contest/ricp2026c1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Advanced Contest 2 (Greedy)"),
+										start: "2023-12-09 09:00:00",
+										end: "2023-12-09 12:00:00",
+										url: "/contest/dec2023ac2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Codebreaker Fundraiser Contest 2024"),
+										start: "2024-05-24 20:00:00",
+										end: "2024-06-02 23:59:59",
+										url: "/contest/fundraiser24",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("SG IO Course Final Contest"),
+										start: "2024-08-03 00:00:00",
+										end: "2024-08-05 00:00:00",
+										url: "/contest/sgiocfinal",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 3"),
+										start: "2022-07-23 13:00:00",
+										end: "2022-07-23 18:15:00",
+										url: "/contest/ioitraining22random3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 9 (Graphs)"),
+										start: "2025-12-26 9:00:00",
+										end: "2025-12-26 12:00:20",
+										url: "/contest/dec2025ac9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 8 (Goodbye oolimry)"),
+										start: "2021-10-09 00:00:00",
+										end: "2021-10-31 23:59:59",
+										url: "/contest/edu8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 2 (Greedy)"),
+										start: "2025-12-08 9:00:00",
+										end: "2025-12-08 12:00:00",
+										url: "/contest/dec2025ac2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Testing"),
+										start: "2023-11-23 07:00:00",
+										end: "2023-11-29 08:00:00",
+										url: "/contest/test",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 1 (Classic Techniques)"),
+										start: "2021-12-06 10:00:00",
+										end: "2021-12-06 13:00:00",
+										url: "/contest/dec2021c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Advanced Final Contest"),
+										start: "2024-11-19 13:55:00",
+										end: "2024-11-19 18:55:00",
+										url: "/contest/rinov2024afin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("2022 December Course Diagnostic Test (30 Nov)"),
+										start: "2022-11-30 14:15:00",
+										end: "2022-11-30 17:50:00",
+										url: "/contest/diag30nov",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI EC³ Mini Contest 1"),
+										start: "2022-04-22 14:40:00",
+										end: "2022-04-22 17:10:00",
+										url: "/contest/hciec3final1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 9 (Graph I)"),
+										start: "2025-12-26 9:00:00",
+										end: "2025-12-26 12:00:00",
+										url: "/contest/dec2025ec9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 7 (DS II)"),
+										start: "2021-12-18 10:00:00",
+										end: "2021-12-18 12:00:00",
+										url: "/contest/dec2021ec7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools 2025"),
+										start: "2025-03-31 23:59:59",
+										end: "2025-04-15 00:00:59",
+										url: "/contest/aprilfools2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP Post Contest 2"),
+										start: "2026-04-17 15:25:00",
+										end: "2026-04-22 22:00:00",
+										url: "/contest/ricppc2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CatOI 2025 (Public Mirror)"),
+										start: "2025-11-16 13:00:00",
+										end: "2025-11-23 13:00:00",
+										url: "/contest/catoi2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 8 (DP III)"),
+										start: "2025-12-22 9:00:00",
+										end: "2025-12-22 12:00:00",
+										url: "/contest/dec2025ac8",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 9 (DP II)"),
+										start: "2020-12-21 10:00:00",
+										end: "2020-12-21 13:00:00",
+										url: "/contest/dec2020c9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Lab 2 Contest 6 (Review I)"),
+										start: "2024-12-18 09:00:00",
+										end: "2024-12-18 12:00:00",
+										url: "/contest/dec2024ac6b",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 5 (Complete Search &amp; Binary Search)"),
+										start: "2021-12-13 10:00:00",
+										end: "2021-12-13 12:00:00",
+										url: "/contest/dec2021ec5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 4 (DS I)"),
+										start: "2021-12-11 10:00:00",
+										end: "2021-12-11 12:00:00",
+										url: "/contest/dec2021ec4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCNY Basic C++ Workshop"),
+										start: "2026-03-07 10:00:00",
+										end: "2026-03-07 11:00:00",
+										url: "/contest/hcny2026cpp",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2025 Contest 2"),
+										start: "2025-11-18 09:30:00",
+										end: "2025-11-18 11:00:00",
+										url: "/contest/rinov2025c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools 2021 (Dedicated to Jamez the Alien)"),
+										start: "2021-04-01 00:00:00",
+										end: "2021-04-07 23:59:59",
+										url: "/contest/aprilfools2021",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Selection Test"),
+										start: "2024-12-02 14:00:00",
+										end: "2024-12-02 18:20:00",
+										url: "/contest/dec2024sel",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 9 (Goodbye 0rang3)"),
+										start: "2021-11-11 12:00:00",
+										end: "2021-11-30 23:59:00",
+										url: "/contest/edu9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 1 (Classic Techniques + DS II)"),
+										start: "2024-12-07 09:00:00",
+										end: "2024-12-07 12:00:00",
+										url: "/contest/dec2024ac1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 8 (Trees II)"),
+										start: "2021-12-22 10:00:00",
+										end: "2021-12-22 13:00:00",
+										url: "/contest/dec2021c9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NJ SH Training Contest 1 (Shortest Path)"),
+										start: "2021-10-24 13:00:00",
+										end: "2021-10-24 15:10:00",
+										url: "/contest/NJSH1024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYRCS Practice Contest 1"),
+										start: "2025-05-14 14:02:00",
+										end: "2025-05-14 15:32:00",
+										url: "/contest/nyrcs2526pc1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 1"),
+										start: "2022-06-04 14:00:00",
+										end: "2022-06-04 18:00:00",
+										url: "/contest/ioitraining22contest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("AOI 2025 Day 1 Open"),
+										start: "2025-08-04 15:40:00",
+										end: "2025-08-10 15:40:00",
+										url: "/contest/aoi2025day1open",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 7"),
+										start: "2022-06-22 13:15:00",
+										end: "2022-06-22 18:15:00",
+										url: "/contest/ioitraining22contest7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 5 (Trees I)"),
+										start: "2024-12-16 09:00:00",
+										end: "2024-12-16 12:00:00",
+										url: "/contest/dec2024ac5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 7"),
+										start: "2022-08-04 13:00:00",
+										end: "2022-08-04 18:00:00",
+										url: "/contest/ioitraining22random7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 9"),
+										start: "2022-06-27 13:00:00",
+										end: "2022-06-27 18:00:00",
+										url: "/contest/ioitraining22contest9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 8e"),
+										start: "2022-12-21 09:00:00",
+										end: "2022-12-21 12:00:00",
+										url: "/contest/dec2022c8e",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Advanced Contest 4 (Classic Techniques)"),
+										start: "2024-11-15 08:30:00",
+										end: "2024-11-15 11:30:00",
+										url: "/contest/rinov2024ac4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 5 (Complete and Binary Search)"),
+										start: "2024-12-16 09:00:00",
+										end: "2024-12-16 12:00:00",
+										url: "/contest/dec2024ec5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 11"),
+										start: "2022-04-23 00:00:00",
+										end: "2022-05-07 23:59:59",
+										url: "/contest/edu11",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 9 (Dynamic Programming IV)"),
+										start: "2021-12-27 10:00:00",
+										end: "2021-12-27 13:00:00",
+										url: "/contest/dec2021c10",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Spooky Scary Problem"),
+										start: "2024-10-31 00:00:00",
+										end: "2024-11-07 00:00:00",
+										url: "/contest/spookyscaryproblem",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 2 (Greedy) (Lab 2)"),
+										start: "2024-12-09 09:00:00",
+										end: "2024-12-09 12:00:05",
+										url: "/contest/dec2024ac2b",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 4"),
+										start: "2021-06-12 00:00:00",
+										end: "2021-06-26 00:00:00",
+										url: "/contest/edu4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYRCS X NYCP Mock NOI 2025"),
+										start: "2025-02-19 12:00:00",
+										end: "2025-02-19 16:45:00",
+										url: "/contest/nymocknoi25",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2024 Practice Contest 1"),
+										start: "2024-06-19 09:15:00",
+										end: "2024-06-19 11:15:00",
+										url: "/contest/cpicpraccontest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Elementary Contest 10 (Graph Theory Basics)"),
+										start: "2021-12-27 10:00:00",
+										end: "2021-12-27 12:00:00",
+										url: "/contest/dec2021ec10",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 3"),
+										start: "2021-04-22 00:00:00",
+										end: "2021-05-02 23:59:59",
+										url: "/contest/edu3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 1 (Goodbye Benson)"),
+										start: "2020-11-30 00:00:00",
+										end: "2020-12-06 23:59:59",
+										url: "/contest/edu1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Testing Subtasks"),
+										start: "2021-06-30 00:00:00",
+										end: "2021-07-01 23:59:59",
+										url: "/contest/testsubtasks",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 1"),
+										start: "2022-07-18 13:00:00",
+										end: "2022-07-18 18:00:00",
+										url: "/contest/ioitraining22random1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NYRCS Team Contest 2025"),
+										start: "2025-05-07 14:50:00",
+										end: "2025-05-07 16:35:00",
+										url: "/contest/nyrcsteamcontest25",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Final Contest"),
+										start: "2024-12-30 12:00:00",
+										end: "2024-12-30 17:00:00",
+										url: "/contest/dec2024efin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NAOI 2024"),
+										start: "2024-08-01 15:30:00",
+										end: "2024-08-01 17:00:00",
+										url: "/contest/NAOI2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP Contest 1"),
+										start: "2026-04-10 13:30:00",
+										end: "2026-04-17 13:30:00",
+										url: "/contest/ricp26l1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 2 (メリー クリスマス)"),
+										start: "2020-12-24 16:00:00",
+										end: "2020-12-31 23:59:59",
+										url: "/contest/edu2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("December Course 2023 Advanced Final Contest"),
+										start: "2023-12-30 12:40:00",
+										end: "2023-12-30 17:40:00",
+										url: "/contest/dec2023afin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("YTIC CP Diag"),
+										start: "2024-02-16 16:00:00",
+										end: "2024-02-16 17:00:00",
+										url: "/contest/YTCPdiag",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 BAPS"),
+										start: "2022-12-28 12:00:00",
+										end: "2022-12-28 17:00:00",
+										url: "/contest/dec2022baps",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI 2025 Novcourse Final Contest"),
+										start: "2025-11-24 12:30:00",
+										end: "2025-11-24 17:30:00",
+										url: "/contest/hci2025novfinals",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 3 (DS III)"),
+										start: "2022-12-10 09:00:00",
+										end: "2022-12-10 12:00:00",
+										url: "/contest/dec2022c3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 1 (Classic Techniques + DS II)"),
+										start: "2022-12-05 09:00:00",
+										end: "2022-12-05 12:00:00",
+										url: "/contest/dec2022c1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 3 (Greedy Algorithms)"),
+										start: "2021-12-11 10:00:00",
+										end: "2021-12-11 13:00:00",
+										url: "/contest/dec2021c4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("EGOI Training &#39;22 Contest 1"),
+										start: "2022-09-10 08:00:00",
+										end: "2022-09-12 08:00:00",
+										url: "/contest/egoitraining22contest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RdeV NOI 2026 Mock Contest 2"),
+										start: "2026-03-11 14:30:00",
+										end: "2026-03-11 17:25:00",
+										url: "/contest/rdev2026c2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 10"),
+										start: "2022-06-29 12:45:00",
+										end: "2022-06-29 17:45:00",
+										url: "/contest/ioitraining22contest10",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 7 (BSTA)"),
+										start: "2025-12-19 9:00:00",
+										end: "2025-12-19 12:00:00",
+										url: "/contest/dec2025ec7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 3 (STL Functions + Precomputation)"),
+										start: "2025-12-10 9:00:00",
+										end: "2025-12-10 12:00:00",
+										url: "/contest/dec2025ec3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2025 Contest 3"),
+										start: "2025-11-19 09:30:00",
+										end: "2025-11-19 11:00:00",
+										url: "/contest/rinov2025c3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI (HS) 2024 Contest 1"),
+										start: "2024-03-14 15:00:00",
+										end: "2024-03-14 18:00:00",
+										url: "/contest/hcihs2024contest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Contest 4 (Interactive + Communications)"),
+										start: "2025-12-12 9:00:00",
+										end: "2025-12-12 12:00:00",
+										url: "/contest/dec2025ac4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Goodbye 2025/Hello 2026"),
+										start: "2026-01-01 00:00:00",
+										end: "2026-01-31 23:59:59",
+										url: "/contest/hello2026fixed",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP Diagnostic Contest"),
+										start: "2024-01-19 13:35:00",
+										end: "2024-01-19 15:30:00",
+										url: "/contest/ricp2024diag",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Hello 2022"),
+										start: "2022-01-01 00:00:00",
+										end: "2022-01-07 23:59:59",
+										url: "/contest/hello2022",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Wonhee Day 2025"),
+										start: "2025-06-25 23:00:00",
+										end: "2025-07-01 23:59:59",
+										url: "/contest/wonheeday2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Final Contest"),
+										start: "2024-12-30 12:00:00",
+										end: "2024-12-30 17:00:00",
+										url: "/contest/dec2024afin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCNY midterm revision contest"),
+										start: "2025-05-24 09:48:25",
+										end: "2025-05-25 22:00:00",
+										url: "/contest/hcny2025midrev",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 6 (Greedy)"),
+										start: "2024-12-18 09:00:00",
+										end: "2024-12-18 12:00:00",
+										url: "/contest/dec2024ec6",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Advanced Contest 3 (DS II)"),
+										start: "2024-11-14 08:30:00",
+										end: "2024-11-14 11:30:00",
+										url: "/contest/rinov2024ac3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 1 (Intro)"),
+										start: "2020-12-02 10:00:00",
+										end: "2020-12-02 13:00:00",
+										url: "/contest/dec2020c1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Valentine&#39;s Day Contest 2025"),
+										start: "2025-02-14 00:00:00",
+										end: "2025-02-20 23:59:59",
+										url: "/contest/valentines2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2023 Elementary Contest 4 (DS I) "),
+										start: "2023-12-13 09:00:00",
+										end: "2023-12-13 12:00:00",
+										url: "/contest/dec2023ec4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI Grab Fest 2023 (Part B)"),
+										start: "2023-02-17 13:30:00",
+										end: "2023-02-17 16:30:00",
+										url: "/contest/rigrabfestb2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 5"),
+										start: "2022-07-27 13:00:00",
+										end: "2022-07-27 18:00:00",
+										url: "/contest/ioitraining22random5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 4 (DP II)"),
+										start: "2022-12-12 09:00:00",
+										end: "2022-12-12 12:00:00",
+										url: "/contest/dec2022c4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 Practice Contest 1: C++ Programming and Syntax"),
+										start: "2025-06-17 09:15:00",
+										end: "2025-06-17 11:15:00",
+										url: "/contest/cpic2025day1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Hello 2024"),
+										start: "2024-01-01 00:00:00",
+										end: "2024-01-07 23:59:59",
+										url: "/contest/hello2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 3 (DP I)"),
+										start: "2020-12-07 10:00:00",
+										end: "2020-12-07 13:00:00",
+										url: "/contest/dec2020c3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Advanced Final Contest"),
+										start: "2025-12-29 12:00:00",
+										end: "2025-12-29 17:00:00",
+										url: "/contest/dec25afin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("VS mini contest"),
+										start: "2024-08-02 14:50:00",
+										end: "2024-08-02 17:20:00",
+										url: "/contest/VScontest",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NASS CP Club Training Contest 1"),
+										start: "2024-09-19 15:00:00",
+										end: "2024-09-19 17:30:00",
+										url: "/contest/nasscptraining2024contest1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 6A"),
+										start: "2021-08-08 20:00:00",
+										end: "2021-08-22 20:00:00",
+										url: "/contest/edu6A",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2020 Contest 10 (Trees 1)"),
+										start: "2020-12-23 10:00:00",
+										end: "2020-12-23 13:00:00",
+										url: "/contest/dec2020c10",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Contest 2 (Big O + Problem Solving)"),
+										start: "2025-12-08 9:05:00",
+										end: "2025-12-08 12:05:00",
+										url: "/contest/dec2025ec2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Elementary Final Contest"),
+										start: "2024-11-19 13:55:00",
+										end: "2024-11-19 18:55:00",
+										url: "/contest/rinov2024efin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 9 (DP IV)"),
+										start: "2022-12-27 09:00:00",
+										end: "2022-12-27 12:00:00",
+										url: "/contest/dec2022c9",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 3 (Precomputation)"),
+										start: "2024-12-11 09:00:00",
+										end: "2024-12-11 12:00:00",
+										url: "/contest/dec2024ec3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Practice Contest"),
+										start: "2025-12-01 9:30:00",
+										end: "2025-12-01 11:30:00",
+										url: "/contest/dec2025selprac",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 (Intermediate) Practice Contest 3"),
+										start: "2025-06-19 9:15:00",
+										end: "2025-06-19 11:15:00",
+										url: "/contest/cpic2025elemday4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("April Fools 2023"),
+										start: "2023-01-04 00:00:00",
+										end: "2023-04-14 23:59:59",
+										url: "/contest/aprilfools2023",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Contest 3"),
+										start: "2022-06-08 13:00:00",
+										end: "2022-06-08 18:00:00",
+										url: "/contest/ioitraining22contest3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Diagnostic Test"),
+										start: "2021-12-01 10:00:00",
+										end: "2021-12-01 13:00:00",
+										url: "/contest/dec2021diag",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Educational Round 10 (Goodbye cstuart and kai824)"),
+										start: "2022-01-02 00:30:00",
+										end: "2022-01-12 23:59:59",
+										url: "/contest/edu10",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCNY 12 July"),
+										start: "2025-07-12 10:26:51",
+										end: "2025-07-12 13:00:00",
+										url: "/contest/hci12072025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("December Course 2023 Elementary Final Contest"),
+										start: "2023-12-30 12:30:00",
+										end: "2023-12-30 17:30:00",
+										url: "/contest/dec2023efin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2025 Elementary Final Contest"),
+										start: "2025-12-29 12:00:00",
+										end: "2025-12-29 17:00:00",
+										url: "/contest/dec25efin",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("NAOI 2025"),
+										start: "2025-08-28 15:40:00",
+										end: "2025-08-28 17:15:00",
+										url: "/contest/naoi2025",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 5 (Trees I)"),
+										start: "2022-12-14 9:00:00",
+										end: "2022-12-14 12:00:00",
+										url: "/contest/dec2022c5",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("ANDSS Coding Head Selection Duel"),
+										start: "2023-04-03 16:15:00",
+										end: "2023-04-03 18:00:00",
+										url: "/contest/andsscodingsel2023duel",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Elementary Contest 1 (Syntax)"),
+										start: "2024-12-07 09:00:00",
+										end: "2024-12-07 12:00:00",
+										url: "/contest/dec2024ec1",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Valentine&#39;s Day Contest 2022"),
+										start: "2022-02-14 00:00:00",
+										end: "2022-03-06 23:59:59",
+										url: "/contest/valentines2022",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Contest Mode Testing B"),
+										start: "2021-12-23 13:00:00",
+										end: "2021-12-23 18:00:00",
+										url: "/contest/contestModeB",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2022 Contest 7 (Trees II)"),
+										start: "2022-12-19 09:05:00",
+										end: "2022-12-19 12:05:00",
+										url: "/contest/dec2022c7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RICP 888 + 888 + 88*8*8/(8+8) - 88 - 8 - 8 + (8 + 8) / 8 Diagnostic"),
+										start: "2026-01-19 16:01:28",
+										end: "2026-01-19 17:30:56",
+										url: "/contest/ricp2026c0",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 4 (DP II)"),
+										start: "2024-12-14 09:00:00",
+										end: "2024-12-14 12:00:00",
+										url: "/contest/dec2024ac4",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("IOI Training &#39;22 Random Contest 2"),
+										start: "2022-07-20 13:00:00",
+										end: "2022-07-20 18:00:00",
+										url: "/contest/ioitraining22random2",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("RI November Course 2024 Elementary Contest 3 (Greedy, Binary Search + BSTA, Sliding Window)"),
+										start: "2024-11-14 08:30:17",
+										end: "2024-11-14 11:30:17",
+										url: "/contest/rinov2024ec3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("EGOI Practice Contest 15"),
+										start: "2025-07-12 8:45:00",
+										end: "2025-07-12 15:00:00",
+										url: "/contest/egoi25practicecontest",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("HCI EC³ Beginner Contest 2024"),
+										start: "2024-07-05 14:40:00",
+										end: "2024-07-05 16:55:00",
+										url: "/contest/ec3beginner2024",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("CPIC 2025 (Intermediate) Practice Contest 2"),
+										start: "2025-06-18 9:15:00",
+										end: "2025-06-18 11:15:00",
+										url: "/contest/cpic2025elemday3",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2024 Advanced Contest 7 (Trees II)"),
+										start: "2024-12-21 09:00:00",
+										end: "2024-12-21 12:01:00",
+										url: "/contest/dec2024ac7",
+									});
+								
+									calendar.addEvent({
+										title: decodeHtml("Dec Course 2021 Intermediate Contest 6 (Trees I)"),
+										start: "2021-12-18 10:00:00",
+										end: "2021-12-18 13:00:00",
+										url: "/contest/dec2021c7",
+									});
+								
+							});
+						</script>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-4" id="pageviews-div" style="padding: 20px;">
+			<div class="card text-left" style="margin-bottom: -1px; margin-right: 12px;">
+				<div class="card-header bg-white" data-toggle="collapse" data-target="#pageviews" aria-expanded="true"><b>Traffic (CloudFlare)</b></div>
+				<div id="pageviews" class="collapse show">
+					<div class="card-body"><iframe class="chartjs-hidden-iframe" style="width: 100%; display: block; border: 0px none; height: 0px; margin: 0px; position: absolute; inset: 0px;"></iframe>
+						<canvas id="pageviews-line" style="height: auto; width: auto;"></canvas>	
+						<script>
+							labels = [];
+							
+							labels.push("01/05");
+							
+							labels.push("02/05");
+							
+							labels.push("03/05");
+							
+							labels.push("04/05");
+							
+							labels.push("05/05");
+							
+							labels.push("06/05");
+							
+							labels.push("07/05");
+							
+							const data = {
+								labels: labels,
+								datasets: [{
+									label: 'Page Requests',
+									data: [140714, 116609, 140358, 109210, 111496, 90391, 106454],
+									pointBackgroundColor: '#9ec5fe',
+									borderWidth: 1,
+									borderColor: '#007bff',
+									tension: 0.1
+								}]
+							};
+
+							var chart = document.getElementById('pageviews-line').getContext('2d');
+
+							var options = {
+								responsive: true,
+								maintainAspectRatio: true,
+								animation: {
+									easing: 'easeInOutQuad',
+									duration: 520
+								},
+								scales: {
+									xAxes: [{
+										gridLines: {
+											color: 'rgba(180, 180, 180, 0.5)',
+											lineWidth: 1
+										}
+									}],
+									yAxes: [{
+										gridLines: {
+											color: 'rgba(180, 180, 180, 0.5)',
+											lineWidth: 1
+										}
+									}]
+								},
+								legend: {
+									display: false
+								},
+								point: {
+									backgroundColor: 'white'
+								},
+								tooltips: {
+									backgroundColor: 'rgba(0,0,0,0.5)',
+									titleFontColor: 'white',
+									caretSize: 5,
+									cornerRadius: 2,
+									xPadding: 10,
+									yPadding: 10
+								}
+							};
+
+							var chartInstance = new Chart(chart, {
+								type: 'line',
+								data: data,
+								options: options
+							});
+						</script>
+					</div>
+				</div>
+			</div>
+			<br>
+			<div class="card text-left" style="margin-bottom: -1px; margin-right: 12px;">
+				<div class="card-header bg-white" data-toggle="collapse" data-target="#subsperday" aria-expanded="true"><b>Submissions Per Day</b></div>
+				<div id="subsperday" class="collapse show">
+					<div class="card-body"><iframe class="chartjs-hidden-iframe" style="width: 100%; display: block; border: 0px none; height: 0px; margin: 0px; position: absolute; inset: 0px;"></iframe>
+						<canvas id="subs-line" style="height: auto; width: auto;"></canvas>	
+						<script>
+							labels = [];
+							
+							labels.push("01/05");
+							
+							labels.push("02/05");
+							
+							labels.push("03/05");
+							
+							labels.push("04/05");
+							
+							labels.push("05/05");
+							
+							labels.push("06/05");
+							
+							labels.push("07/05");
+							
+							const data2 = {
+								labels: labels,
+								datasets: [{
+									label: 'Submissions',
+									data: [458, 347, 548, 409, 373, 399, 797],
+									pointBackgroundColor: '#9ec5fe',
+									borderWidth: 1,
+									borderColor: '#007bff',
+									tension: 0.1
+								}]
+							};
+
+							var chart = document.getElementById('subs-line').getContext('2d');
+
+							var options = {
+								responsive: true,
+								maintainAspectRatio: true,
+								animation: {
+									easing: 'easeInOutQuad',
+									duration: 520
+								},
+								scales: {
+									xAxes: [{
+										gridLines: {
+											color: 'rgba(180, 180, 180, 0.5)',
+											lineWidth: 1
+										}
+									}],
+									yAxes: [{
+										gridLines: {
+											color: 'rgba(180, 180, 180, 0.5)',
+											lineWidth: 1
+										}
+									}]
+								},
+								legend: {
+									display: false
+								},
+								point: {
+									backgroundColor: 'white'
+								},
+								tooltips: {
+									backgroundColor: 'rgba(0,0,0,0.5)',
+									titleFontColor: 'white',
+									caretSize: 5,
+									cornerRadius: 2,
+									xPadding: 10,
+									yPadding: 10
+								}
+							};
+
+							var chartInstance = new Chart(chart, {
+								type: 'line',
+								data: data2,
+								options: options
+							});
+						</script>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="col-md-3" id="mostsubs-div" style="padding: 20px;">
+		<div class="card text-left" style="margin-bottom: -1px; margin-right: 12px;">
+			<div class="card-header bg-white" data-toggle="collapse" data-target="#mostsubs" aria-expanded="true"><b>Most Attempted Problems (Past Week)</b></div>
+			<div id="mostsubs" class="collapse show" style="">
+				<div class="card-body">
+
+					<table class="table table-striped table-sm">
+						<thead class="thead-dark">
+							<tr>
+								<th scope="col">Problem</th>
+								<th scope="col">Users</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+							<tr>
+								<td> <a href="/problem/rightangtri">rightangtri</a> </td>
+								<td> 27 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/3nplus1">3nplus1</a> </td>
+								<td> 21 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/area_noi">area_noi</a> </td>
+								<td> 21 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/psle">psle</a> </td>
+								<td> 20 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/helloworld">helloworld</a> </td>
+								<td> 17 </td>
+							</tr>
+							
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+		<br>
+		<div class="card text-left" style="margin-bottom: -1px; margin-right: 12px;">
+			<div class="card-header bg-white" data-toggle="collapse" data-target="#mostsubs" aria-expanded="true"><b>Most Submitted Problems (Past Week)</b></div>
+			<div id="mostsubs" class="collapse show" style="">
+				<div class="card-body">
+
+					<table class="table table-striped table-sm">
+						<thead class="thead-dark">
+							<tr>
+								<th scope="col">Problem</th>
+								<th scope="col">Submissions</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+							<tr>
+								<td> <a href="/problem/prize">prize</a> </td>
+								<td> 87 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/3nplus1">3nplus1</a> </td>
+								<td> 68 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/sheepishprogrammer">sheepishprogrammer</a> </td>
+								<td> 54 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/psle">psle</a> </td>
+								<td> 49 </td>
+							</tr>
+							
+							<tr>
+								<td> <a href="/problem/eescapism">eescapism</a> </td>
+								<td> 43 </td>
+							</tr>
+							
+						</tbody>
+					</table>
+				</div>
+			</div>
+		</div>
+		</div>
+	</div>
+</div>
+
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

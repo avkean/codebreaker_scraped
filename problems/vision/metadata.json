@@ -1,0 +1,94 @@
+{
+  "slug": "vision",
+  "title": "Vision Program",
+  "source_text": "IOI 2019",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    10,
+    11,
+    11,
+    15,
+    12,
+    8,
+    14,
+    19,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 8,
+  "tags": [
+    "Adhoc",
+    "Constructive Algorithms",
+    "Information Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-17",
+    "1-26",
+    "1-36",
+    "1-46",
+    "47-66",
+    "67-97",
+    "98-106",
+    "1-123",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 123 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:19:01Z",
+  "troll_flags": []
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "solarstorm",
+  "title": "Solar Storm",
+  "source_text": "NOI 2020 Prelims",
+  "source_contest_link": "noi2020prelim",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    10,
+    7,
+    11,
+    8,
+    18,
+    16,
+    30,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 40,
+  "tags": [
+    "Graph Theory",
+    "Line Sweep/Sliding Window",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "6-17,3,4",
+    "18-24,4",
+    "6-36,3,4",
+    "37-43,5",
+    "6-17,44-61,1,2,3,4,5",
+    "6-36,62-70,1,2,3,4,5",
+    "1-105",
+    "1-5"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 105 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:12:13Z",
+  "troll_flags": []
+}

@@ -1,0 +1,60 @@
+<p>
+    There are <var>N</var> candles placed on a number line.
+    The <var>i</var>-th candle from the left is placed on coordinate <var>x<sub>i</sub></var>.
+    Here, <var>x<sub>1</sub></var> &lt; <var>x<sub>2</sub></var> &lt; ... &lt; <var>x<sub>N</sub></var> holds.
+</p>
+<p>
+    Initially, no candles are burning. Snuke decides to light <var>K</var> of the <var>N</var> candles.
+</p>
+<p>
+    Now, he is at coordinate 0. He can move left and right along the line with speed 
+    1. He can also light a candle when he is at the same position as the candle, in negligible time.
+</p>
+<p>
+    Find the minimum amount of time to light <var>K</var> candles.
+</p>
+<ul>
+<li>1 ≤ <var>N</var> ≤ 10<sup>5</sup></li>
+<li>1 ≤ <var>K</var> ≤ N</li>
+<li><var>x<sub>i</sub></var> is an integer</li>
+<li>|<var>x<sub>i</sub></var>| ≤ 10<sup>8</sup></li>
+<li><var>x<sub>1</sub></var> &lt; <var>x<sub>2</sub></var> &lt; ... &lt; <var>x<sub>N</sub></var></li>
+</ul>
+
+<p>Input is given from Standard Input in the following format:</p>
+<pre style="position: relative;">
+<var>N</var> <var>K</var>
+<var>x<sub>1</sub></var> <var>x<sub>2</sub></var> ... <var>x<sub>N</sub></var>
+</pre>
+
+<p>Print the minimum time required to light <var>K</var> candles.</p>
+<pre style="position: relative;">
+5 3
+-30 -10 10 20 50
+</pre>
+<pre style="position: relative;">40</pre>
+<p>
+    He should move and light candles as follows:
+    </p><ul>
+<li>Move from coordinate 0 to −10.</li>
+<li>Light the second candle from the left.</li>
+<li>Move from coordinate −10 to 10.</li>
+<li>Light the third candle from the left.</li>
+<li>Move from coordinate 10 to 20.</li>
+<li>Light the fourth candle from the left.</li>
+</ul>
+<pre style="position: relative;">
+3 2
+10 20 30
+</pre>
+<pre style="position: relative;">20</pre>
+<pre style="position: relative;">
+1 1
+0
+</pre>
+<pre style="position: relative;">0</pre>
+<pre style="position: relative;">
+8 5
+-9 -7 -4 -3 1 2 3 4
+</pre>
+<pre style="position: relative;">10</pre>

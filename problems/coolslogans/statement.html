@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+Bomboslav set up a branding agency and now helps companies to create new logos and advertising slogans. In term of this problems, slogan of the company should be a non-empty substring of its name. For example, if the company name is "<code>hornsandhoofs</code>", then substrings "<code>sand</code>" and "<code>hor</code>" could be its slogans, while strings "<code>e</code>" and "<code>hornss</code>" can not.
+<br/><br/>
+Sometimes the company performs rebranding and changes its slogan. Slogan \(A\) is considered to be cooler than slogan \(B\) if \(B\) appears in \(A\) as a substring <bold>at least twice<bold> (these occurrences are allowed to overlap). For example, slogan \(A\) = "<code>abacaba</code>" is cooler than slogan \(B\) = "<code>ba</code>", slogan \(A\) = "<code>abcbcbe</code>" is cooler than slogan \(B\) = "<code>bcb</code>", but slogan \(A\) = "<code>aaaaaa</code>" is not cooler than slogan \(B\) = "<code>aba</code>".
+<br/><br/>
+You are given the company name \(w\) and your task is to help Bomboslav determine the length of the longest sequence of slogans \(s_1, s_2, \ldots, s_k\), such that any slogan in the sequence is cooler than the previous one.
+        </bold></bold></p>
+
+        \(1 \leq n = |w| \leq 2 \times 10^5\).
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>5</td>
+<td>\(n \leq 50\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>24</td>
+<td>\(n \leq 4000\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>17</td>
+<td>There exists an \(s_1, s_2, \ldots, s_k\) with maximum \(k\) in which all \(s_1, s_2, \ldots, s_k\) are prefixes of \(w\).</td>
+</tr>
+<tr>
+<td>4</td>
+<td>54</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<p>
+The input consists of a string of lowercase English letters on a single line, \(w\).
+        </p>
+
+<p>
+            Output a the single integer - the maximum possible length of the sequence of slogans of the company named \(w\), such that any slogan in the sequence (except the first one) is cooler than the previous.
+        </p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>qaqaqzz</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<br/>
+<p><b>Explanation</b><br/>
+\(s_1 =\) <code>qaqaqzz</code><br/>
+\(s_2 =\) <code>qaq</code><br/>
+\(s_3 =\) <code>q</code></p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>dabcabcabcabca</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>5</code>
+</td>
+</tr>
+</table>
+<br/>
+<p><b>Explanation</b><br/>
+\(s_1 =\) <code>abcabcabcabca</code><br/>
+\(s_2 =\) <code>abcabcabca</code><br/>
+\(s_3 =\) <code>abcabca</code><br/>
+\(s_4 =\) <code>abca</code><br/>
+\(s_5 =\) <code>a</code></p>
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 3</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 3</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>abracadabra</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3</code>
+</td>
+</tr>
+</table>

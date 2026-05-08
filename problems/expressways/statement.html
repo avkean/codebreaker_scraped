@@ -1,0 +1,43 @@
+<h2>Problem Description</h2>
+<p>
+	There are <i>N</i> cities (numbered 0 to <i>N</i>-1) and <i>R</i> roads connecting them, with the <i>i</i>th road connecting cities <i>A<sub>i</sub></i> and <i>B<sub>i</sub></i>, and requires time <i>T<sub>i</sub></i> to traverse. There are also <i>E</i> expressways, connecting the capital of the country, city 0, with some other city, <i>C<sub>i</sub></i>, and this expressway requires <i>S<sub>i</sub></i> time to traverse.
+</p>
+<p>
+	The mayor wishes to remove a subset of expressways such that the minimum time taken to travel from the capital to any other city remains the same. Find out what is the maximum number of expressways he can remove. It is guaranteed that it is possible to travel between any two cities using only normal roads.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain three integers, <i>N</i>, <i>R</i> and <i>E</i>.</p>
+<p>The next <i>R</i> lines of input will contain three integers each, <i>A<sub>i</sub></i>, <i>B<sub>i</sub></i> and <i>T<sub>i</sub></i>.</p>
+<p>The next <i>E</i> lines of input will contain two integers each, <i>C<sub>i</sub></i> and <i>S<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The first and only line of output should contain a single integer, the maximum number of expressways the mayor can remove.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤ T<sub>i</sub>, S<sub>i</sub> ≤ 10<sup>9</sup>, 0 ≤ A<sub>i</sub>, B<sub>i</sub>, C<sub>i</sub> &lt; N.</p>
+<p>Subtask 1 (37%): 1 ≤ N, R, E ≤ 1000.</p>
+<p>Subtask 2 (25%): 1 ≤ N, E ≤ 300000, R = N - 1, A<sub>i</sub> = i, B<sub>i</sub> = i + 1.</p>
+<p>Subtask 3 (38%): 1 ≤ N, R, E ≤ 300000.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>4 3 3
+0 1 5
+1 2 4
+2 3 1
+2 8
+3 9
+1 7</pre>
+<h2>Sample Output 1</h2>
+<pre>2</pre>
+<h2>Sample Input 2</h2>
+<pre>5 6 4
+0 2 5
+0 4 2
+2 1 3
+1 0 4
+1 3 3
+2 3 5
+2 6
+3 7
+4 1
+1 5</pre>
+<h2>Sample Output 2</h2>
+<pre>3</pre>

@@ -1,0 +1,48 @@
+<h2>Problem Description</h2>
+<p>Desmond the Moon Bear has a scanner :O</p>
+<p>He wants to scan through a couple of items</p>
+<p>The items must be scanned <b>IN ORDER</b> with the first item being scanned first, then the second item and so on...</p>
+<p>However, the scanner comes with a few configurations. In the current configuration, only some items may be scanned</p>
+<p>Configurations can be switched, but such a switch is very costly and takes time</p>
+<p>In fact, switching from configuration i to j takes abs(i-j) time</p>
+<p>Help Desmond find the minimum amount of time required to scan through all the items</p>
+<h2>Input</h2>
+<p>The first line of the input contains two integers, n and c, the number of items to be scanned and the number of different configurations</p>
+<p>Each subsequent c lines of the input contains of a string of n 0s and 1s. A 0 on line i (starting from 2nd line) on column j (both 0-indexed) indicates the item j cannot be read by configuration i, a 1 indicates that item j can be read by configuration i</p>
+<h2>Output</h2>
+<p>Output the minimum amount of time taken to scan all of the items</p>
+<p>You are guaranteed there is at least one possible way to scan all of the items</p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (15%) n,c&lt;=7</p>
+<p>Subtask 2 (30%) n,c&lt;=100</p>
+<p>Subtask 3 (55%) n,c&lt;=5000</p>
+<h2>Sample Testcase 1</h2>
+<p>Input
+</p><pre>
+5 3
+11100
+00011
+11111
+</pre>
+Output
+<pre>
+0
+</pre>
+<h2>Explanation</h2>
+<p>You don't need to make a switch, just use configuration 3 throughout</p>
+<h2>Sample Testcase 2</h2>
+<p>Input
+</p><pre>
+5 5
+10000
+01000
+00100
+00010
+00001
+</pre>
+Output
+<pre>
+4
+</pre>
+<h2>Explanation</h2>
+<p>Start from config 0, change to config 1, change to config 2, etc. Each of them takes 1 time because they are adjacent</p>

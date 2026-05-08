@@ -1,0 +1,24 @@
+<p>While searching for a spot of something sweet to eat, Winnie-the-Pooh accidentally knocked over a few of his hunny pots. The shattered hunny pots leaked hunny all over his floor. Thankfully, Pooh is well equipped to deal with such situations! He has in his possession several Super Sponges, which are capable of soaking up a pool of hunny, no matter how large. The catch is that each Super Sponge can only soak up a single pool of hunny.</p>
+<!-- <image height="500" width="300" align="center" src="https://dl.dropbox.com/s/kc3emurlhqn2k9m/Photo%207-4-13%207%2017%2037%20PM.jpg" /> -->
+<p>Help Pooh out by counting the number of pools of hunny that are on his floor now, so that he knows how many Super Sponges to use. A pool of hunny is defined by a contiguous region of hunny. Diagonals do not count.</p>
+<p>The input will be given as 0 &lt; <i>r</i>, <i>c</i> &lt; 100. The next <i>r</i> lines will each contain <i>c</i> characters. Each character will either be 'H', denoting a spot with hunny in it, or '.', denoting an empty spot.</p>
+<p>Output "Oh bother. There are <i>x</i> pools of hunny.", where <i>x</i> is the number of contiguous regions of hunny, disregarding diagonal neighbours. Ignore grammatical mistakes arising from the possibility that <i>x</i> is 1 for a given input case.</p>
+<h2>Sample Input 1</h2>
+<pre>4 4
+H...
+.H..
+..HH
+..HH
+</pre>
+<h2>Sample Output 1</h2>
+<pre>Oh, bother. There are 3 pools of hunny.
+</pre>
+<h2>Sample Input 2</h2>
+<pre>3 2
+.H
+.H
+H.
+</pre>
+<h2>Sample Output 2</h2>
+<pre>Oh, bother. There are 2 pools of hunny.
+</pre>

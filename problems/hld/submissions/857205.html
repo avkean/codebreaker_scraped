@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> Submission </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>
+	<div class="container-fluid">
+		
+		
+		<br>
+		
+		<div class="row">
+			<div class="col-md-6">
+					
+					<table class="table table-bordered shadow-sm" style="font-size: 12px" >
+						<tbody>
+							<tr>
+								<th scope="row">Problem</th>
+								<td> <b> <a href="/problem/hld"> hld </a> </b> </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">User</th>
+								<td> <a href="/profile/AnnoyingGuest"> AnnoyingGuest </a> </td>
+							</tr>
+
+							<tr>
+									<th scope="row">Submission Time</th>
+									<td> 2026-03-12 13:07:36 </td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Score</th>
+								<td> 100 </td>
+							</tr>
+
+							
+							
+							<tr>
+								<th scope="row">Max Time</th>
+								<td>0.38 seconds</td>
+							</tr>
+							
+							<tr>
+								<th scope="row">Max Memory</th>
+								<td>47.9 MB</td>
+							</tr>
+							
+						</tbody>
+					</table>
+					
+						<!-- admin or superadmin or person ac -->
+						
+							<textarea id='codebox'>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+#define pb push_back
+#define mp make_pair
+#define pii pair&lt;ll, ll&gt;
+#define fi first
+#define se second
+#define elif else if
+#define show(x) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34;\n&#34;;
+#define show2(x,y) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34; &#34;&lt;&lt;#y&lt;&lt;&#34; is &#34;&lt;&lt;y&lt;&lt;&#34;\n&#34;;
+#define show3(x,y,z) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34; &#34;&lt;&lt;#y&lt;&lt;&#34; is &#34;&lt;&lt;y&lt;&lt;&#34; &#34;&lt;&lt;#z&lt;&lt;&#34; is &#34;&lt;&lt;z&lt;&lt;&#34;\n&#34;;
+#define showarr(x) cout&lt;&lt;#x&lt;&lt;&#34;: &#34;;for(auto &amp;i:x)cout&lt;&lt;i&lt;&lt;&#34; &#34;;cout&lt;&lt;&#34;\n&#34;;
+typedef long long ll;
+typedef unsigned long long ull;
+
+inline ll read(){
+    ll x=0,f=1;char ch=getchar();
+    while(!isdigit(ch))f=(ch==&#39;-&#39;)?-1:1,ch=getchar();
+    while(isdigit(ch))x=(x&lt;&lt;3)+(x&lt;&lt;1)+(ch^48),ch=getchar();
+    return x*f;
+}
+
+vector&lt;ll&gt; normalise(vector&lt;ll&gt; orivect) {
+    vector&lt;pair&lt;ll, ll&gt;&gt; pairedvect(orivect.size());
+    for (ll i = 0; i &lt; pairedvect.size(); i++) {
+        pairedvect[i] = mp(orivect[i], i);
+    }
+    sort(pairedvect.begin(), pairedvect.end());
+    ll cnt = 0, las = pairedvect[0].fi;
+    vector&lt;ll&gt; ansvect(orivect.size());
+    for (ll i = 0; i &lt; pairedvect.size(); i++) {
+        if (las &lt; pairedvect[i].fi) {
+            las = pairedvect[i].fi;
+            cnt++;
+        }
+        ansvect[pairedvect[i].se] = cnt;
+    }
+    return ansvect;
+}
+
+struct node {
+	ll s, e, m, val, lazy;
+	node *l, *r;
+	
+	node(ll S, ll E){
+		s = S, e = E, m = (s+e)/2;
+		val=0; lazy=0;
+		l=nullptr; r=nullptr;
+	}
+
+	void prop(){
+		if (s &lt; e) {
+			if (l == nullptr) {
+				l = new node(s, m);
+			}
+			if (r == nullptr) {
+				r = new node(m+1, e);
+			}
+			if (lazy != 0) {
+                l-&gt;lazy += lazy;
+                r-&gt;lazy += lazy;
+                l-&gt;val += lazy*(m-s+1);
+                r-&gt;val += lazy*(e-m);
+				lazy = 0;
+			}
+		}
+	}
+
+	void up(ll left, ll right, ll nv){
+		if (left &lt;= s &amp;&amp; e &lt;= right) {
+			val += nv*(e-s+1);
+			lazy += nv;
+			return;
+		} else if (right &lt; s || e &lt; left) {
+			return;
+		} else {
+			prop();
+			l-&gt;up(left, right, nv);
+			r-&gt;up(left, right, nv);
+            val = l-&gt;val+r-&gt;val;
+		}
+	}
+
+	ll query(ll left, ll right){
+		if (left &lt;= s &amp;&amp; e &lt;= right) {
+			return val;
+		} else if (right &lt; s || e &lt; left) {
+			return 0;
+		} else {
+			prop();
+			return (l-&gt;query(left, right) + r-&gt;query(left, right));
+		}
+	}
+
+    void printtree(vector&lt;ll&gt;&amp; myvect) {
+        if (s == e) {
+            myvect[s] = val;
+        } else {
+            prop();
+            l-&gt;printtree(myvect);
+            r-&gt;printtree(myvect);
+        }
+    }
+};
+
+struct buildlca {
+    // graph -&gt; depth, children, lca map
+    vector&lt;vector&lt;ll&gt;&gt; g_lca, g_konek;
+    vector&lt;ll&gt; g_dep;
+    ll g_maxdep, g_max_lca;
+
+    buildlca(ll g_node_count, const vector&lt;ll&gt;&amp; g_par) {
+        g_konek.resize(g_node_count); g_lca.resize(g_node_count); g_dep.resize(g_node_count);
+
+        for (ll i = 0; i &lt; g_node_count; i++) if (g_par[i] != -1) g_konek[g_par[i]].pb(i);
+        
+        g_maxdep = 0;
+        auto g_dfs_dep = [&amp;](auto self, ll g_curnode, ll g_curdep) -&gt; void {
+            g_dep[g_curnode] = g_curdep;
+            g_maxdep = max(g_maxdep, g_curdep);
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) self(self, g_konek[g_curnode][i], g_curdep+1);
+        };
+        g_dfs_dep(g_dfs_dep, 0, 0);
+        g_max_lca = ceil(log2(g_maxdep+1));
+        if (g_max_lca &lt;= 1) g_max_lca = 1;
+
+        auto g_conduct_lca = [&amp;](ll g_curnode) {
+            g_lca[g_curnode].resize(g_max_lca, -1);
+            g_lca[g_curnode][0] = g_par[g_curnode];
+            for (ll i = 1; i &lt; g_max_lca; i++) {
+                if (g_lca[g_curnode][i-1] == -1) return;
+                g_lca[g_curnode][i] = g_lca[g_lca[g_curnode][i-1]][i-1];
+            }
+        };
+        auto g_dfs_lca = [&amp;](auto self, ll g_curnode) -&gt; void {
+            g_conduct_lca(g_curnode);
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) self(self, g_konek[g_curnode][i]);
+        };
+
+        g_dfs_lca(g_dfs_lca, 0);
+        // for (ll i = 0; i &lt; g_node_count; i++) {
+        //     showarr(g_lca[i]);
+        // }
+    }
+};
+
+struct buildsize {
+    // graph -&gt; size map
+    vector&lt;ll&gt; g_size;
+
+    buildsize(ll g_node_count, const vector&lt;vector&lt;ll&gt;&gt;&amp; g_konek) {
+        g_size.resize(g_node_count);
+
+        auto g_dfs_size = [&amp;](auto self, ll g_curnode, ll g_curdep) -&gt; void {
+            g_size[g_curnode] = 1;
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) {
+                self(self, g_konek[g_curnode][i], g_curdep+1);
+                g_size[g_curnode] += g_size[g_konek[g_curnode][i]];
+            }
+        };
+        g_dfs_size(g_dfs_size, 0, 0);
+    }
+};
+
+struct buildhld {
+    // graph -&gt; depth, children, lca map
+    ll g_node_count;
+    buildlca* hldlca;
+    buildsize* hld_b_size;
+    vector&lt;vector&lt;ll&gt;&gt; g_konek, g_lca;
+    vector&lt;ll&gt; g_renum, g_par_renum, g_dep_renum, g_renum_next_sibling;
+    vector&lt;ll&gt; g_rev_renum;
+    vector&lt;ll&gt; g_hldhead, g_hldhead_renum, g_size, g_hldchild, g_dep;
+    vector&lt;ll&gt; g_arr_renum;
+    ll g_max_lca;
+    node* hld_segtree;
+
+    buildhld(ll g_node_count, const vector&lt;ll&gt;&amp; g_par) {
+        this-&gt;g_node_count = g_node_count;
+        g_renum.resize(g_node_count); g_par_renum.resize(g_node_count); g_dep_renum.resize(g_node_count);
+            g_hldhead_renum.resize(g_node_count); g_renum_next_sibling.resize(g_node_count);
+        g_rev_renum.resize(g_node_count);
+        g_hldhead.resize(g_node_count); g_hldchild.resize(g_node_count);
+        g_arr_renum.resize(g_node_count, 0);
+        hld_segtree = new node(0, g_node_count-1);
+        hldlca = new buildlca(g_node_count, g_par);
+        g_max_lca = hldlca-&gt;g_max_lca;
+        g_konek = hldlca-&gt;g_konek;
+        g_dep = hldlca-&gt;g_dep;
+        g_lca = hldlca-&gt;g_lca;
+        hld_b_size = new buildsize(g_node_count, g_konek);
+        g_size = hld_b_size-&gt;g_size;
+        
+        ll temprenum = 0;
+        auto g_dfs_hld = [&amp;](auto self, ll g_curnode, ll g_curhldhead) -&gt; void {
+            g_renum[g_curnode] = temprenum;
+            g_rev_renum[temprenum] = g_curnode;
+            temprenum++;
+            g_dep_renum[g_renum[g_curnode]] = g_dep[g_curnode];
+            if (g_par[g_curnode] == -1) g_par_renum[g_renum[g_curnode]] = -1;
+            else g_par_renum[g_renum[g_curnode]] = g_renum[g_par[g_curnode]];
+            g_hldhead[g_curnode] = g_curhldhead;
+            g_hldhead_renum[g_renum[g_curnode]] = g_renum[g_curhldhead];
+            g_hldchild[g_curnode] = -1;
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) {
+                if (g_size[g_konek[g_curnode][i]] &gt;= g_size[g_curnode]/2) {
+                    g_hldchild[g_curnode] = g_konek[g_curnode][i];
+                    self(self, g_konek[g_curnode][i], g_curhldhead);
+                    break;
+                }
+            }
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++)
+                if (g_konek[g_curnode][i] != g_hldchild[g_curnode])
+                    self(self, g_konek[g_curnode][i], g_konek[g_curnode][i]);
+            g_renum_next_sibling[g_renum[g_curnode]] = temprenum;
+        };
+        g_dfs_hld(g_dfs_hld, 0, 0);
+    }
+    
+    void up_path_renum(ll node_to_renum, ll node_fro_renum, ll nv) {
+        while (g_hldhead_renum[node_to_renum] != g_hldhead_renum[node_fro_renum]) {
+            if (g_dep_renum[g_hldhead_renum[node_to_renum]] &lt; g_dep_renum[g_hldhead_renum[node_fro_renum]]) {
+                swap(node_to_renum, node_fro_renum);
+            }
+            hld_segtree-&gt;up(g_hldhead_renum[node_to_renum], node_to_renum, nv);
+            node_to_renum = g_par_renum[g_hldhead_renum[node_to_renum]];
+        }
+        if (node_to_renum &gt; node_fro_renum) swap(node_to_renum, node_fro_renum);
+        // show3(node_to_renum, node_fro_renum, nv);
+        hld_segtree-&gt;up(node_to_renum, node_fro_renum, nv);
+    }
+    
+    void up_path(ll node_to, ll node_fro, ll nv) {
+        up_path_renum(g_renum[node_to], g_renum[node_fro], nv);
+    }
+    
+    ll query_path_renum(ll node_to_renum, ll node_fro_renum) {
+        ll tempans = 0;
+        while (g_hldhead_renum[node_to_renum] != g_hldhead_renum[node_fro_renum]) {
+            if (g_dep_renum[g_hldhead_renum[node_to_renum]] &lt; g_dep_renum[g_hldhead_renum[node_fro_renum]]) {
+                swap(node_to_renum, node_fro_renum);
+            }
+            tempans += hld_segtree-&gt;query(g_hldhead_renum[node_to_renum], node_to_renum);
+            node_to_renum = g_par_renum[g_hldhead_renum[node_to_renum]];
+            // show2(g_hldhead_renum[node_to_renum], node_to_renum);
+        }
+        // show2(node_to_renum, node_fro_renum);
+        if (node_to_renum &gt; node_fro_renum) swap(node_to_renum, node_fro_renum);
+        tempans += hld_segtree-&gt;query(node_to_renum, node_fro_renum);
+        return tempans;
+    }
+    
+    ll query_path(ll node_to, ll node_fro) {
+        return query_path_renum(g_renum[node_to], g_renum[node_fro]);
+    }
+    
+    void up_subtree_renum(ll subtree_node_renum, ll custroot_node_renum, ll nv) {
+        // if (custroot_node_renum == 0) {
+        //     hld_segtree-&gt;up(custroot_node_renum, g_renum_next_sibling[custroot_node_renum]-1, nv);
+        //     return;
+        // }
+        if (subtree_node_renum == custroot_node_renum) {
+            hld_segtree-&gt;up(0, g_node_count-1, nv);
+            return;
+        }
+        if (subtree_node_renum &lt; custroot_node_renum &amp;&amp; custroot_node_renum &lt; g_renum_next_sibling[subtree_node_renum]) {
+            // root is inside the subtree (outwards)
+            ll depdiff = g_dep_renum[custroot_node_renum] - g_dep_renum[subtree_node_renum];
+            ll tempnode = g_rev_renum[custroot_node_renum];
+            ll goupby = depdiff-1;
+            ll temp = 1;
+            for (ll i = 0; i &lt; g_max_lca; i++) {
+                if (temp &amp; goupby) {
+                    tempnode = g_lca[tempnode][i];
+                }
+                temp &lt;&lt;= 1;
+            }
+            ll excl_subtree_renum = g_renum[tempnode];
+            hld_segtree-&gt;up(0, g_node_count-1, nv);
+            hld_segtree-&gt;up(excl_subtree_renum, g_renum_next_sibling[excl_subtree_renum]-1, -nv);
+        } else {
+            // root is not in subtree
+            hld_segtree-&gt;up(subtree_node_renum, g_renum_next_sibling[subtree_node_renum]-1, nv);
+        }
+    }
+    
+    void up_subtree(ll subtree_node, ll custroot_node, ll nv) {
+        up_subtree_renum(g_renum[subtree_node], g_renum[custroot_node], nv);
+    }
+    
+    ll query_subtree_renum(ll subtree_node_renum, ll custroot_node_renum) {
+        // if (custroot_node_renum == 0) {
+        //     hld_segtree-&gt;up(custroot_node_renum, g_renum_next_sibling[custroot_node_renum]-1, nv);
+        //     return;
+        // }
+        if (subtree_node_renum == custroot_node_renum) {
+            return hld_segtree-&gt;query(0, g_node_count-1);
+        }
+        if (subtree_node_renum &lt; custroot_node_renum &amp;&amp; custroot_node_renum &lt; g_renum_next_sibling[subtree_node_renum]) {
+            // root is inside the subtree (outwards)
+            ll depdiff = g_dep_renum[custroot_node_renum] - g_dep_renum[subtree_node_renum];
+            ll tempnode = g_rev_renum[custroot_node_renum];
+            ll goupby = depdiff-1;
+            ll temp = 1;
+            for (ll i = 0; i &lt; g_max_lca; i++) {
+                if (temp &amp; goupby) {
+                    tempnode = g_lca[tempnode][i];
+                }
+                temp &lt;&lt;= 1;
+            }
+            ll excl_subtree_renum = g_renum[tempnode];
+            return hld_segtree-&gt;query(0, g_node_count-1) - hld_segtree-&gt;query(excl_subtree_renum, g_renum_next_sibling[excl_subtree_renum]-1);
+        } else {
+            // root is not in subtree
+            return hld_segtree-&gt;query(subtree_node_renum, g_renum_next_sibling[subtree_node_renum]-1);
+        }
+    }
+    
+    ll query_subtree(ll subtree_node, ll custroot_node) {
+        return query_subtree_renum(g_renum[subtree_node], g_renum[custroot_node]);
+    }
+};
+
+ll n, m, q, curroot, u, v, k;
+vector&lt;ll&gt; arr, par, hldref;
+
+vector&lt;vector&lt;ll&gt;&gt; lca, konek;
+vector&lt;ll&gt; dep;
+    // vector&lt;ll&gt; tempvect;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    cin &gt;&gt; n;
+    curroot = 0;
+    arr.resize(n); par.resize(n, -1); hldref.resize(n);
+    for (ll i = 0; i &lt; n; i++) cin &gt;&gt; arr[i];
+    for (ll i = 1; i &lt; n; i++) { cin &gt;&gt; par[i]; par[i]--; }
+    // buildlca* mylca = new buildlca(n, par);
+    // lca = mylca-&gt;g_lca;
+    // dep = mylca-&gt;g_dep;
+    // konek = mylca-&gt;g_konek;
+    buildhld* myhld = new buildhld(n, par);
+    for (ll i = 0; i &lt; n; i++) myhld-&gt;up_path(i, i, arr[i]);
+        // tempvect.resize(n);
+        // myhld-&gt;hld_segtree-&gt;printtree(tempvect);
+        // showarr(tempvect);
+    // showarr(myhld-&gt;g_hldhead);
+    // showarr(myhld-&gt;g_renum);
+    // show(&#34;adsdsadsa&#34;);
+    cin &gt;&gt; m;
+    for (ll i = 0; i &lt; m; i++) {
+        cin &gt;&gt; q;
+        if (q == 1) {
+            cin &gt;&gt; u;
+            u--;
+            curroot = u;
+        } elif (q == 2) {
+            cin &gt;&gt; u &gt;&gt; v &gt;&gt; k;
+            u--; v--;
+            myhld-&gt;up_path(u, v, k);
+        } elif (q == 3) {
+            cin &gt;&gt; u &gt;&gt; k;
+            u--;
+            myhld-&gt;up_subtree(u, curroot, k);
+        } elif (q == 4) {
+            cin &gt;&gt; u &gt;&gt; v;
+            u--; v--;
+            cout &lt;&lt; myhld-&gt;query_path(u, v) &lt;&lt; &#34;\n&#34;;
+        } elif (q == 5) {
+            cin &gt;&gt; u;
+            u--;
+            cout &lt;&lt; myhld-&gt;query_subtree(u, curroot) &lt;&lt; &#34;\n&#34;;
+        }
+            // myhld-&gt;hld_segtree-&gt;printtree(tempvect);
+            // showarr(tempvect);
+    }
+}
+
+/*
+- Use getline(cin, [string var]); to grab the ENTIRE string because it is safer
+- &#34;typedef&#34; to shorten data types, ex long long -&gt; ll
+- #define to change commands
+- __LINE__ shows the line of code it&#39;s currently running
+- #v shows the name of the variable itself
+- vector&lt;data_type&gt; variable_name(n, x) creates a vector of size n, all containing value x
+- stable_partition(l, r, f) means that from iterator l to r, a function f will be executed. {a&lt;ll&gt;, b&lt;ll&gt;}.
+* If f&#39;s value if true, the value of iterator relocated to a. else go to b. replaces the value of iterator from l to r.
+- LLONG_MAX is max of long long
+
+RUNNING INTERACTIVE PROBLEMS:
+- Modes:
+- In terminal:
+|-- &#34;cd [folder_name]&#34; to transverse
+|-- g++ [headerfiles] [funct files] [grader file]
+|-- ./[exec file created]
+- In geany (move ANY unused code in other folder out of the layer (go to the directory below, above, or its siblings)):
+|-- Change `g++ -Wall -o &#34;%e&#34; &#34;%f&#34;` to `g++ -Wall -o &#34;%e&#34; &#34;*.cpp&#34;`
+- In VS Code (edit tasks.json):
+|-- change &#34;&#34;&#34;-g &#34;${file}&#34;,&#34;&#34;&#34; to &#34;&#34;&#34;-g &#34;${fileDirname}\\*.cpp&#34;,&#34;&#34;&#34;
+
+GCC 15.2.0 DEPENDENCY BUG (my case: Geany using gcc of MINGW MSYS2)
+- &#34;The procedure entry point clock_gettime64 could not be located in the dynamic link library&#34;: known bug in GCC 15.1.0 and 15.2.0
+- Solution — Copying DLLs
+- Copy dlls from &#34;bin&#34; to &#34;lib\gcc\x86_64-w64-mingw32\15.2.0\&#34;:
+cd C:\msys64\ucrt64\bin
+copy *.dll C:\msys64\ucrt64\lib\gcc\x86_64-w64-mingw32\15.2.0\
+- Article: https://medium.com/@chandanarajiv01/solved-c-code-not-compiling-in-vs-code-clock-gettime64-entry-point-not-found-error-gcc-15-2-0-b98ad83f42a2
+*/
+</textarea> 
+							<p id="codestorage" hidden>#include &lt;bits/stdc++.h&gt;
+using namespace std;
+#define pb push_back
+#define mp make_pair
+#define pii pair&lt;ll, ll&gt;
+#define fi first
+#define se second
+#define elif else if
+#define show(x) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34;\n&#34;;
+#define show2(x,y) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34; &#34;&lt;&lt;#y&lt;&lt;&#34; is &#34;&lt;&lt;y&lt;&lt;&#34;\n&#34;;
+#define show3(x,y,z) cout&lt;&lt;#x&lt;&lt;&#34; is &#34;&lt;&lt;x&lt;&lt;&#34; &#34;&lt;&lt;#y&lt;&lt;&#34; is &#34;&lt;&lt;y&lt;&lt;&#34; &#34;&lt;&lt;#z&lt;&lt;&#34; is &#34;&lt;&lt;z&lt;&lt;&#34;\n&#34;;
+#define showarr(x) cout&lt;&lt;#x&lt;&lt;&#34;: &#34;;for(auto &amp;i:x)cout&lt;&lt;i&lt;&lt;&#34; &#34;;cout&lt;&lt;&#34;\n&#34;;
+typedef long long ll;
+typedef unsigned long long ull;
+
+inline ll read(){
+    ll x=0,f=1;char ch=getchar();
+    while(!isdigit(ch))f=(ch==&#39;-&#39;)?-1:1,ch=getchar();
+    while(isdigit(ch))x=(x&lt;&lt;3)+(x&lt;&lt;1)+(ch^48),ch=getchar();
+    return x*f;
+}
+
+vector&lt;ll&gt; normalise(vector&lt;ll&gt; orivect) {
+    vector&lt;pair&lt;ll, ll&gt;&gt; pairedvect(orivect.size());
+    for (ll i = 0; i &lt; pairedvect.size(); i++) {
+        pairedvect[i] = mp(orivect[i], i);
+    }
+    sort(pairedvect.begin(), pairedvect.end());
+    ll cnt = 0, las = pairedvect[0].fi;
+    vector&lt;ll&gt; ansvect(orivect.size());
+    for (ll i = 0; i &lt; pairedvect.size(); i++) {
+        if (las &lt; pairedvect[i].fi) {
+            las = pairedvect[i].fi;
+            cnt++;
+        }
+        ansvect[pairedvect[i].se] = cnt;
+    }
+    return ansvect;
+}
+
+struct node {
+	ll s, e, m, val, lazy;
+	node *l, *r;
+	
+	node(ll S, ll E){
+		s = S, e = E, m = (s+e)/2;
+		val=0; lazy=0;
+		l=nullptr; r=nullptr;
+	}
+
+	void prop(){
+		if (s &lt; e) {
+			if (l == nullptr) {
+				l = new node(s, m);
+			}
+			if (r == nullptr) {
+				r = new node(m+1, e);
+			}
+			if (lazy != 0) {
+                l-&gt;lazy += lazy;
+                r-&gt;lazy += lazy;
+                l-&gt;val += lazy*(m-s+1);
+                r-&gt;val += lazy*(e-m);
+				lazy = 0;
+			}
+		}
+	}
+
+	void up(ll left, ll right, ll nv){
+		if (left &lt;= s &amp;&amp; e &lt;= right) {
+			val += nv*(e-s+1);
+			lazy += nv;
+			return;
+		} else if (right &lt; s || e &lt; left) {
+			return;
+		} else {
+			prop();
+			l-&gt;up(left, right, nv);
+			r-&gt;up(left, right, nv);
+            val = l-&gt;val+r-&gt;val;
+		}
+	}
+
+	ll query(ll left, ll right){
+		if (left &lt;= s &amp;&amp; e &lt;= right) {
+			return val;
+		} else if (right &lt; s || e &lt; left) {
+			return 0;
+		} else {
+			prop();
+			return (l-&gt;query(left, right) + r-&gt;query(left, right));
+		}
+	}
+
+    void printtree(vector&lt;ll&gt;&amp; myvect) {
+        if (s == e) {
+            myvect[s] = val;
+        } else {
+            prop();
+            l-&gt;printtree(myvect);
+            r-&gt;printtree(myvect);
+        }
+    }
+};
+
+struct buildlca {
+    // graph -&gt; depth, children, lca map
+    vector&lt;vector&lt;ll&gt;&gt; g_lca, g_konek;
+    vector&lt;ll&gt; g_dep;
+    ll g_maxdep, g_max_lca;
+
+    buildlca(ll g_node_count, const vector&lt;ll&gt;&amp; g_par) {
+        g_konek.resize(g_node_count); g_lca.resize(g_node_count); g_dep.resize(g_node_count);
+
+        for (ll i = 0; i &lt; g_node_count; i++) if (g_par[i] != -1) g_konek[g_par[i]].pb(i);
+        
+        g_maxdep = 0;
+        auto g_dfs_dep = [&amp;](auto self, ll g_curnode, ll g_curdep) -&gt; void {
+            g_dep[g_curnode] = g_curdep;
+            g_maxdep = max(g_maxdep, g_curdep);
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) self(self, g_konek[g_curnode][i], g_curdep+1);
+        };
+        g_dfs_dep(g_dfs_dep, 0, 0);
+        g_max_lca = ceil(log2(g_maxdep+1));
+        if (g_max_lca &lt;= 1) g_max_lca = 1;
+
+        auto g_conduct_lca = [&amp;](ll g_curnode) {
+            g_lca[g_curnode].resize(g_max_lca, -1);
+            g_lca[g_curnode][0] = g_par[g_curnode];
+            for (ll i = 1; i &lt; g_max_lca; i++) {
+                if (g_lca[g_curnode][i-1] == -1) return;
+                g_lca[g_curnode][i] = g_lca[g_lca[g_curnode][i-1]][i-1];
+            }
+        };
+        auto g_dfs_lca = [&amp;](auto self, ll g_curnode) -&gt; void {
+            g_conduct_lca(g_curnode);
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) self(self, g_konek[g_curnode][i]);
+        };
+
+        g_dfs_lca(g_dfs_lca, 0);
+        // for (ll i = 0; i &lt; g_node_count; i++) {
+        //     showarr(g_lca[i]);
+        // }
+    }
+};
+
+struct buildsize {
+    // graph -&gt; size map
+    vector&lt;ll&gt; g_size;
+
+    buildsize(ll g_node_count, const vector&lt;vector&lt;ll&gt;&gt;&amp; g_konek) {
+        g_size.resize(g_node_count);
+
+        auto g_dfs_size = [&amp;](auto self, ll g_curnode, ll g_curdep) -&gt; void {
+            g_size[g_curnode] = 1;
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) {
+                self(self, g_konek[g_curnode][i], g_curdep+1);
+                g_size[g_curnode] += g_size[g_konek[g_curnode][i]];
+            }
+        };
+        g_dfs_size(g_dfs_size, 0, 0);
+    }
+};
+
+struct buildhld {
+    // graph -&gt; depth, children, lca map
+    ll g_node_count;
+    buildlca* hldlca;
+    buildsize* hld_b_size;
+    vector&lt;vector&lt;ll&gt;&gt; g_konek, g_lca;
+    vector&lt;ll&gt; g_renum, g_par_renum, g_dep_renum, g_renum_next_sibling;
+    vector&lt;ll&gt; g_rev_renum;
+    vector&lt;ll&gt; g_hldhead, g_hldhead_renum, g_size, g_hldchild, g_dep;
+    vector&lt;ll&gt; g_arr_renum;
+    ll g_max_lca;
+    node* hld_segtree;
+
+    buildhld(ll g_node_count, const vector&lt;ll&gt;&amp; g_par) {
+        this-&gt;g_node_count = g_node_count;
+        g_renum.resize(g_node_count); g_par_renum.resize(g_node_count); g_dep_renum.resize(g_node_count);
+            g_hldhead_renum.resize(g_node_count); g_renum_next_sibling.resize(g_node_count);
+        g_rev_renum.resize(g_node_count);
+        g_hldhead.resize(g_node_count); g_hldchild.resize(g_node_count);
+        g_arr_renum.resize(g_node_count, 0);
+        hld_segtree = new node(0, g_node_count-1);
+        hldlca = new buildlca(g_node_count, g_par);
+        g_max_lca = hldlca-&gt;g_max_lca;
+        g_konek = hldlca-&gt;g_konek;
+        g_dep = hldlca-&gt;g_dep;
+        g_lca = hldlca-&gt;g_lca;
+        hld_b_size = new buildsize(g_node_count, g_konek);
+        g_size = hld_b_size-&gt;g_size;
+        
+        ll temprenum = 0;
+        auto g_dfs_hld = [&amp;](auto self, ll g_curnode, ll g_curhldhead) -&gt; void {
+            g_renum[g_curnode] = temprenum;
+            g_rev_renum[temprenum] = g_curnode;
+            temprenum++;
+            g_dep_renum[g_renum[g_curnode]] = g_dep[g_curnode];
+            if (g_par[g_curnode] == -1) g_par_renum[g_renum[g_curnode]] = -1;
+            else g_par_renum[g_renum[g_curnode]] = g_renum[g_par[g_curnode]];
+            g_hldhead[g_curnode] = g_curhldhead;
+            g_hldhead_renum[g_renum[g_curnode]] = g_renum[g_curhldhead];
+            g_hldchild[g_curnode] = -1;
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++) {
+                if (g_size[g_konek[g_curnode][i]] &gt;= g_size[g_curnode]/2) {
+                    g_hldchild[g_curnode] = g_konek[g_curnode][i];
+                    self(self, g_konek[g_curnode][i], g_curhldhead);
+                    break;
+                }
+            }
+            for (ll i = 0; i &lt; g_konek[g_curnode].size(); i++)
+                if (g_konek[g_curnode][i] != g_hldchild[g_curnode])
+                    self(self, g_konek[g_curnode][i], g_konek[g_curnode][i]);
+            g_renum_next_sibling[g_renum[g_curnode]] = temprenum;
+        };
+        g_dfs_hld(g_dfs_hld, 0, 0);
+    }
+    
+    void up_path_renum(ll node_to_renum, ll node_fro_renum, ll nv) {
+        while (g_hldhead_renum[node_to_renum] != g_hldhead_renum[node_fro_renum]) {
+            if (g_dep_renum[g_hldhead_renum[node_to_renum]] &lt; g_dep_renum[g_hldhead_renum[node_fro_renum]]) {
+                swap(node_to_renum, node_fro_renum);
+            }
+            hld_segtree-&gt;up(g_hldhead_renum[node_to_renum], node_to_renum, nv);
+            node_to_renum = g_par_renum[g_hldhead_renum[node_to_renum]];
+        }
+        if (node_to_renum &gt; node_fro_renum) swap(node_to_renum, node_fro_renum);
+        // show3(node_to_renum, node_fro_renum, nv);
+        hld_segtree-&gt;up(node_to_renum, node_fro_renum, nv);
+    }
+    
+    void up_path(ll node_to, ll node_fro, ll nv) {
+        up_path_renum(g_renum[node_to], g_renum[node_fro], nv);
+    }
+    
+    ll query_path_renum(ll node_to_renum, ll node_fro_renum) {
+        ll tempans = 0;
+        while (g_hldhead_renum[node_to_renum] != g_hldhead_renum[node_fro_renum]) {
+            if (g_dep_renum[g_hldhead_renum[node_to_renum]] &lt; g_dep_renum[g_hldhead_renum[node_fro_renum]]) {
+                swap(node_to_renum, node_fro_renum);
+            }
+            tempans += hld_segtree-&gt;query(g_hldhead_renum[node_to_renum], node_to_renum);
+            node_to_renum = g_par_renum[g_hldhead_renum[node_to_renum]];
+            // show2(g_hldhead_renum[node_to_renum], node_to_renum);
+        }
+        // show2(node_to_renum, node_fro_renum);
+        if (node_to_renum &gt; node_fro_renum) swap(node_to_renum, node_fro_renum);
+        tempans += hld_segtree-&gt;query(node_to_renum, node_fro_renum);
+        return tempans;
+    }
+    
+    ll query_path(ll node_to, ll node_fro) {
+        return query_path_renum(g_renum[node_to], g_renum[node_fro]);
+    }
+    
+    void up_subtree_renum(ll subtree_node_renum, ll custroot_node_renum, ll nv) {
+        // if (custroot_node_renum == 0) {
+        //     hld_segtree-&gt;up(custroot_node_renum, g_renum_next_sibling[custroot_node_renum]-1, nv);
+        //     return;
+        // }
+        if (subtree_node_renum == custroot_node_renum) {
+            hld_segtree-&gt;up(0, g_node_count-1, nv);
+            return;
+        }
+        if (subtree_node_renum &lt; custroot_node_renum &amp;&amp; custroot_node_renum &lt; g_renum_next_sibling[subtree_node_renum]) {
+            // root is inside the subtree (outwards)
+            ll depdiff = g_dep_renum[custroot_node_renum] - g_dep_renum[subtree_node_renum];
+            ll tempnode = g_rev_renum[custroot_node_renum];
+            ll goupby = depdiff-1;
+            ll temp = 1;
+            for (ll i = 0; i &lt; g_max_lca; i++) {
+                if (temp &amp; goupby) {
+                    tempnode = g_lca[tempnode][i];
+                }
+                temp &lt;&lt;= 1;
+            }
+            ll excl_subtree_renum = g_renum[tempnode];
+            hld_segtree-&gt;up(0, g_node_count-1, nv);
+            hld_segtree-&gt;up(excl_subtree_renum, g_renum_next_sibling[excl_subtree_renum]-1, -nv);
+        } else {
+            // root is not in subtree
+            hld_segtree-&gt;up(subtree_node_renum, g_renum_next_sibling[subtree_node_renum]-1, nv);
+        }
+    }
+    
+    void up_subtree(ll subtree_node, ll custroot_node, ll nv) {
+        up_subtree_renum(g_renum[subtree_node], g_renum[custroot_node], nv);
+    }
+    
+    ll query_subtree_renum(ll subtree_node_renum, ll custroot_node_renum) {
+        // if (custroot_node_renum == 0) {
+        //     hld_segtree-&gt;up(custroot_node_renum, g_renum_next_sibling[custroot_node_renum]-1, nv);
+        //     return;
+        // }
+        if (subtree_node_renum == custroot_node_renum) {
+            return hld_segtree-&gt;query(0, g_node_count-1);
+        }
+        if (subtree_node_renum &lt; custroot_node_renum &amp;&amp; custroot_node_renum &lt; g_renum_next_sibling[subtree_node_renum]) {
+            // root is inside the subtree (outwards)
+            ll depdiff = g_dep_renum[custroot_node_renum] - g_dep_renum[subtree_node_renum];
+            ll tempnode = g_rev_renum[custroot_node_renum];
+            ll goupby = depdiff-1;
+            ll temp = 1;
+            for (ll i = 0; i &lt; g_max_lca; i++) {
+                if (temp &amp; goupby) {
+                    tempnode = g_lca[tempnode][i];
+                }
+                temp &lt;&lt;= 1;
+            }
+            ll excl_subtree_renum = g_renum[tempnode];
+            return hld_segtree-&gt;query(0, g_node_count-1) - hld_segtree-&gt;query(excl_subtree_renum, g_renum_next_sibling[excl_subtree_renum]-1);
+        } else {
+            // root is not in subtree
+            return hld_segtree-&gt;query(subtree_node_renum, g_renum_next_sibling[subtree_node_renum]-1);
+        }
+    }
+    
+    ll query_subtree(ll subtree_node, ll custroot_node) {
+        return query_subtree_renum(g_renum[subtree_node], g_renum[custroot_node]);
+    }
+};
+
+ll n, m, q, curroot, u, v, k;
+vector&lt;ll&gt; arr, par, hldref;
+
+vector&lt;vector&lt;ll&gt;&gt; lca, konek;
+vector&lt;ll&gt; dep;
+    // vector&lt;ll&gt; tempvect;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    cin &gt;&gt; n;
+    curroot = 0;
+    arr.resize(n); par.resize(n, -1); hldref.resize(n);
+    for (ll i = 0; i &lt; n; i++) cin &gt;&gt; arr[i];
+    for (ll i = 1; i &lt; n; i++) { cin &gt;&gt; par[i]; par[i]--; }
+    // buildlca* mylca = new buildlca(n, par);
+    // lca = mylca-&gt;g_lca;
+    // dep = mylca-&gt;g_dep;
+    // konek = mylca-&gt;g_konek;
+    buildhld* myhld = new buildhld(n, par);
+    for (ll i = 0; i &lt; n; i++) myhld-&gt;up_path(i, i, arr[i]);
+        // tempvect.resize(n);
+        // myhld-&gt;hld_segtree-&gt;printtree(tempvect);
+        // showarr(tempvect);
+    // showarr(myhld-&gt;g_hldhead);
+    // showarr(myhld-&gt;g_renum);
+    // show(&#34;adsdsadsa&#34;);
+    cin &gt;&gt; m;
+    for (ll i = 0; i &lt; m; i++) {
+        cin &gt;&gt; q;
+        if (q == 1) {
+            cin &gt;&gt; u;
+            u--;
+            curroot = u;
+        } elif (q == 2) {
+            cin &gt;&gt; u &gt;&gt; v &gt;&gt; k;
+            u--; v--;
+            myhld-&gt;up_path(u, v, k);
+        } elif (q == 3) {
+            cin &gt;&gt; u &gt;&gt; k;
+            u--;
+            myhld-&gt;up_subtree(u, curroot, k);
+        } elif (q == 4) {
+            cin &gt;&gt; u &gt;&gt; v;
+            u--; v--;
+            cout &lt;&lt; myhld-&gt;query_path(u, v) &lt;&lt; &#34;\n&#34;;
+        } elif (q == 5) {
+            cin &gt;&gt; u;
+            u--;
+            cout &lt;&lt; myhld-&gt;query_subtree(u, curroot) &lt;&lt; &#34;\n&#34;;
+        }
+            // myhld-&gt;hld_segtree-&gt;printtree(tempvect);
+            // showarr(tempvect);
+    }
+}
+
+/*
+- Use getline(cin, [string var]); to grab the ENTIRE string because it is safer
+- &#34;typedef&#34; to shorten data types, ex long long -&gt; ll
+- #define to change commands
+- __LINE__ shows the line of code it&#39;s currently running
+- #v shows the name of the variable itself
+- vector&lt;data_type&gt; variable_name(n, x) creates a vector of size n, all containing value x
+- stable_partition(l, r, f) means that from iterator l to r, a function f will be executed. {a&lt;ll&gt;, b&lt;ll&gt;}.
+* If f&#39;s value if true, the value of iterator relocated to a. else go to b. replaces the value of iterator from l to r.
+- LLONG_MAX is max of long long
+
+RUNNING INTERACTIVE PROBLEMS:
+- Modes:
+- In terminal:
+|-- &#34;cd [folder_name]&#34; to transverse
+|-- g++ [headerfiles] [funct files] [grader file]
+|-- ./[exec file created]
+- In geany (move ANY unused code in other folder out of the layer (go to the directory below, above, or its siblings)):
+|-- Change `g++ -Wall -o &#34;%e&#34; &#34;%f&#34;` to `g++ -Wall -o &#34;%e&#34; &#34;*.cpp&#34;`
+- In VS Code (edit tasks.json):
+|-- change &#34;&#34;&#34;-g &#34;${file}&#34;,&#34;&#34;&#34; to &#34;&#34;&#34;-g &#34;${fileDirname}\\*.cpp&#34;,&#34;&#34;&#34;
+
+GCC 15.2.0 DEPENDENCY BUG (my case: Geany using gcc of MINGW MSYS2)
+- &#34;The procedure entry point clock_gettime64 could not be located in the dynamic link library&#34;: known bug in GCC 15.1.0 and 15.2.0
+- Solution — Copying DLLs
+- Copy dlls from &#34;bin&#34; to &#34;lib\gcc\x86_64-w64-mingw32\15.2.0\&#34;:
+cd C:\msys64\ucrt64\bin
+copy *.dll C:\msys64\ucrt64\lib\gcc\x86_64-w64-mingw32\15.2.0\
+- Article: https://medium.com/@chandanarajiv01/solved-c-code-not-compiling-in-vs-code-clock-gettime64-entry-point-not-found-error-gcc-15-2-0-b98ad83f42a2
+*/
+</p>
+							<p><p>
+						
+					
+			</div>
+			
+			<div class="col-md-6">
+				<!-- IF THERE IS A COMPILE ERROR, DO NOT SHOW SUBTASKS -->
+				
+				<div class = "container" id="submission-subtasks-container">  
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask0" >
+							<h6 style="margin: -2px">Subtask 1: (0/0) </h6>
+						</div>
+						
+						<div id="subtask0" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+					<div class="card text-white" style="margin-bottom: 12px; margin-right: 12px;">
+						<div class="card-header bg-success" data-toggle="collapse" data-target="#subtask1" >
+							<h6 style="margin: -2px">Subtask 2: (100/100) </h6>
+						</div>
+						
+						<div id="subtask1" class="collapse">
+							<table class="table table-sm table-striped text-center" style="margin-bottom: 0px; font-size: 14px">
+									
+								<thead>
+									<tr class="text-center">
+										<th class="text-center">Testcase</th>
+										<th class="text-center">Score</th>
+										<th class="text-center">Verdict</th>
+										
+										<th class="text-center">Time</th>
+										<th class="text-center">Memory</th>
+										
+									</tr>
+								</thead>
+								
+								<tbody>
+								
+									<tr class="text-center">
+										<td class="text-center">1</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">2</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">0MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">3</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">2MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">4</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">3MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">5</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.00s</td>
+										<td class = "text-center">5MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">6</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.04s</td>
+										<td class = "text-center">11MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">7</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.09s</td>
+										<td class = "text-center">20MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">8</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.16s</td>
+										<td class = "text-center">29MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">9</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.26s</td>
+										<td class = "text-center">38MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">10</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.34s</td>
+										<td class = "text-center">48MB</td>
+										
+									</tr>
+								
+									<tr class="text-center">
+										<td class="text-center">11</td>
+										<td class="text-center">100</td>
+										<td class="text-center"> <h6 style="margin: -1px" class="text-center">
+											<span class="text-white text-center badge badge-success">
+												AC
+											</span> 
+										</h6> </td>
+										
+										<td class = "text-center">0.38s</td>
+										<td class = "text-center">48MB</td>
+										
+									</tr>
+								
+								</tbody>
+							</table>        
+						</div>  
+						
+					</div>
+					
+
+					
+
+					<!-- If this is your own submission, then allow regrading-->
+					
+					
+						<form action="" method="post" class="form-group">
+							<input type="hidden" name="form_name" value="regrade">
+							<input type="submit" value="Regrade" class="btn btn-secondary navbar">
+						</form>
+					
+				</div>
+			</div>
+		</div>
+		
+	</div>
+		
+	
+	<script>
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$('#submitButtonParagraph2').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph2').children().prop('disabled', false);
+		});
+		var convert = function(convert){
+			return $("<span />", { html: convert }).text();
+		};
+
+		var codeboxelement = document.getElementById("codebox");
+		if(codeboxelement != null){
+			var codebox = CodeMirror.fromTextArea(codeboxelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codebox.setSize("100%", 750);
+		}
+		
+		var editorelement = document.getElementById("editor");
+		if(editorelement != null){
+			var editor = CodeMirror.fromTextArea(editorelement, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 750);
+			editor.getDoc().setValue(convert(document.getElementById("codestorage").innerHTML));
+			editor.refresh();
+		}
+		var codeboxelementA = document.getElementById("codeboxA");
+		if(codeboxelementA != null){
+			var codeboxA = CodeMirror.fromTextArea(codeboxelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxA.setSize("100%", 750);
+		}
+		
+		var editorelementA = document.getElementById("editorA");
+		if(editorelementA != null){
+			var editorA = CodeMirror.fromTextArea(editorelementA, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorA.setSize("100%", 750);
+			editorA.getDoc().setValue(convert(document.getElementById("codestorageA").innerHTML));
+			editorA.refresh();
+		}
+		var codeboxelementB = document.getElementById("codeboxB");
+		if(codeboxelementB != null){
+			var codeboxB = CodeMirror.fromTextArea(codeboxelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+				readOnly: true
+			});
+			codeboxB.setSize("100%", 750);
+		}
+		
+		var editorelementB = document.getElementById("editorB");
+		if(editorelementB != null){
+			var editorB = CodeMirror.fromTextArea(editorelementB, {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editorB.setSize("100%", 750);
+			editorB.getDoc().setValue(convert(document.getElementById("codestorageB").innerHTML));
+			editorB.refresh();
+		}
+
+		var codestorage = document.getElementById("codestorage")
+		if(codestorage != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageA = document.getElementById("codestorageA")
+		if(codestorageA != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		var codestorageB = document.getElementById("codestorageB")
+		if(codestorageB != null){
+			innerHTML = 'lol you thought you could copy code';
+		}
+		
+		function checkCookie(){
+				var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+					document.cookie = "testCookie";
+					cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+				}
+				return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				editor.refresh();
+			}, 100);
+		};
+		//document.getElementById("submitlink").onclick = refresh;
+
+		
+		</script>
+	
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

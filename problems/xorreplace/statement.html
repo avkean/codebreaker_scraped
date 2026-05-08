@@ -1,0 +1,52 @@
+<p>Time Limit: 2 sec / Memory Limit: 256 MB</p>
+<p>Score : <var>100</var> points</p>
+<p>There is a sequence of length <var>N</var>: <var>a = (a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>N</sub>)</var>.
+Here, each <var>a<sub>i</sub></var> is a non-negative integer.</p>
+<p>Snuke can repeatedly perform the following operation:</p>
+<ul>
+<li>Let the XOR of all the elements in <var>a</var> be <var>x</var>. Select an integer <var>i</var> (<var>1 ≤ i ≤ N</var>) and replace <var>a<sub>i</sub></var> with <var>x</var>.</li>
+</ul>
+<p>Snuke's objective is to match <var>a</var> with another sequence <var>b = (b<sub>1</sub>, b<sub>2</sub>, ..., b<sub>N</sub>)</var>.
+Here, each <var>b<sub>i</sub></var> is a non-negative integer.</p>
+<p>Determine whether the objective is achievable, and find the minimum necessary number of operations if the answer is positive.</p>
+<ul>
+<li><var>2 ≤ N ≤ 10<sup>5</sup></var></li>
+<li><var>a<sub>i</sub></var> and <var>b<sub>i</sub></var> are integers.</li>
+<li><var>0 ≤ a<sub>i</sub>, b<sub>i</sub> &lt; 2<sup>30</sup></var></li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>N</var>
+<var>a<sub>1</sub></var> <var>a<sub>2</sub></var> <var>...</var> <var>a<sub>N</sub></var>
+<var>b<sub>1</sub></var> <var>b<sub>2</sub></var> <var>...</var> <var>b<sub>N</sub></var>
+</pre>
+<p>If the objective is achievable, print the minimum necessary number of operations.
+Otherwise, print <code>-1</code> instead.</p>
+<pre>3
+0 1 2
+3 1 0
+</pre>
+<pre>2
+</pre>
+<p>At first, the XOR of all the elements of <var>a</var> is <var>3</var>.
+If we replace <var>a<sub>1</sub></var> with <var>3</var>, <var>a</var> becomes <var>(3, 1, 2)</var>.</p>
+<p>Now, the XOR of all the elements of <var>a</var> is <var>0</var>.
+If we replace <var>a<sub>3</sub></var> with <var>0</var>, <var>a</var> becomes <var>(3, 1, 0)</var>, which matches <var>b</var>.</p>
+<pre>3
+0 1 2
+0 1 2
+</pre>
+<pre>0
+</pre>
+<pre>2
+1 1
+0 0
+</pre>
+<pre>-1
+</pre>
+<pre>4
+0 1 2 3
+1 0 3 2
+</pre>
+<pre>5
+</pre>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

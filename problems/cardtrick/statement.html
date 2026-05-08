@@ -1,0 +1,20 @@
+<h2>Problem Description</h2>
+<p>Aoki has a shuffled deck of cards which is a permutation of <em>1</em> to <em>N</em>. He wants to show off an impressive trick to his friends - dealing many cards in decreasing order! </p>
+<p>However, Aoki only skilled enough to deal one of the top <em>K</em> cards of the deck. What is the longest sequence of cards of decreasing number he can deal?</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <em>N</em> and <em>K</em>. </p>
+<p>The next line contain <em>N</em> integers, which respresent the deck. The first integer is the card that is on the top of the deck. Each number is between <em>1</em> to <em>N</em> inclusive, and no two numbers are the same.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the maximum number of cards Aoki can deal.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤ K ≤ N ≤ 500 000.</p>
+<p>Subtask 1 (30%): K = 2.</p>
+<p>Subtask 2 (70%): No additional constraints.</p>
+<p>Subtask 3 (0%): Sample.</p>
+<h2>Sample Input</h2>
+<pre>6 2
+2 5 4 1 6 3</pre>
+<h2>Sample Output</h2>
+<pre>4</pre>
+<h2>Explanation</h2>
+<p>He can deal the cards 5, 4, 2, 1 in this order. After this, there is no card smaller than 1, so it's impossible.</p>

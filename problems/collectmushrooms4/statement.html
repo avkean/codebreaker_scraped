@@ -1,0 +1,33 @@
+<h2>Problem Description</h2>
+<p>
+	Gug is collecting mushrooms again. This time he is collecting it in linear land, where there are <i>N</i> houses arranged in a row. Getting a permit to dig mushrooms in front of house <i>i</i> costs <i>C<sub>i</sub></i> dollars, but once it is bought, Gug can direct as many minions as he wants to dig mushrooms there. Gug has <i>M</i> minions. Minion <i>i</i> wants to pick mushrooms between houses <i>S<sub>i</sub></i> and <i>E<sub>i</sub></i>, and will gain <i>H<sub>i</sub></i> dollars if it is allowed to do so. Help Gug decide a subset of minions to allow to pick mushrooms such that he gains the most amount of money.
+</p>
+<h2>Input</h2>
+<p>The first line of input will contain two integers, <i>N</i> and <i>M</i>.</p>
+<p>The second line of input will contain <i>N</i> integers, representing the array <i>C</i>.</p>
+<p>The next <i>M</i> lines of input will contain three integers each, <i>S<sub>i</sub></i>, <i>E<sub>i</sub></i> and <i>H<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the maximum net profit Gug can gain.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ S<sub>i</sub>, E<sub>i</sub> &lt; N, 0 ≤ H<sub>i</sub>, C<sub>i</sub> ≤ 10<sup>9</sup>.
+</p><p>Subtask 1 (10%): 1 ≤ N ≤ 500, 1 ≤ M ≤ 15.</p>
+<p>Subtask 2 (12%): 1 ≤ N ≤ 2000, 1 ≤ M ≤ 20.</p>
+<p>Subtask 3 (30%): 1 ≤ N ≤ 200, 1 ≤ M ≤ 200.</p>
+<p>Subtask 4 (22%): 1 ≤ N ≤ 1000, 1 ≤ M ≤ 2000.</p>
+<p>Subtask 5 (26%): 1 ≤ N ≤ 300000, 1 ≤ M ≤ 300000.</p>
+<p>Subtask 6 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>2 1
+0 3
+0 1 5</pre>
+<h2>Sample Output 1</h2>
+<pre>2</pre>
+<h2>Sample Input 2</h2>
+<pre>7 4
+3 2 3 2 1 2 3
+0 1 5
+1 2 5
+2 4 3
+6 6 5</pre>
+<h2>Sample Output 2</h2>
+<pre>4</pre>

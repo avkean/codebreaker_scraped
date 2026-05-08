@@ -1,0 +1,94 @@
+{
+  "slug": "tree_ioi24",
+  "title": "Tree",
+  "source_text": "IOI 2024 (Day 1)",
+  "source_contest_link": "ioi2024d1",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 2048,
+  "subtask_scores": [
+    10,
+    13,
+    18,
+    7,
+    11,
+    22,
+    19,
+    0
+  ],
+  "editorials": [
+    "https://github.com/ioi-2024/tasks/blob/main/day1/tree/tree_editorial.pdf"
+  ],
+  "no_acs": 2,
+  "tags": [
+    "Graph Theory",
+    "Greedy",
+    "Trees"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "2-11",
+    "12-19",
+    "12-33",
+    "34-41",
+    "34-47",
+    "48-57",
+    "1-71",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 71 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, Both PDF and HTML statements found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": "statement.html",
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:17:27Z",
+  "troll_flags": []
+}

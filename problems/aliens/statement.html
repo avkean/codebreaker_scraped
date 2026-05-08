@@ -1,0 +1,51 @@
+<h2>Problem Description</h2>
+<p>There have been many reported crop circle sightings recently.</p>
+<p>We have classified crop circles into 10 types, from 0 to 9.</p>
+<p>Scientists conjecture that if the same type of crop circle appears in the same location for a large number of consecutive sightings, then we will be not alone in this universe.</p>
+<p>We want you to help the scientists by telling them the maximum number of consecutive sightings of any type of crop circle in a specified area.</p>
+<p>Region Names do not contain spaces and are case sensitive and within 100 characters.</p>
+<h2>Input</h2>
+<p>The first line of the input contains one integer, the number of queries <b>N</b>.</p>
+<p>For the next <b>N</b> lines, each line consists of a string, the region of sighting, followed by a number, 1 or 2. 1 indicates a new reported sighting. If 1, 1 will be followed by an additional integer from 0 to 9 indicating the type of crop circle sighted. If 2, the scientists are asking for the <b>largest consecutive sequence</b> of any type of crop circle reported within that region.</p>
+<p><b>NOTE: You will never be asked query 2 unless there is a reported sighting in the area.</b></p>
+<h2>Constraints</h2>
+<p>N &lt;= 1,000,000</p>
+<h2>Output</h2>
+<p>For every query number 2, you are required to output a single line containing the maximum number of consecutive sightings of a crop circle of any type in that region.</p>
+<p><b>NOTE: There will be at least one query number 2.</b></p>
+<h2>Subtasks</h2>
+<p>Subtask 1 (30%) All sightings and queries will be from <b>1 location</b>, all other constraints apply.</p>
+<p>Subtask 2 (20%) <b>N &lt;= 1000</b>, all other constraints apply.</p>
+<p>Subtask 3 (50%) All above constraints apply.</p>
+<h2>Sample Testcase 1</h2>
+<p>Input
+</p><pre>
+4
+SouthAmerica 1 0
+SouthAmerica 1 0
+SouthAmerica 1 0
+SouthAmerica 2
+</pre>
+Output
+<pre>
+3
+</pre>
+<h2>Explanation</h2>
+<p>There are three consecutive reports of crop circle 0 in SouthAmerica.</p>
+<h2>Sample Testcase 2</h2>
+<p>Input
+</p><pre>
+6
+Singapore 1 0
+Singapore 1 1
+Singapore 1 1
+Singapore 1 0
+America 1 9
+Singapore 2
+</pre>
+Output
+<pre>
+2
+</pre>
+<h2>Explanation</h2>
+<p>Singapore has sightings of crop circle types 0,1,1,0 in order, hence maximum consecutive sighting is 2 (1,1).</p>

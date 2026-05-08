@@ -1,0 +1,88 @@
+{
+  "slug": "hotspot",
+  "title": "hotspot",
+  "source_text": "NOI 2017",
+  "source_contest_link": "noi2017",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.5,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    4,
+    5,
+    11,
+    18,
+    26,
+    36,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 32,
+  "tags": [
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-7",
+    "8-14",
+    "15-21",
+    "22-28",
+    "29-35",
+    "1-48",
+    "45-48"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 48 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, Both PDF and HTML statements found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": "statement.html",
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:50:01Z",
+  "troll_flags": []
+}

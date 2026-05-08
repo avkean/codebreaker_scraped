@@ -1,0 +1,50 @@
+<p>
+    NeeNawAmbulance stayed up too late to play Factorio last night and will be late for school, so he has made Potato a CEC to help him account for the <i>N</i> students in his class. The students have distinct register numbers from 1 to <i>N</i>.
+</p>
+<p>
+    Today, all the students entered the classroom at different times. According to Potato's record, there were <em>A<sub>i</sub></em> students in the classroom when student number <i>i</i> entered the classroom (including student number <i>i</i>).
+</p>
+<p>
+    From these records, reconstruct the order in which the students entered the classroom.
+</p>
+<h2>Note</h2>
+<p>As this problem deals with large inputs and outputs, you are strongly advised to insert these 2 lines of code at the start of your <code>main()</code> function:</p>
+<p><code>ios_base::sync_with_stdio(false); cin.tie(NULL);</code></p>
+<h2>Input</h2>
+<p>
+    The first line contains one integer, <i>N</i>.
+</p>
+<p>
+    The following line contains <i>N</i> integers, <em>A<sub>1</sub></em> to <em>A<sub>N</sub></em>.
+</p>
+<h2>Output</h2>
+<p>
+    Output the student numbers of the students in the order the students entered the classroom.
+</p>
+<h2>Constraints</h2>
+<ul>
+<li>1 ≤ <i>N</i> ≤ 5 × 10<sup>6</sup></li>
+<li>1 ≤ <em>A<sub>i</sub></em> ≤ <i>N</i></li>
+<li><em>A<sub>i</sub></em> are unique.</li>
+</ul>
+<h2>Sample Input 1</h2>
+<pre>3
+2 3 1
+</pre>
+<h2>Sample Output 1</h2>
+<pre>3 1 2
+</pre>
+<h2>Sample Input 2</h2>
+<pre>5
+1 2 3 4 5
+</pre>
+<h2>Sample Output 2</h2>
+<pre>1 2 3 4 5
+</pre>
+<h2>Sample Input 3</h2>
+<pre>8
+8 2 7 3 4 5 6 1
+</pre>
+<h2>Sample Output 3</h2>
+<pre>8 2 4 5 6 7 3 1
+</pre>

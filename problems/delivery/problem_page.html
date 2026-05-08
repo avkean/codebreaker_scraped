@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html>
+<head>
+	 
+		<title> delivery </title>
+		<link rel="stylesheet" href="/static/css/main.css">	
+	
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+		<link rel="stylesheet" href="/static/css/bootstrap-tourist.css">
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+		<!--script type="text/javascript" src="/static/js/bootstrap-tourist.js"></script-->
+
+		<link rel="shortcut icon" href="/static/favicon.ico">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.css">
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/codemirror.min.js"></script>
+		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/mode/clike/clike.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.52.2/theme/monokai.min.css">
+		
+		<script src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.1.4/Chart.min.js'></script>
+		<link href="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.css" rel="stylesheet">
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@5.11.0/main.min.js"></script>
+		<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5579945809985169" crossorigin="anonymous"></script>
+		
+		<link href="/static/css/themes/alien.css" rel="stylesheet">
+		
+		
+		<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+		
+	 
+</head>
+	<body>
+		<nav class="navbar navbar-expand-md navbar-dark bg-dark">
+			
+			<a class="navbar-brand" href="/"> 
+				<img src="/static/logo.png" width="100"> </img>
+			</a>
+			
+			
+			<!-- Links -->
+			<ul class="nav navbar-nav">
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/problems" style="margin-right:0px;padding-right:0px;">Problems</a>
+				</li>
+				<li class="nav-item dropdown show">
+					<a class="nav-link dropdown-toggle dropdown-toggle-split" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true"></a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/problems">All Problems</a>
+						<a class="dropdown-item" href="/problems?command=newest">Newest Problems</a>
+						<a class="dropdown-item" href="/problems?command=unsolved">Unsolved Problems</a>
+						<a class="dropdown-item" href="/problems?command=recommended">Recommended Problems</a>
+					</div>
+				</li>	
+				<li class="nav-item">
+					<a class="nav-link" href="/contests">Contests</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/submissions">Submissions</a>
+				</li>
+				<li class="nav-item">
+					<a class="nav-link" href="/clarifications">Clarifications</a>
+				</li>
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+						Others
+					</a>
+				<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+					<a class="dropdown-item" href="/announcements">Announcements</a>
+					<a class="dropdown-item" href="/rankings">Rankings</a>
+					<a class="dropdown-item" href="/credits">Credits</a>
+					<a class="dropdown-item" href="/resources">Learning Resources</a>
+					<a class="dropdown-item" href="/cppreference/cpp.html" target="_blank">C++ Reference</a>
+				</li>
+				</div>
+
+				
+				<li class="nav-item">
+					<a class="nav-link" href="/admin">Admin</a>
+				</li>
+
+				
+				
+				<li class="nav-item">
+					<a class="nav-link" href="https://forms.gle/wKN7wJs6CeXqzDXm8" target="_blank">Donate!</a>
+				</li>
+				
+				
+
+			</ul>
+
+				
+				<ul class="nav navbar-nav ml-auto mr-3">
+					<li class="nav-item dropdown">
+						<a class="usernameField nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+							REDACTED_USER
+						</a>
+					<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+						<a class="dropdown-item" href="/profile/REDACTED_USER"> Profile </a>
+						<a class="dropdown-item" href="/logout"> Logout </a>
+					</div>
+				</ul>
+			
+			
+			
+		</nav>
+	 	
+		<div class="container">
+			
+				
+			
+		</div>
+
+		
+	<script type="text/javascript" src="/static/js/newuser_tour.js"></script>
+		<script>
+				window.onload=function(){
+						tour.start();
+				}
+		</script>	
+
+	<br>
+	<div class="container-fluid pr-md-5">
+		<!-- This is the part which is the main part (statements, submit code)-->
+		<div class="row">
+			<div class="col-md-8">
+				<div class="container" id="problem-tab-content">
+		
+					<!-- Nav tabs -->
+					<ul class="nav nav-tabs" role="tablist" id="problem-all-tabs">
+						<li class="nav-item">
+							<a class="nav-link active" data-toggle="tab" href="#statement">Statement</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" data-toggle="tab" href="#submitCode" id="submitlink">Submit Code</a>
+						</li>
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=delivery&username=REDACTED_USER">My Submissions</a>
+						</li>
+
+						 
+						<li class="nav-item">
+							<a class="nav-link" href="/submissions?problem=delivery">All Submissions</a>
+						</li>
+						
+						
+						
+						<li class="nav-item">
+							<a class="nav-link" href="/admin/editproblem/delivery">Edit</a>
+						</li>
+						
+
+						
+
+					</ul>
+						<!-- Tab panes -->
+						<div class="tab-content">
+							<div id="statement" class="container tab-pane active "><br>
+								<h3> <b> delivery </b> </h3>
+								 <h2>Problem Description</h2>
+<p>
+Rar the cat has been down on pocket money lately. Therefore, he decided to deliver items in order to earn some extra pocket money. Since Rar the cat has a car capable of holding only up to <i>C</i> items, the delivery company he was working for (Fatdex) has allocated <i>C</i> items for him to deliver for the day.
+The items Fatdex allocated to Rar the cat is described using the following 2 integers, <i>D</i> (destination) and <i>M</i> (money earned). This means that Rar the cat would earn $<i>M</i> if he delivers the item to destination <i>D</i>. Rar the cat will start from location 0 and have to end the day at location 0. Due to this, there will be no 2 item with the same <i>D</i>.
+</p>
+<p>The world Rar the cat lives in can be described using a graph with <i>N</i> interconnected nodes and <i>E</i> edges, with places as nodes and labelled from 0 to <i>N-1</i> (inclusive). Roads will be edges and there will be a total of <i>E</i> edges, each defined as 3 integers, <i>A</i>, <i>B</i> and <i>V</i>, meaning that the distance from place <i>A</i> to place <i>B</i> is <i>V</i>m.</p>
+<p>However, Rar the cat's car also requires fuel to operate (and fuel costs money). The cost of fuel required to travel a road of distance <i>V</i>m would be $<i>V</i>. Therefore, you are supposed to find the greatest amount of money (net profit) Rar the cat can earn for the day by optimally choosing the items he delivers as well as the path taken! (If he makes a loss by delivering any combination of the items, his maximum net profit would be when he doesn't deliver anything, $0).</p>
+
+<h2>Input</h2>
+<p>You are to input from standard input.</p>
+<p>The first line of input consists of 3 integers, <i>C</i>, <i>N</i>, followed by <i>E</i>.</p>
+<p>The following <i>C</i> lines of input will consist of <i>D</i> and <i>M</i>, with each line describing 1 item for delivery.</p>
+<p>The subsequent <i>E</i> lines of input will consist of <i>A</i>, <i>B</i> followed by <i>V</i>, with each line describing the roads in between places. There will be no 2 roads between A and B (or B and A).</p>
+
+<h2>Output</h2>
+<p>Output a single integer to standard output, denoting Rar the cat's maximum earning for the day.</p>
+
+<h2>Limits</h2>
+<p>
+For all subtasks:
+<ul>
+    <li>0 &lt; <i>C</i> &lt; <i>N</i></li>
+    <li>0 &le; <i>A</i>, <i>B</i> &lt; <i>N</i></li>
+    <li>0 &lt; <i>V</i> &le; 10000</li>
+    <li>0 &le; <i>D</i> &lt; <i>N</i></li>
+    <li>0 &le; <i>M</i> &le; 1000000</li>
+</ul>
+</p>
+<p>Subtask 1 (10%): <i>C</i> &le; 8, N = <i>C</i>+1, 0 &lt; <i>E</i> &le; 36</p>
+<p>Subtask 2 (18%): <i>C</i> &le; 8, N &le; 100, 0 &lt; <i>E</i> &le; 4950</p>
+<p>Subtask 3 (19%): <i>C</i> &le; 8, N &le; 10000, 0 &lt; <i>E</i> &le; 100000</p>
+<p>Subtask 4 (23%): <i>C</i> &le; 13, N &le; <i>C</i>+1, 0 &lt; <i>E</i> &le; 91</p>
+<p>Subtask 5 (30%): <i>C</i> &le; 13, N &le; 10000, 0 &lt; <i>E</i> &le; 100000</p>
+<p>Subtask 6 (0%): As per sample testcases.</p>
+
+<h2>Sample Testcase 1</h2>
+<p>Input:
+<pre>
+3 5 6
+1 5
+3 5
+4 25
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+</p>
+<p>Output:
+<pre>
+17
+</pre>
+</p>
+<p>$17 profit is obtained by choosing to deliver all the items optimally. The cheapest route to deliver all the items and return is 0->1->2->3->4->3->0, which costs $18 ($3+$2+$1+$5+$5+$2). The money earned from making those deliveries is $35 ($5+$5+$25) and thus the net profit is $17 ($35-$18).</p>
+
+<h2>Sample Testcase 2</h2>
+<p>Input:
+<pre>
+3 5 6
+1 5
+3 5
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+</p>
+<p>Output:
+<pre>
+2
+</pre>
+</p>
+<p>$2 profit is obtained by choosing to deliver only the first and second item. The cheapest route to deliver them is 0->1->2->3->0, which costs $8 ($3+$2+$1+$2). The money earned from making those deliveries is $10 ($5+$5) and thus the net profit is $2 ($10-$8).</p>
+
+<h2>Sample Testcase 3</h2>
+<p>Input:
+<pre>
+3 5 6
+1 3
+3 8
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+</p>
+<p>Output:
+<pre>
+4
+</pre>
+</p>
+<p>$4 profit is obtained by only delivering the second item. The cost for delivery is $4 and the money earned is $8, resulting in a net profit of $4.</p>
+
+<h2>Sample Testcase 4</h2>
+<p>Input:
+<pre>
+3 5 6
+1 3
+3 3
+4 5
+0 1 3
+1 2 2
+1 4 9
+3 2 1
+3 0 2
+3 4 5
+</pre>
+</p>
+<p>Output:
+<pre>
+0
+</pre>
+</p>
+<p>Making any deliveries will incur a loss to Rar the cat. Therefore, the wisest thing to do is to rest at home and earn $0.</p>
+
+
+<h2>Sample Testcase 5</h2>
+<b>This testcase adheres to the limits of subtask 4 and 5 only.</b>
+<p>Input:
+<pre>
+11 12 17
+1 3
+2 9
+3 5
+4 3
+5 7
+6 9
+7 10
+8 10
+9 1
+10 5
+11 20
+9 11 1
+9 10 2
+9 8 5
+9 6 5
+8 10 6
+8 7 3
+8 0 5
+8 1 1
+1 4 1
+2 4 4
+2 5 8
+0 5 3
+0 4 2
+5 6 7
+6 3 3
+7 0 8
+7 6 2
+</pre>
+</p>
+<p>Output:
+<pre>
+36
+</pre>
+</p>
+<p>By selecting to deliver all items except the 3rd item (D=3, M=5), Rar the cat earns $77. He then delivers these items optimally by going in this order: 0 -$3-> 5 -$8-> 2 -$4-> 4 -$1-> 1 -$1-> 8 -$3-> 7 -$2-> 6 -$5-> 9 -$1-> 11 -$1-> 9 -$2-> 10 -$6-> 8 -$1-> 1 -$1-> 4 -$2-> 0. This results in a fuel cost of $41, which translates to a net profit of $36 ($77-$41). This is the most amount of money Rar the cat can earn for this day. Do note that if Rar the cat decides to deliver all the items, he would earn $1 less than optimal ($35) instead.</p>
+</p>
+
+<h2>Sample Testcase 6</h2>
+<b>This subtask adheres to the limits of subtask 2, 3 and 5 only.</b>
+<p>Input:
+<pre>
+7 12 17
+1 3
+2 9
+4 3
+6 9
+8 10
+9 1
+10 5
+9 11 1
+9 10 2
+9 8 5
+9 6 5
+8 10 6
+8 7 3
+8 0 5
+8 1 1
+1 4 1
+2 4 4
+2 5 8
+0 5 3
+0 4 2
+5 6 7
+6 3 3
+7 0 8
+7 6 2
+</pre>
+</p>
+<p>Output:
+<pre>
+9
+</pre>
+</p>
+<p>
+One of the most optimal way to earn the most money is to deliver items 1 (D=1, M=3), 2 (D=2, M=9), 3 (D=4, M=3) and 5 (D=8, M=10) in which Rar the cat would earn $25. However, fuel would cost $16 from taking the path 0 -> 4 -> 1 -> 8 -> 1 -> 4 -> 2 -> 4 -> 0, resulting in the net profit of $9.</p>
+
+</p>
+ 
+								<br>
+								
+							</div>
+
+							<div id="submitCode" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'delivery' </b> </h3> <br>
+								
+
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<label for="language">Select Submission Language (Under Construction):</label>
+									<select class="form-control" id="language" name="language" type="select"><option value="C++ 17">C++ 17</option><option value="Python 3">Python 3</option></select>
+
+									<p> <textarea class="form-control" id="editor" maxLength="50" name="code">
+</textarea> </p>
+									
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+									
+								</form>
+							
+							</div>
+
+							<div id="submitInteractive" class="container tab-pane fade"><br>
+								<h3> <b> Submitting to 'delivery' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCodeForm" action = "" method = "post" class="form-group">
+									<p> <textarea class="form-control" id="editorI" maxLength="50" name="code">
+</textarea> </p>
+									<p id="submitButtonParagraph">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+							
+							</div>
+
+							<div id='submitCommunication' class="container tab-pane fade"><br>
+								<h3> <b> Submitting .cpp to 'delivery' </b> </h3> <br>
+								
+								<form autocomplete="off" id = "submitCommunicationForm" action = "" method = "post" class="form-group">
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorA" maxLength="50" name="codeA">
+</textarea> </p>
+									<p> .cpp </p>
+									<p> <textarea class="form-control" id="editorB" maxLength="50" name="codeB">
+</textarea> </p>
+									<p id="submitFilesForm">  <input class="btn btn-primary" id="submit" name="submit" onclick="onSubmit()" type="submit" value="Submit Code"> </p>
+								</form>
+															
+							</div>
+								
+						</div>
+					</div>
+			</div>
+			
+			<!-- This is the additional info-->
+			<div class="col-md-4">
+				<div class = "container" id="problem-right-column">
+					
+					<div class="card m-0">
+						<div class="card-body shadow-sm">
+							<b> Time Limit: </b> 1 Seconds <br>
+							<b> Memory Limit: </b> 128MB <br>
+							<!--
+							
+							<b> No. of ACs: </b> 22 <br>
+							
+							-->
+							<b> Your best score: </b>
+
+														
+																0
+														
+
+														<br>
+							<b> Source: </b>
+							
+								
+								Dunjudge Archive
+								
+							
+							
+							
+						</div>
+					</div>
+					
+					
+					<br> 
+					
+					<table class="table table-sm table-striped table-bordered shadow-sm">
+						<thead>
+							<tr class="text-center bg-secondary" style="color:white">
+								<th class="text-center">Subtask</th>
+								<th class="text-center">Score</th>
+							</tr>
+						</thead>
+						<tbody>
+							
+								<tr class="text-center">
+									<td class="text-center">1</td>
+									<td class="text-center">10</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">2</td>
+									<td class="text-center">18</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">3</td>
+									<td class="text-center">19</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">4</td>
+									<td class="text-center">23</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">5</td>
+									<td class="text-center">30</td>
+								</tr>
+							
+								<tr class="text-center">
+									<td class="text-center">6</td>
+									<td class="text-center">0</td>
+								</tr>
+							
+						</tbody>
+					</table>
+					
+					
+
+					
+
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcin" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+								<option value=24>24</option>
+								
+								<option value=25>25</option>
+								
+								<option value=26>26</option>
+								
+								<option value=27>27</option>
+								
+								<option value=28>28</option>
+								
+								<option value=29>29</option>
+								
+								<option value=30>30</option>
+								
+								<option value=31>31</option>
+								
+								<option value=32>32</option>
+								
+								<option value=33>33</option>
+								
+								<option value=34>34</option>
+								
+								<option value=35>35</option>
+								
+								<option value=36>36</option>
+								
+								<option value=37>37</option>
+								
+								<option value=38>38</option>
+								
+								<option value=39>39</option>
+								
+								<option value=40>40</option>
+								
+								<option value=41>41</option>
+								
+								<option value=42>42</option>
+								
+								<option value=43>43</option>
+								
+								<option value=44>44</option>
+								
+								<option value=45>45</option>
+								
+								<option value=46>46</option>
+								
+								<option value=47>47</option>
+								
+								<option value=48>48</option>
+								
+								<option value=49>49</option>
+								
+								<option value=50>50</option>
+								
+								<option value=51>51</option>
+								
+								<option value=52>52</option>
+								
+								<option value=53>53</option>
+								
+								<option value=54>54</option>
+								
+								<option value=55>55</option>
+								
+								<option value=56>56</option>
+								
+								<option value=57>57</option>
+								
+								<option value=58>58</option>
+								
+								<option value=59>59</option>
+								
+								<option value=60>60</option>
+								
+								<option value=61>61</option>
+								
+								<option value=62>62</option>
+								
+								<option value=63>63</option>
+								
+								<option value=64>64</option>
+								
+								<option value=65>65</option>
+								
+								<option value=66>66</option>
+								
+								<option value=67>67</option>
+								
+								<option value=68>68</option>
+								
+								<option value=69>69</option>
+								
+								<option value=70>70</option>
+								
+								<option value=71>71</option>
+								
+								<option value=72>72</option>
+								
+								<option value=73>73</option>
+								
+								<option value=74>74</option>
+								
+								<option value=75>75</option>
+								
+								<option value=76>76</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_input">
+							<input type="submit" value="Download Input" class="btn btn-secondary">
+						</div>
+
+					</form>
+					<form action="" method="post" class="form-group">
+						<div class="input-group mb-2">
+							<select type="select" name="tcout" placeholder="User ID" class="form-control mr-1">
+								
+								<option value=1>1</option>
+								
+								<option value=2>2</option>
+								
+								<option value=3>3</option>
+								
+								<option value=4>4</option>
+								
+								<option value=5>5</option>
+								
+								<option value=6>6</option>
+								
+								<option value=7>7</option>
+								
+								<option value=8>8</option>
+								
+								<option value=9>9</option>
+								
+								<option value=10>10</option>
+								
+								<option value=11>11</option>
+								
+								<option value=12>12</option>
+								
+								<option value=13>13</option>
+								
+								<option value=14>14</option>
+								
+								<option value=15>15</option>
+								
+								<option value=16>16</option>
+								
+								<option value=17>17</option>
+								
+								<option value=18>18</option>
+								
+								<option value=19>19</option>
+								
+								<option value=20>20</option>
+								
+								<option value=21>21</option>
+								
+								<option value=22>22</option>
+								
+								<option value=23>23</option>
+								
+								<option value=24>24</option>
+								
+								<option value=25>25</option>
+								
+								<option value=26>26</option>
+								
+								<option value=27>27</option>
+								
+								<option value=28>28</option>
+								
+								<option value=29>29</option>
+								
+								<option value=30>30</option>
+								
+								<option value=31>31</option>
+								
+								<option value=32>32</option>
+								
+								<option value=33>33</option>
+								
+								<option value=34>34</option>
+								
+								<option value=35>35</option>
+								
+								<option value=36>36</option>
+								
+								<option value=37>37</option>
+								
+								<option value=38>38</option>
+								
+								<option value=39>39</option>
+								
+								<option value=40>40</option>
+								
+								<option value=41>41</option>
+								
+								<option value=42>42</option>
+								
+								<option value=43>43</option>
+								
+								<option value=44>44</option>
+								
+								<option value=45>45</option>
+								
+								<option value=46>46</option>
+								
+								<option value=47>47</option>
+								
+								<option value=48>48</option>
+								
+								<option value=49>49</option>
+								
+								<option value=50>50</option>
+								
+								<option value=51>51</option>
+								
+								<option value=52>52</option>
+								
+								<option value=53>53</option>
+								
+								<option value=54>54</option>
+								
+								<option value=55>55</option>
+								
+								<option value=56>56</option>
+								
+								<option value=57>57</option>
+								
+								<option value=58>58</option>
+								
+								<option value=59>59</option>
+								
+								<option value=60>60</option>
+								
+								<option value=61>61</option>
+								
+								<option value=62>62</option>
+								
+								<option value=63>63</option>
+								
+								<option value=64>64</option>
+								
+								<option value=65>65</option>
+								
+								<option value=66>66</option>
+								
+								<option value=67>67</option>
+								
+								<option value=68>68</option>
+								
+								<option value=69>69</option>
+								
+								<option value=70>70</option>
+								
+								<option value=71>71</option>
+								
+								<option value=72>72</option>
+								
+								<option value=73>73</option>
+								
+								<option value=74>74</option>
+								
+								<option value=75>75</option>
+								
+								<option value=76>76</option>
+								
+							</select>
+							<input type="hidden" name="form_name" value="download_output">
+							<input type="submit" value="Download Output" class="btn btn-secondary">
+						</div>
+					</form>
+					
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+	<script>
+
+		$(document).ready(function(){
+			$('#submitCodeForm').submit(function(){
+				$(this).children('#submitButtonParagraph').children().prop('disabled', true);
+			});
+			$('#submitCommunicationForm').submit(function(){
+				$(this).children('#submitFilesForm').children().prop('disabled', true);
+			});
+		});
+
+		$(window).bind('unload', function(){
+			$('#submitButtonParagraph').children().prop('disabled', false);
+			$('#submitFilesForm').children().prop('disabled', false);
+		});
+
+		var editorNames = ['editorA', 'editorB', 'editorI', 'editor']
+		var editors = []
+		for (let i = 0; i < editorNames.length; i += 1){
+			var editor = CodeMirror.fromTextArea(document.getElementById(editorNames[i]), {
+				tabSize: 4,
+				lineNumbers: true,
+				indentWithTabs: true,
+				indentUnit: 4,
+				mode: 'text/x-c++src',
+				theme: 'monokai',
+			});
+			editor.setSize("100%", 550);
+			editor.refresh();
+			editors.push(editor)
+		}
+		
+		function checkCookie(){
+			var cookieEnabled = navigator.cookieEnabled;
+			if (!cookieEnabled){ 
+				document.cookie = "testCookie";
+				cookieEnabled = document.cooe.indexOf("testcookie")!=-1;
+			}
+			return cookieEnabled;
+		}
+		function onSubmit(){
+			document.cookie = "testCookie";
+			swal("Submission Received!", "This may take a few seconds, you'll be redirected shortly", "success");
+		}
+		function refresh(){
+			setTimeout(function(){
+				for (let i = 0; i < editors.length; i += 1){
+					editors[i].refresh();
+				}
+			}, 100);
+		};
+		document.getElementById("submitlink").onclick = refresh;
+	</script>
+
+	<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>

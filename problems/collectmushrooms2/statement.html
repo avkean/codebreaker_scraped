@@ -1,0 +1,38 @@
+<h2>Problem Description</h2>
+<p>Peanut owns a mushroom farm and wants to collect some mushrooms. His mushroom farm has <i>N</i> mushrooms in a row, numbered 0 to N-1 from left to right. Each mushroom <i>i</i> has deliciousness D<sub>i</sub>. He assigns <i>M</i> minions one by one to help him collect some mushrooms. Each minion <i>i</i> will be assigned a range <i>A</i> to <i>B</i>. However, each minion can only carry at most 1 mushroom, since they have small hands. </p>
+<p>Each minion collects the mushroom with the highest deliciousness within the range. If there are multiple mushrooms of the same deliciousness, the minion collects the leftmost of the most delicious mushrooms. If the minion cannot collect any mushrooms, print -1. The collected mushroom is removed from the farm. Help peanut find the deliciousness of the mushrooms collected by each minion.</p>
+<h2>Input</h2>
+<p>The first line contains the number N and M.</p>
+<p>The second line contains N numbers, representing the array D.</p>
+<p>M lines will follow. Each line has 2 integers, A and B, representing the minion i query.</p>
+<h2>Output</h2>
+<p>For each line of query, you are to output the maximum number of mushrooms collected on a single line.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 0 ≤ A ≤ B &lt; N, 0 ≤ D<sub>i</sub> ≤ 10<sup>9</sup>
+</p><p>Subtask 1 (34%): 1 ≤ N, M ≤ 2000.</p>
+<p>Subtask 2 (66%): 1 ≤ N, M ≤ 200000.</p>
+<p>Subtask 3 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>5 5
+3 1 4 2 5
+0 1
+2 4
+1 2
+2 4
+2 3
+</pre>
+<h2>Sample Output 1</h2>
+<pre>3
+5
+4
+2
+-1
+</pre>
+<h2>Explanation</h2>
+<p>Farm has initial mushroom values: 3 1 4 2 5<br/>
+Minion 0 picks mushroom at position 0.<br/>
+Minion 1 picks mushroom at position 4.<br/>
+Minion 2 picks mushroom at position 2.<br/>
+Minion 3 picks mushroom at position 3.<br/>
+Minion 4 has no mushrooms to pick.<br/>
+</p>

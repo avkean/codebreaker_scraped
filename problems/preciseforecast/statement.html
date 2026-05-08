@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+<br/>
+JYY and his Mars expedition team have landed again in the Martian Town, and they intend to impart the knowledge of machine learning to the Martians, thereby improving Martian standards of living. But the Martians have limited intelligence, and have expressed disbelief in the principles of Computer Science. In order to convince the Martians, JYY's expedition found detailed historical records for Mars and trained a predictive model to accurately predict the future lives and deaths of Martians.
+<br/><br/>
+Currently, there are \(n\) residents in the Martian Town, indexed \(1, 2, \ldots, n\). JYY's machine-learning algorithms have made \(m\) predictions about these residents for \(T\) upcoming moments. Each prediction takes one of the following two forms:
+    </p><ul>
+<li>Entanglement: \(0\) \(t\) \(x\) \(y\). If Martian \(x\) is no longer alive at moment \(t\), then in moment \(t + 1\) Martian \(y\) will no longer be alive. (If Martian \(x\) is alive at moment \(t\), this prediction is also considered correct.)</li>
+<li>Inverted Fate: \(1\) \(t\) \(x\) \(y\). At moment \(t\), if Martian \(x\) is alive then Martian \(y\) is not alive. (If Martian \(x\) is not alive at moment \(t\), this prediction is also considered correct.)</li>
+</ul>
+As explained, these predictions work on a set of discrete moments. If a Martian is alive in moment \(t\) but not in moment \(t + 1\), it is assumed that an event occurred between moments \(t\) and \(t + 1\) leading to their death.
+<br/><br/>
+Although JYY was very confident in this model he constructed with the power of Big Data, the Martians were shocked to see these predictions and decried Computer Science as a terrible cult set to destroy their ways of life.
+In order to appease the Martians, JYY intends to deduce some more palatable facts based on these predictions.
+<br/><br/>
+JYY now assumes that all predictions made by the model are correct. On this basis, JYY hopes to determine: For each town resident \(k\), how many other residents can \(k\) possibly live through all \(T + 1\) moments with? In other words, for every Martian \(k\), JYY wants to count
+<br/>
+\(\sum_{1 \leq i \leq n, i \neq k}{Live(k, i)}\)
+<br/>
+where \(Live(i, j) = 1\) if there exists at least one scenario in which Martians \(i\) and \(j\) are alive in all \(T + 1\) moments, and \(Live(i, j) = 0\) otherwise.
+<br/><br/>
+Keep in mind that Martians cannot be resurrected, and a Martian may be deceased at moment \(1\). Finally, note that \(Live\) is calculated independently for each pair of Martians, so \(Live(x, y) = Live(y, z) = 1\) does not necessarily imply \(Live(x, z) = 1\).
+
+        
+<p>
+The first line of input consists of three integers \(T\), \(n\) and \(m\).
+<br/><br/>
+\(m\) lines of input follow. Each line contains four integers representing a prediction, and will take one of the two described forms:
+    </p><ul>
+<li>\(0\) \(t\) \(x\) \(y\)</li>
+<li>\(1\) \(t\) \(x\) \(y\)</li>
+</ul>
+
+<p>
+            Output a single line containing \(n\) integers. The \(i^{th}\) integer shall be the count of other Martians that may be alive alongside the \(i^{th}\) Martian over all \(T + 1\) moments.
+        </p>
+
+        \(1 \leq t \leq T \leq 10^6\).
+        <br/>
+        \(1 \leq x, y \leq n \leq 50000\).
+        <br/>
+        \(1 \leq m \leq 100000\).
+        <table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>\(T \leq 2\)<br/>\(n \leq 10\)<br/>\(m \leq 10\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>20</td>
+<td>\(T \leq 100\)<br/>\(n \leq 100\)<br/>\(m \leq 200\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>10</td>
+<td>\(n \leq 3000\)<br/>\(m \leq 6000\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>20</td>
+<td>\(T \leq 40000\)<br/>\(n \leq 10000\)<br/>\(m \leq 20000\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10</td>
+<td>\(n \leq 30000\)<br/>\(m \leq 60000\)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>10</td>
+<td>\(n \leq 40000\)<br/>\(m \leq 80000\)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>20</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+<br/>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3 3 2<br/>
+                    0 2 1 3<br/>
+                    1 1 2 3</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>2<br/>1<br/>1</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>
+<p>
+If Martian 2 lives to moment \(T + 1\), then he must have been alive at moment 1 and by the second prediction Martian 3 must be deceased by then. Hence, Martians 2 and 3 cannot both remain alive til moment \(T + 1\), and thus \(Live(2, 3) = 0\).
+<br/><br/>
+There are no predictions precluding any other pairs of Martians from both living to moment \(T + 1\), so \(Live(1, 2) = Live(1, 3) = 1\).
+</p>

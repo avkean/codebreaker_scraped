@@ -1,0 +1,47 @@
+<p>There are <var>N</var> boxes arranged in a row.
+Initially, the <var>i</var>-th box from the left contains <var>a<sub>i</sub></var> candies.</p>
+<p>Snuke can perform the following operation any number of times:</p>
+<ul>
+<li>Choose a box containing at least one candy, and eat one of the candies in the chosen box.</li>
+</ul>
+<p>His objective is as follows:</p>
+<ul>
+<li>Any two neighboring boxes contain at most <var>x</var> candies in total.</li>
+</ul>
+<p>Find the minimum number of operations required to achieve the objective.</p>
+<ul>
+<li><var>2 ≤ N ≤ 10<sup>5</sup></var></li>
+<li><var>0 ≤ a<sub>i</sub> ≤ 10<sup>9</sup></var></li>
+<li><var>0 ≤ x ≤ 10<sup>9</sup></var></li>
+</ul>
+<p>The input is given from Standard Input in the following format:</p>
+<pre><var>N</var> <var>x</var>
+<var>a<sub>1</sub></var> <var>a<sub>2</sub></var> <var>...</var> <var>a<sub>N</sub></var>
+</pre>
+<p>Print the minimum number of operations required to achieve the objective.</p>
+<pre>3 3
+2 2 2
+</pre>
+<pre>1
+</pre>
+<p>Eat one candy in the second box.
+Then, the number of candies in each box becomes <var>(2, 1, 2)</var>.</p>
+<pre>6 1
+1 6 1 2 0 4
+</pre>
+<pre>11
+</pre>
+<p>For example, eat six candies in the second box, two in the fourth box, and three in the sixth box.
+Then, the number of candies in each box becomes <var>(1, 0, 1, 0, 0, 1)</var>.</p>
+<pre>5 9
+3 1 4 1 5
+</pre>
+<pre>0
+</pre>
+<p>The objective is already achieved without performing operations.</p>
+<pre>2 0
+5 5
+</pre>
+<pre>10
+</pre>
+<p>All the candies need to be eaten.</p>

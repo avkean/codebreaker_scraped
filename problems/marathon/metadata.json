@@ -1,0 +1,91 @@
+{
+  "slug": "marathon",
+  "title": "marathon",
+  "source_text": "RI Problem Setter Contest 2019  ( Ziwyy )",
+  "source_contest_link": null,
+  "authors": [
+    "Ziwyy"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 4.0,
+  "memory_limit_mb": 2048,
+  "subtask_scores": [
+    9,
+    15,
+    20,
+    20,
+    36,
+    0
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1Rd5ADvzy94oRSCnU0AkXlzX6ZRcGEkft/view?usp=sharing"
+  ],
+  "no_acs": 5,
+  "tags": [
+    "Dynamic Programming",
+    "Graph Theory"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-8,72",
+    "9-17",
+    "18-32",
+    "33-40,72",
+    "1-72",
+    "72"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 72 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:55:41Z",
+  "troll_flags": []
+}

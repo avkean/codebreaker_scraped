@@ -1,0 +1,89 @@
+{
+  "slug": "supperbox",
+  "title": "Estelle’s Supper Box",
+  "source_text": "RI-HCI NOI Selection Test 2018",
+  "source_contest_link": "noisel2018",
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 2.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    14,
+    12,
+    29,
+    14,
+    31,
+    0
+  ],
+  "editorials": [
+    "https://drive.google.com/file/d/1C68vsNqOjf60JTaXdV_yTYqfYuW-TyvA/view?usp=drivesdk"
+  ],
+  "no_acs": 86,
+  "tags": [
+    "Divide and Conquer",
+    "Dynamic Programming"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-20,101",
+    "1-40,101",
+    "41-60,101",
+    "1-20,61-80,101",
+    "1-101",
+    "101"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 101 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:15:07Z",
+  "troll_flags": []
+}

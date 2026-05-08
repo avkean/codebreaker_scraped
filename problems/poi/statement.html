@@ -1,0 +1,63 @@
+<p>The local Plovdiv Olympiad in Informatics (POI) was held according to the following unusual
+rules. There were <i>N</i> contestants and <i>T</i> tasks. Each task was graded with only one test case,
+therefore for every task and every contestant there were only two possibilities: either the
+contestant solved the task, or the contestant did not solve the task. There was no partial scoring
+on any task.</p>
+<p>The number of points assigned to each task was determined after the contest and was equal to
+the number of contestants that did not solve the task. The score of each contestant was equal to
+the sum of points assigned to the tasks solved by that contestant.</p>
+<p>Philip participated in the contest, but he is confused by the complicated scoring rules, and now
+he is staring at the results, unable to determine his place in the final standings. Help Philip by
+writing a program that calculates his score and his ranking.</p>
+<p>Before the contest, the contestants were assigned unique IDs from 1 to <i>N</i> inclusive. Philip's ID
+was <i>P</i>. The final standings of the competition list the contestants in descending order of their
+scores. In case of a tie, among the tied contestants, those who have solved more tasks will be
+listed ahead of those who have solved fewer tasks. In case of a tie by this criterion as well, the
+contestants with equal results will be listed in ascending order of their IDs.</p>
+<h2>Task</h2>
+Write a program that, given which problems were solved by which contestant, determines
+Philip's score and his rank in the final standings.
+<h2>Constraints</h2>
+<table>
+<tr><td width="150">1 ≤ <i>N</i> ≤ 2,000</td><td>The number of contestants</td></tr>
+<tr><td width="150">1 ≤ <i>T</i> ≤ 2,000</td><td>The number of tasks</td></tr>
+<tr><td width="150">1 ≤ <i>P</i> ≤ <i>N</i></td><td>Philip's ID</td></tr>
+</table>
+<h2>Input</h2>
+Your program must read from standard input the following data:
+<ul>
+<li>The first line contains the integers <i>N</i>, <i>T</i> and <i>P</i>, separated by individual spaces.
+</li><li>The next <i>N</i> lines describe which tasks were solved by which contestant. The <i>k</i><sup>th</sup> of these lines
+describes which tasks were solved by the contestant with ID <i>k</i>. Each such line contains <i>T</i>
+integers, separated by spaces. The first of these numbers denotes whether or not contestant
+<i>k</i> solved the first task. The second number denotes the same for the second task and so on.
+These <i>T</i> numbers are all either 0 or 1, where 1 means that contestant <i>k</i> solved the
+corresponding task, and 0 means that he or she did not solve it.
+</li></ul>
+<h2>Output</h2>
+Your program must write to standard output a single line with two integers separated by a single
+space. First, the score that Philip got on the POI competition. Second, Philip's rank in the final
+standings. The rank is an integer between 1 and <i>N</i> inclusive, with 1 denoting the contestant
+listed at the top (i.e., a contestant who has the highest score) and <i>N</i> to the one listed at the
+bottom (i.e., a contestant with the lowest score).
+<h2>Grading</h2>
+For a number of tests, worth a total of 35 points, no other contestant will have the same score as
+Philip.
+<h2>Sample Input 1</h2>
+<pre>5 3 2
+0 0 1
+1 1 0
+1 0 0
+1 1 0
+1 1 0</pre>
+<h2>Sample Output 1</h2>
+<pre>3 2</pre>
+<h2>Explanation for Sample Output 1</h2>
+The first problem was unsolved by only one contestant, so it is worth 1 point. The second
+problem was unsolved by two contestants, so it is worth 2 points. The third problem was
+unsolved by four contestants, so it is worth 4 points. Thus the first contestant has a score of 4;
+the second contestant (Philip), the fourth and the fifth contestants all have a score of 3; and the
+third contestant has a score of 1. Contestants 2, 4 and 5 are all tied according to the first tiebreak
+rule (number of problems solved), and according to the second tie-break rule (smaller ID)
+Philip ranks before the others. Thus Philip's rank in the final standings is 2. He is only behind the
+contestant with ID 1.

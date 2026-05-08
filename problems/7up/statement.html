@@ -1,0 +1,34 @@
+<h2>Problem Description</h2>
+<p>
+	7-UP is a game that can be played by a group of <i>N</i> children, standing in a circle. Starting from 1, the children take turns shouting the natural numbers in increasing order, going around the circle. For example, in a group of 9 children, the second child will shout 2, 11, 20, 29, and so on. This will go on for exactly <i>K</i> rounds, before the children get tired and stop playing.
+</p>
+<p>
+	However, there is a small catch. If the number that a child is supposed to shout out is a multiple of 7 or contains the digit 7, the child would shout "UP!" in place of the number. So, for example, if a child was supposed to shout 17, he would shout "UP!", as 17 contains the digit 7.
+</p>
+<p>
+	You are the <i>X</i>th child in a circle with <i>N</i> children. Print out exactly <i>K</i> lines, detailing what you are supposed to shout during each round of the game.
+</p>
+<h2>Input</h2>
+<p>The input will contain one line with exactly three integers, <i>N</i>, <i>K</i> and <i>X</i>.</p>
+<h2>Output</h2>
+<p>The output should contain <i>K</i> lines, with each line containing either an integer or the string "UP!".</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 &amp;leq; N, K &amp;leq; 1000, 1 &amp;leq; X &amp;leq; N.</p>
+<p>Subtask 1 (13%): N = X = 7.</p>
+<p>Subtask 2 (10%): N = X = 1, 1 &amp;leq; K &amp;leq; 10.</p>
+<p>Subtask 3 (15%): N = X = 1, 1 &amp;leq; K &amp;leq; 100.</p>
+<p>Subtask 4 (22%): N = X = 1.</p>
+<p>Subtask 5 (40%): No additional constraints.</p>
+<h2>Sample Input</h2>
+<pre>9 10 2</pre>
+<h2>Sample Output</h2>
+<pre>2
+11
+20
+29
+38
+UP!
+UP!
+65
+UP!
+83</pre>

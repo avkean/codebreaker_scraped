@@ -1,0 +1,29 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat has <i>N</i> cards, with unique labels 1 through <i>N</i>. He arranges them in some order in a row, where the <i>i</i>th card from the left is <i>A<sub>i</sub></i>.</p>
+<p>Peanut comes in, and picks a random non-empty consecutive segment of cards. For each segment Peanut could pick, there exists a card with the minimum value. Find the sum of the minimum values among all possible segments Peanut could choose. Refer to the sample for more details.</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The next line of input will contain <i>N</i> integers, with the <i>i</i>th integer containing <i>A<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain one integer, the sum of the minimum values among all possible segments.</p>
+<h2>Limits</h2>
+<p>Subtask 1 (16%): 1 ≤ N ≤ 300.</p>
+<p>Subtask 2 (30%): 1 ≤ N ≤ 2 000.</p>
+<p>Subtask 3 (20%): 1 ≤ N ≤ 500 000, A will be in ascending order.</p>
+<p>Subtask 4 (34%): 1 ≤ N ≤ 500 000.</p>
+<p>Subtask 5 (0%): Sample Testcases</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>3
+2 1 3</pre>
+
+<pre>9</pre>
+
+<p>The possible selections are [2], [1], [3], [2, 1], [1, 3], [2, 1, 3] with minimums 2, 1, 3, 1, 1, 1 respectively.</p>
+<p>Therefore the answer is (2 + 1 + 3 + 1 + 1 + 1) = <b>9</b>.</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>8
+5 4 8 1 2 6 7 3</pre>
+
+<pre>85</pre>

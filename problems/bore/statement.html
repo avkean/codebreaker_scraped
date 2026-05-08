@@ -1,0 +1,58 @@
+<h2>Problem Description</h2>
+<p>Madam Alola has been writing award-winning novels for many years but recently the popularity of her novels have started to decline. When she read the comments by the critics, she was shocked to hear that they found her sentences <b>plain</b> and <b>boring</b>. In order to make her stories more interesting, she embarked on research to find the most interesting sentences and she found that the most interesting sentences were <b>palindromes</b>.</p>
+<p>Palindromes are sentences where if you reverse the order of the letters in the sentence, the new sentence is exactly the same as the old one. For simplicity we will ignore non-alphanumeric characters and case sensitivity. For example, the sentence "Madam, I'm Adam" is a valid palindrome.</p>
+<p>Her research also tells her that sentences with only alphanumeric characters are <b>boring</b> and she wants to make her sentences more interesting by having as many non-alphanumberic characters in the sentence as possible. For example, "Madam, I'm Adam", is much more interesting that "Madam Im Adam".</p>
+<p>Your job is to help her find the <b>most interesting</b> sentence with exactly <i>L</i> alphanumeric characters from a passage so she can mimic(no plagiarism :P) the sentence for her own novel. If no such sentence exists, print a blank line.</p>
+<h2>Input</h2>
+<p>The first line of input contains the passage</p>
+<p>The second line of input contains an integer <i>Q</i> representing the number of queries.</p>
+<p>The following <i>Q</i> lines contain one integer each representing the query <i>L</i></p>
+<h2>Output</h2>
+<p>Output all of the most interesting sentences in each passages in the same order as it appears in the passage. Separate the answers to each query by a blank line. The sentence should start and end with an alphanumeric character.</p>
+<p>The output is guaranteed to be sufficiently small</p>
+<h2>Limits</h2>
+<p>For all test cases, <i>L</i> will not exceed the number of alphanumeric characters in the passage
+</p><p>Subtask 1 (0%): Sample
+</p><p>Subtask 2 (4%): <i>Q</i>=1, 0 &lt; <i>L</i> ≤ 10, passage contains at most 100 characters and only alphanumeric characters
+</p><p>Subtask 3 (7%): <i>Q</i>=1, 0 &lt; <i>L</i> ≤ 1000, passage contains at most 1000 characters and only alphanumeric characters
+</p><p>Subtask 4 (13%): 0 &lt; <i>Q</i> ≤ 1000, 0 &lt; <i>L</i> ≤ 1000, passage contains at most 1000 and only alphanumeric characters 
+</p><p>Subtask 5 (9%): <i>Q</i>=1, 0 &lt; <i>L</i> ≤ 10, passage contains at most 1000 characters
+</p><p>Subtask 6 (17%): 0 &lt; <i>Q</i> ≤ 10, 0 &lt; <i>L</i> ≤ 50, passage contains at most 10000 characters and at most 1000 alphanumeric characters
+</p><p>Subtask 7 (21%): 0 &lt; <i>Q</i> ≤ 100, 0 &lt; <i>L</i> ≤ 75, passage contains at most 100000 characters and at most 10000 alphanumeric characters
+</p><p>Subtask 8 (29%): 0 &lt; <i>Q</i> ≤ 1000, 0 &lt; <i>L</i> ≤ 100, passage contains at most 1000000 characters and at most 100000 alphanumeric characters
+</p><h2>Sample Input 1</h2>
+<pre>
+ab
+3
+1
+2
+1
+</pre>
+<h2>Sample Output 1</h2>
+<pre>
+a
+b
+
+
+
+a
+b
+</pre>
+<h2>Sample Input 2</h2>
+<pre>
+Helloo Madam, I'm Adam. Good bye.
+3
+11
+2
+5
+</pre>
+<h2>Sample Output 2</h2>
+<pre>
+Madam, I'm Adam
+
+ll
+oo
+oo
+
+am, I'm A
+</pre>

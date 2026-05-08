@@ -1,0 +1,91 @@
+{
+  "slug": "pavement",
+  "title": "Painting Pavements",
+  "source_text": "HCI December Course Selection 2021 ( pavement )",
+  "source_contest_link": "hcidecsel2021",
+  "authors": [
+    "pavement"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    0,
+    6,
+    9,
+    13,
+    32,
+    40
+  ],
+  "editorials": [
+    "https://docs.google.com/presentation/d/1PkNSo7yTXKQvP8Qc8xS08kQcqE-c9SV_ly05JumzsGg/edit?usp=sharing"
+  ],
+  "no_acs": 33,
+  "tags": [
+    "Constructive Algorithms",
+    "Greedy"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "1-2,57",
+    "3-8,45,59",
+    "9-15,44,58",
+    "2,9-25,44,47,58",
+    "1-2,4-6,9-10,16-17,22-35,44-45,57",
+    "1-61"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 61 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:02:13Z",
+  "troll_flags": []
+}

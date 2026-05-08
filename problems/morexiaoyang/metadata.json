@@ -1,0 +1,92 @@
+{
+  "slug": "morexiaoyang",
+  "title": "I want more Xiaoyangs!",
+  "source_text": "Codeforces 2046C",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 3.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    5,
+    11,
+    22,
+    25,
+    21,
+    9,
+    7,
+    0
+  ],
+  "editorials": [],
+  "no_acs": 10,
+  "tags": [
+    "Binary Search",
+    "Data Structures",
+    "Line Sweep/Sliding Window"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "2-4,12-20,75-77",
+    "2-4,12-20,75-77,66-74",
+    "58-65",
+    "2-4,12-20,75-77,66-74,7,21-29",
+    "30-38",
+    "2-46,58-77",
+    "1-77",
+    "1"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "Ok, 77 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "Ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "Ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "Ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "Ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "Ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "Ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:57:55Z",
+  "troll_flags": []
+}

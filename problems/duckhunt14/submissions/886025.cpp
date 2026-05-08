@@ -1,0 +1,3 @@
+#include<bits/stdc++.h>
+using namespace std;using ll=long long;int main(){ios::sync_with_stdio(0);cin.tie(0);int n,m;cin>>n>>m;vector<ll>a(n),b(m);for(int i=0;i<n;i++)cin>>a[i];for(int i=0;i<m;i++)cin>>b[i];sort(b.begin(),b.end());
+ll c,d,e=0;cin>>c>>d;for(int i:a){if(i==0){if(c==0)e+=m;continue;}ll l=(c+i-1)/i,r=d/i;e+=distance(lower_bound(b.begin(),b.end(),l),upper_bound(b.begin(),b.end(),r));}cout<<e;}

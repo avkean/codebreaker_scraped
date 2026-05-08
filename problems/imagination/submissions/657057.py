@@ -1,0 +1,22 @@
+print("""0405
+ guanine
+ styles
+ simp
+ party_noi
+ rabbiteatrabbit
+ stagegames_part1
+ foodchain
+ airplane
+ conversations
+ exam
+ pavement
+ girlfriend
+ girlfriends
+ bucketstacking
+ attention
+ timeexam
+ consistency
+ taxes
+ departure
+ add1_easy
+ """)

@@ -1,0 +1,32 @@
+<h2>Problem Description</h2>
+<p>Bradley the Unicorn wants to get to sugar candy mountain. (to meet Charlie the Unicorn). However, the route to sugar candy mountain is unforunately littered with lots of lots of, you guess what? CANDY!</p>
+<p>The route to sugar candy mountain brings Bradley to a river with <i>N</i> pebbles arranged in a straight line. To cross the river, Bradley can jump from pebbles to pebbles. He can jump up to <i>K</i> pebbles ahead at one time.</p>
+<p>"Too much sugar will make me go to the imaginary axis! Or become a Snake!" -- says Bradley. Therefore, Bradley wants to travel on a route where by the maximum number of candies per pebble is reduced.</p>
+<p>It is assumed that he can jump from the his starting shore to the first <i>K</i> pebbles and he can jump from any of the last <i>K</i> pebbles to the other shore.</p>
+<h2>Input</h2>
+<p>The first line of input consists of 2 integers, <i>N</i> followed by <i>K</i>.</p>
+<p>The second line of input will consist of <i>N</i> integers. The <i>i<sup>th</sup></i> integer represents the number of sweets on the <i>i<sup>th</sup></i> pebble.</p>
+<h2>Output</h2>
+<p>Output a single integer. The integer should represent the maximum number of candies per pebble that Bradley will encounter if he takes the route where the maximum number of candies per pebble is reduced.</p>
+<p>(i.e. Find the route where the maximum number of candies encountered in a pebble on the route is reduced, and output that number)</p>
+<h2>Limits</h2>
+<p>The number of candies on each pebble will be a non-negative integer that fits into a 32-bit signed integer.</p>
+<p>Subtask 1 (25%): 0 &lt; <i>N</i> ≤ 100</p>
+<p>Subtask 2 (25%): 0 &lt; <i>N</i> ≤ 1000</p>
+<p>Subtask 3 (50%): 0 &lt; <i>N</i> ≤ 100000</p>
+<h2>Sample Input 1</h2>
+<pre>
+10 4
+1 2 3 4 5 6 7 8 9 10
+</pre>
+<h2>Sample Output 1</h2>
+<pre>7</pre>
+<p>The route is start -&gt; 1 -&gt; 5 -&gt; 7 -&gt; end </p>
+<h2>Sample Input 2</h2>
+<pre>
+10 3
+0 1 3 2 4 8 2 7 3 5
+</pre>
+<h2>Sample Output 2</h2>
+<pre>3</pre>
+<p>The route is start -&gt; 0 -&gt; 2 -&gt; 2 -&gt; 3 -&gt; end</p>

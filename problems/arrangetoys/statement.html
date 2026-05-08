@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<title>Aligning toys</title>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="en" http-equiv="Content-Language"/>
+<p>
+			Time Limit: 2 sec / Memory Limit: 256 MB
+			
+		</p>
+<span class="lang-en">
+<h3>Problem Statement</h3>
+<p> Xing Yang has <var>N</var> toys, each of which with a type T<sub>i</sub> </p>
+<p> He also has <var>N</var> displays, each of which can only hold a toy type D<sub>i</sub> </p>
+<p> In 1 operation, he can replace the type of toy <var>i</var> T<sub>i</sub> with the value <var>K</var>, where <var>K</var> is the XOR of the types of all toys. 
+
+</p><p>Determine if XY can make the types of all toys such that T<sub>i</sub> = D<sub>i</sub> for all toys, and find how many operations he will require. </p>
+<h3>Constraints</h3><ul>
+<li><var>2 ≤ N ≤ 10<sup>5</sup></var></li>
+<li><var>T<sub>i</sub></var> and <var>D<sub>i</sub></var> are integers.</li>
+<li><var>0 ≤ T<sub>i</sub>, D<sub>i</sub> &lt; 2<sup>30</sup></var></li>
+</ul>
+<h3>Input</h3><p>Input is given from Standard Input in the following format:</p>
+<pre><var>N</var>
+<var>T<sub>1</sub></var> <var>T<sub>2</sub></var> <var>...</var> <var>T<sub>N</sub></var>
+<var>D<sub>1</sub></var> <var>D<sub>2</sub></var> <var>...</var> <var>D<sub>N</sub></var>
+</pre>
+<h3>Output</h3><p>If the objective is achievable, print the minimum necessary number of operations.
+Otherwise, print <code>-1</code> instead.</p>
+<h3>Sample Input 1</h3><pre>3
+0 1 2
+3 1 0
+</pre>
+<h3>Sample Output 1</h3><pre>2
+</pre>
+<p>At first, the XOR of all the elements of <var>a</var> is <var>3</var>.
+If we replace <var>T<sub>1</sub></var> with <var>3</var>, <var>T</var> becomes <var>(3, 1, 2)</var>.</p>
+<p>Now, the XOR of all the elements of <var>a</var> is <var>0</var>.
+If we replace <var>T<sub>3</sub></var> with <var>0</var>, <var>T</var> becomes <var>(3, 1, 0)</var>, which matches <var>b</var>.</p>
+<h3>Sample Input 2</h3><pre>3
+0 1 2
+0 1 2
+</pre>
+<h3>Sample Output 2</h3><pre>0
+</pre>
+<h3>Sample Input 3</h3><pre>2
+1 1
+0 0
+</pre>
+<h3>Sample Output 3</h3><pre>-1
+</pre>
+<h3>Sample Input 4</h3><pre>4
+0 1 2 3
+1 0 3 2
+</pre>
+<h3>Sample Output 4</h3><pre>5
+</pre>
+</span>
+<script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

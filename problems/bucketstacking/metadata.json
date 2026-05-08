@@ -1,0 +1,89 @@
+{
+  "slug": "bucketstacking",
+  "title": "Bucket Stacking",
+  "source_text": "RI-HCI-NUSH NOI Selection Test 2021 ( oolimry )",
+  "source_contest_link": "combsel2021",
+  "authors": [
+    "oolimry"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 1.0,
+  "memory_limit_mb": 256,
+  "subtask_scores": [
+    0,
+    17,
+    27,
+    14,
+    19,
+    23
+  ],
+  "editorials": [],
+  "no_acs": 38,
+  "tags": [
+    "Adhoc",
+    "Greedy"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "11,22",
+    "22,33,44,55,66,71,73,77,78,79,80,81,82",
+    "1,2,3,4,5,6,7,8,9,22,33,44,55,66,67,68,69,70,71,73,74,75,77,78,79,80,81,82",
+    "10,11,12,13,14,15,16,17,18,19,20,21,22,23,33,44,55,66,67,69,71,73,74,76,77,78,79,80,81,82",
+    "10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,44,55,66,67,69,71,72,73,74,76,77,78,79,80,81,82",
+    "1-82"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 82 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T00:11:57Z",
+  "troll_flags": []
+}

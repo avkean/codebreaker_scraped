@@ -1,0 +1,27 @@
+<h2>Problem Description</h2>
+<p>Ranald the cat is reading his Geography notes and he got bored. He takes his highlighter and decides to highlight letters, in alphabetical order, A to Z.</p>
+<p>One example is: <u>Ab</u>solute <u>c</u>at <u>d</u>o<u>e</u>s <u>f</u>ishin<u>g</u>, <u>hi</u>ll <u>j</u>ac<u>k</u> <u>l</u>a<u>m</u>e <u>nop</u>e <u>q</u>uick <u>r</u>e<u>st</u> yo<u>u</u> <u>v</u>ista <u>w</u>hile fa<u>x</u> <u>y</u>ou <u>z</u>ebra.</p>
+<h2>Task Description</h2>
+<p>Given the paragraph (with spaces and punctuations) on a single line, output the total number of different ways Ranald can highlight the letters from A to Z.</p>
+<h2>Input</h2>
+<p>The answer will be able to fit into a 64-bit unsigned integer.</p>
+<p>For 50% of the testcases, the length of the string will be not more than 1000.</p>
+<p>For 75% of the testcases, the length of the string will be not more than 40000.</p>
+<p>For 100% of the testcases, the length of the string will not be more than 1000000.</p>
+<h2>Output</h2>
+<p>Output a single integer, which denotes the number of different ways Ranald can highlight the letters from A to Z.</p>
+<h2>Sample Input 1</h2>
+<pre>abcdefgHiJklmnoPqRstUvwxYz
+</pre>
+<h2>Sample Output 1<br/></h2>
+<pre>1</pre>
+<h2>Sample Input 2</h2>
+<pre>ababcdefghijklmnopqrstuvwxyz
+</pre>
+<h2>Sample Output 2</h2>
+<pre>3</pre>
+<h2>Explanation for Sample Output 2</h2>
+<u>ab</u>ab<u>cdefghijklmnopqrstuvwxyz</u>
+<br/><u>a</u>ba<u>bcdefghijklmnopqrstuvwxyz</u>
+<br/>ab<u>abcdefghijklmnopqrstuvwxyz</u>
+<br/>

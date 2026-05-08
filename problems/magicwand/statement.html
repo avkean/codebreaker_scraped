@@ -1,0 +1,80 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat has found a greyscale picture <i>H</i> by <i>W</i> pixels wide. Each pixel is a value between 0 and 1023 (inclusive).</p>
+<p>Rar the Cat wants to edit the photo but is too lazy. He wants you to code the 'Magic Wand' feature.</p>
+<p>The 'Magic Wand' will start at pixel (X, Y) with a threshold <i>T</i>, that is the <i>X<sup>th</sup></i> pixel from the top and <i>Y<sup>th</sup></i> pixel from the left. It will then propagate in 4 directions (up/down/left/right), selecting pixels whose value is not more than <i>T</i> different from the starting pixel (X, Y). A pixel will only be selected if it is adjacent to another selected pixel, in addition to the constraint of values.</p>
+<p>At the end of the day, Rar the Cat wants to know which pixels are selected by printing a <i>H</i> by <i>W</i> grid of 0 and 1s. '0' will denote an unselected pixel while '1' will denote a selected pixel.</p>
+<h2>Limits</h2>
+<p>For all testcases, 0 &lt; X ≤ H, 0 &lt; Y ≤ W, 0 ≤ T ≤ 1023.</p>
+<p>Subtask 1 (32%): H = 1, 1 ≤ W ≤ 500.</p>
+<p>Subtask 2 (33%): 1 ≤ H, W ≤ 500, each pixel will be either 0 or 1.</p>
+<p>Subtask 3 (35%): 1 ≤ H, W ≤ 500.</p>
+<p>Subtask 4 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain five integers, <i>H</i>, <i>W</i>, <i>X</i>, <i>Y</i> followed by <i>T</i>. <i>X</i> and <i>Y</i> are 1-indexed.</p>
+<p>There will be <i>H</i> lines containing <i>W</i> integers each. Each integer will be between 0 and <i>1023</i>, representing the value of the pixel.</p>
+<h2>Output</h2>
+<p>The output should contain <i>H</i> lines with <i>W</i> characters each. Each character should either be a '0' or '1', indicating whether the pixel is selected or not.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>3 3 2 2 1
+1 3 4
+2 0 1
+3 1 2
+</pre>
+
+<pre>
+000
+011
+010
+</pre>
+
+<p>The 'Magic Wand' operation starts at cell(2, 2), which corresponds to the centre pixel with value 0.</p>
+<p>The 2 adjacent '1's are then selected as they are adjacent to the starting cell and their difference to the starting cell is not more than 1.</p>
+<h2>Sample Testcase 2</h2>
+
+<pre>7 9 3 7 2
+3 4 4 6 3 9 4 8 2
+2 3 4 9 5 2 1 2 0
+0 3 4 6 9 2 3 8 1
+2 3 5 7 8 3 2 8 1
+0 9 3 8 5 6 8 2 0
+0 5 6 4 6 5 4 2 3
+1 2 3 4 5 6 7 8 9
+</pre>
+
+<pre>
+000010100
+000011110
+000001100
+000001100
+000000000
+000000000
+000000000
+</pre>
+
+<p>The 'Magic Wand' operation starts at cell(3, 7), which corresponds to the pixel with value 3.</p>
+<p>Hence, pixels between 1 and 5 that are adjacent to another selected cell, will be selected.</p>
+<h2>Sample Testcase 3</h2>
+
+<pre>7 9 3 7 3
+3 4 4 6 3 9 4 8 2
+2 3 4 9 5 2 1 2 0
+0 3 4 6 9 2 3 8 1
+2 3 5 7 8 3 2 8 1
+0 9 3 8 5 6 8 2 0
+0 5 6 4 6 5 4 2 3
+1 2 3 4 5 6 7 8 9
+</pre>
+
+<pre>
+111110101
+111011111
+111101101
+111001101
+101011011
+111111111
+111111000
+</pre>
+
+<p>The grid is the same as Sample Testcase 2.</p>
+<p>The 'Magic Wand' operation starts at cell(3, 7), which corresponds to the pixel with value 3.</p>

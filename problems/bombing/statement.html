@@ -1,0 +1,43 @@
+<h2>Problem Description</h2>
+<p>The city of Catville has come under attack! The structure of Catville can be described as a series of <i>N</i> intersections, with <i>E</i> roads, and each road <i>i</i> connecting two intersections <i>S<sub>i</sub></i> and <i>T<sub>i</sub></i>.</p>
+<p>A total of <i>B</i> bombs have been dropped on Catville, and the <i>i</i>th bomb has been dropped at intersection <i>X<sub>i</sub></i> with a power of <i>Y<sub>i</sub></i>. The power of a bomb decides the extent of damage it can cause. A power 1 bomb will only damage the intersection it lands on, a power 2 bomb will damage the intersection it lands on as well as its neighbours, and so on. In general, a power <i>x</i> bomb will damage all intersections that are reachable from <i>X<sub>i</sub></i> with less than <i>x</i> roads.</p>
+<p>After the attack, the mayor of Catville wants to know, how many intersections of Catville have been damaged.</p>
+<h2>Input</h2>
+<p>The first line of input will contain three integers, <i>N</i>, <i>E</i> and <i>B</i>.</p>
+<p>The next <i>E</i> lines of input will contain two integers each, <i>S<sub>i</sub></i> and <i>T<sub>i</sub></i>.</p>
+<p>The next <i>B</i> lines of input will contain two integers each, <i>X<sub>i</sub></i> and <i>Y<sub>i</sub></i>.</p>
+<h2>Output</h2>
+<p>The output should contain one line with one integer, the number of damaged intersections.</p>
+<h2>Limits</h2>
+<p>For all subtasks: 1 ≤ B ≤ N ≤ 500 000, 1 ≤ E ≤ 1 000 000, 1 ≤ S<sub>i</sub>, T<sub>i</sub>, X<sub>i</sub> ≤ N, 1 ≤ Y<sub>i</sub> &lt; N. No two bombs will fall on the same spot.</p>
+<p>Subtask 1 (3%): Y<sub>i</sub> = 1.</p>
+<p>Subtask 2 (9%): 1 ≤ N ≤ 1 000, E = N - 1, S<sub>i</sub> = i, T<sub>i</sub> = i + 1.</p>
+<p>Subtask 3 (15%): 1 ≤ N ≤ 1 000, 1 ≤ E ≤ 2 000.</p>
+<p>Subtask 4 (18%): B = 1.</p>
+<p>Subtask 5 (11%): E = N - 1, S<sub>i</sub> = i, T<sub>i</sub> = i + 1.</p>
+<p>Subtask 6 (10%): E = N, S<sub>i</sub> = i, T<sub>i</sub> = i % N + 1.</p>
+<p>Subtask 7 (13%): 1 ≤ N ≤ 100 000, 1 ≤ E ≤ 200 000.</p>
+<p>Subtask 8 (21%): No additional constraints.</p>
+<p>Subtask 9 (0%): Sample Testcases.</p>
+<h2>Sample Input 1</h2>
+<pre>6 6 2
+1 2
+2 3
+2 4
+3 5
+4 6
+5 6
+3 2
+5 2</pre>
+<h2>Sample Output 1</h2>
+<pre>4</pre>
+<h2>Sample Input 2</h2>
+<pre>5 4 2
+1 2
+2 3
+3 4
+4 5
+3 1
+4 3</pre>
+<h2>Sample Output 2</h2>
+<pre>4</pre>

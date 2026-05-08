@@ -1,0 +1,82 @@
+{
+  "slug": "weightedguess",
+  "title": "Weighted Guess",
+  "source_text": "Educational Round 10 (Goodbye cstuart and kai824) ( cstuart )",
+  "source_contest_link": "edu10",
+  "authors": [
+    "cstuart"
+  ],
+  "problem_type": "Communication",
+  "time_limit_seconds": 0.5,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    1,
+    99
+  ],
+  "editorials": [
+    "https://drive.google.com/drive/folders/1K3QMGXfB_XaOK6SS4FXIB7nAQilTjowx?usp=sharing"
+  ],
+  "no_acs": 18,
+  "tags": [
+    "Dynamic Programming"
+  ],
+  "full_feedback": true,
+  "custom_checker": true,
+  "editorial_visible": true,
+  "attachments": true,
+  "ee": false,
+  "subtask_dependency": [
+    "1-5",
+    "1-15"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 15 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, attachments found!"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, checker found!"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, both header and grader file found!"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": "attachment.zip",
+  "attachment_status": "ok",
+  "scraped_at": "2026-05-08T01:20:03Z",
+  "troll_flags": []
+}

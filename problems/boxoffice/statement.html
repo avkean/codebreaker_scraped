@@ -1,0 +1,56 @@
+<h2>Problem Description</h2>
+<p>Rar the Cat is bored and is loitering at the box office of a certain cinema. There are a 3 queues in the box office and movie go-ers queue at either one of these 3 queues in order to obtain a movie ticket. Initially, all the 3 queues are empty.</p>
+<p>Thanks to long hours of loitering, Rar the Cat has made the following observation regarding the 3 queues:</p>
+<ol>
+<li>Queue 1 is manned by a (relatively) short customer service staff. Thus, he serves customers from a shorter height to a taller height. He will always serve the shortest customer in his queue at any point in time. Queue 1 takes <i>A</i> time units to serve a single customer.</li>
+<li>Queue 2 is manned by a customer service staff that is average in height. Hence, he does not seem to be biased and will always serve the customer that started queueing first. In other words, this resembles a normal queue. Queue 2 takes <i>B</i> time units to serve a single customer.</li>
+<li>Queue 3 is manned by a (relatively) tall customer service staff. In contrast to Queue 1, he serves customers from a taller height to a shorter height. He will always serve the tallest customer in his queue at any point in time. Queue 3 takes <i>C</i> time units to serve a single customer.</li>
+</ol>
+<p>During his time there, he has observed <i>N</i> customers buying tickets from the box office. Below is a summary of his observation: </p>
+<ul>
+<li>When entering the box office, the customer will go to the queue with the shortest length at that point in time.</li>
+<li>In the event that more than one queue has the shortest length, the customer will join the queue with a lower queue number. (Eg: Prefers Queue 1 over Queue 2 and Queue 2 over Queue 3)</li>
+</ul>
+<p>At the start of each time unit, if the queue is ready to serve another customer and there is more than one person in the queue, the queue will serve those already in the queue first. For example, if there is a person with height 2 at Queue 1 and another person with height 1 that <i>just</i> joins the queue, the person with height 2 will be served instead. However, if the queue is originally empty, the new incoming person will be served immediately instead.</p>
+<p>Rar the Cat has recorded the height of each customer, as well as when they entered the box office. The height of the <i>i<sup>th</sup></i> customer is <i>H<sub>i</sub></i> and he/she entered the box office at time <i>T<sub>i</sub></i>, where <i>T<sub>i</sub></i> is the number of time unit elasped since Rar the Cat started his observation.</p>
+<p>However, Rar the Cat did not stay long enough for all the customers he has recorded to finish with the ticket purchase. Being a curious cat, he still wants to know what time will each customer obtain their tickets (get served by the queue they are queuing at). Assume that there will be no additional customers that enter after the <i>N</i> customers.</p>
+<h2>Limits</h2>
+<p>For all testcases: 0 &lt; A, B, C, T<sub>i</sub>, H<sub>i</sub> ≤ 10<sup>9</sup>. In addition, there will be no 2 customers with the same value of T<sub>i</sub> or H<sub>i</sub></p>
+<p>Subtask 1 (13%): 1 ≤ N ≤ 3.</p>
+<p>Subtask 2 (38%): 1 ≤ N ≤ 2000.</p>
+<p>Subtask 3 (20%): 1 ≤ N ≤ 200000. All queues will serve at the same speed, A = B = C.</p>
+<p>Subtask 4 (29%): 1 ≤ N ≤ 200000.</p>
+<p>Subtask 5 (0%): Sample Testcases.</p>
+<h2>Input</h2>
+<p>The first line of input will contain one integer, <i>N</i>.</p>
+<p>The second line of input will contain three integers, <i>A</i>, <i>B</i> and <i>C</i>. These 3 integers indicate how long each queue takes to serve one customer, respectively.</p>
+<p>The following <i>N</i> lines of input will contain 2 integers each, with the <i>i<sup>th</sup></i> line being <i>T<sub>i</sub></i> then <i>H<sub>i</sub></i>, describing the <i>i<sup>th</sup> customer.</i></p>
+<h2>Output</h2>
+<p>The output should contain <i>N</i> integers, one per line.</p>
+<p>The <i>i<sup>th</sup></i> integer should indicate the time customer <i>i</i> has obtained their tickets at the box office. The integer should be the total number of time units elasped after Rar the Cat has started his observation. This will include the amount of time the customer has waited in the queue, as well as the amount of time the queue takes to serve him.</p>
+<p>You are reminded to use 64-bit integers.</p>
+<h2>Sample Testcase 1</h2>
+
+<pre>6
+5 3 4
+1 5
+2 4
+3 3
+4 2
+5 1
+6 7
+</pre>
+
+<pre>6
+5
+7
+11
+8
+16</pre>
+
+<p>Customer 1 enters the box office at time unit 1 and goes to queue 1, he is instantly served as there is nobody else in the queue. Queue 1 takes 5 time units to serve customer 1, so he receives his ticket at time 6.</p>
+<p>Customer 2 enters the box office at time unit 2 and goes to queue 2, he is instantly served as there is nobody else in the queue. Queue 2 takes 3 time units to serve customer 2, so he receives his ticket at time 5.</p>
+<p>Customer 3 enters the box office at time unit 3 and goes to queue 3, he is instantly served as there is nobody else in the queue. Queue 3 takes 4 time units to serve customer 3, so he receives his ticket at time 7.</p>
+<p>Customer 4 enters the box office at time unit 4 and goes to queue 1 as all the queues have a length of 1. After waiting till time 6, he will be served and receives his ticket at time 11.</p>
+<p>Customer 5 enters the box office at time unit 5 and goes to queue 2 as it is empty. He is instantly served and will be done at time 8.</p>
+<p>Customer 6 enters the box office at time unit 6 and goes to queue 1 as all the queues have a length of 1. After waiting till time 11, he will be served and receives his ticket at time 16.</p>

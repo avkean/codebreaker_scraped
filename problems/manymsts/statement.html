@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+           There is a weighted undirected graph of \(n\) nodes which are labeled from 0 to \(n-1\). The graph initially has \(y\) edges where the \(i^{th}\) edge has a weight \(c_i\) and connects nodes \(a_i\) and \(b_i\).
+           <br/><br/>
+           \(x\) operations are then performed. In the \(i^{th}\) operation, for all pairs of nodes where their label differs by \(d_i\) a edge of weight \(w_i\) is created connecting the two nodes.
+            <br/><br/>
+            After these opertains, let the final state of the graph be \(G\). Let the connected components in \(G\) be \(G_0, G_1, ..., G_{k-1}\) and let \(f(G_i)\) be the sum of weights of the minimum spanning tree of \(G_i\).
+            <br/><br/>
+            Find \(\sum_{i=0}^{k-1} f(G_i) \) modulo 998244353.
+        </p>
+
+        \(1 \leq n \leq 10^{18}\)
+        <br/>
+        \(1 \leq x, y \leq 5*10^4\)
+        <br/>
+        \(1 \leq d_i &lt; n\)
+        <br/>
+        \(0 \leq a_i, b_i &lt; n\)
+        <br/>
+        \(1 \leq c_i, w_i \leq 998244353\)
+        <br/>
+<br/>
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtasks #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraits
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>4</td>
+<td>\(n \leq 2*10^5, x \leq 10\)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>8</td>
+<td>\(n \leq 2*10^5\)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6</td>
+<td>\(x = 2, y = 0\)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>18</td>
+<td>\(x = 2, y \leq 5*10^4\)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>12</td>
+<td>\(x \leq 1000, y = 0\)<br/>All \(c_i, w_i = 1\)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>12</td>
+<td>\(x \leq 1000, y \leq 200\)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>12</td>
+<td>\(y = 0\)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>10</td>
+<td>All \(c_i, w_i = 1\)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>18</td>
+<td>-</td>
+</tr>
+</table>
+
+<p>
+            The first line contains three non-negative integers \(n, x, y\).
+<br/><br/>
+The next \(x\) lines contains 2 integers, where the \(i^{th}\) of these lines represents \(d_{i}\) and \(w_i\)
+<br/><br/>
+The next \(y\) lines contains 3 integers, where the \(i^{th}\) of these lines represents \(a_{i}\), \(b_i\) and \(c_i\)
+        </p>
+
+<p>
+            Output one non-negative integer, the answer modulo 998244353.</p>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>13 2 3<br/>
+                        4 16<br/>
+                        5 17<br/>
+                        10 2 3<br/>
+                        0 7 19<br/>
+                        5 6 12
+                        </code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>177</code>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 2</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 2</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>80 5 10<br/>
+                        35 5<br/>
+                        68 7<br/>
+                        4 11<br/>
+                        67 15<br/>
+                        21 18<br/>
+                        1 20 13<br/>
+                        33 48 5<br/>
+                        37 68 16<br/>
+                        64 72 4<br/>
+                        22 11 13<br/>
+                        73 17 1<br/>
+                        24 71 9<br/>
+                        71 30 9<br/>
+                        16 18 2<br/>
+                        13 2 4
+                        </code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>512</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

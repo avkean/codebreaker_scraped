@@ -1,0 +1,38 @@
+<p>You are given a string <var>s</var>.
+Among the <strong>different</strong> substrings of <var>s</var>, print the <var>K</var>-th lexicographically smallest one.</p>
+<p>A substring of <var>s</var> is a string obtained by taking out a non-empty contiguous part in <var>s</var>.
+For example, if <var>s</var> <var>=</var> <code>ababc</code>, <code>a</code>, <code>bab</code> and <code>ababc</code> are substrings of <var>s</var>, while <code>ac</code>, <code>z</code> and an empty string are not.
+Also, we say that substrings are different when they are different as strings.</p>
+<p>Let <var>X = x<sub>1</sub>x<sub>2</sub>...x<sub>n</sub></var> and <var>Y = y<sub>1</sub>y<sub>2</sub>...y<sub>m</sub></var> be two distinct strings. <var>X</var> is lexicographically larger than <var>Y</var> if and only if <var>Y</var> is a prefix of <var>X</var> or <var>x<sub>j</sub> &gt; y<sub>j</sub></var> where <var>j</var> is the smallest integer such that <var>x<sub>j</sub> ≠ y<sub>j</sub></var>.</p>
+<ul>
+<li><var>1</var> <var>≤</var> <var>|s|</var> <var>≤</var> <var>5000</var></li>
+<li><var>s</var> consists of lowercase English letters.</li>
+<li><var>1</var> <var>≤</var> <var>K</var> <var>≤</var> <var>5</var></li>
+<li><var>s</var> has at least <var>K</var> different substrings.</li>
+</ul>
+<ul>
+<li><var>67</var> points will be awarded as a partial score for passing the test set satisfying <var>|s|</var> <var>≤</var> <var>50</var>.</li>
+</ul>
+<p>Input is given from Standard Input in the following format:</p>
+<pre><var>s</var>
+<var>K</var>
+</pre>
+<p>Print the <var>K</var>-th lexicographically smallest substring of <var>K</var>.</p>
+<pre>aba
+4
+</pre>
+<pre>b
+</pre>
+<p><var>s</var> has five substrings: <code>a</code>, <code>b</code>, <code>ab</code>, <code>ba</code> and <code>aba</code>.
+Among them, we should print the fourth smallest one, <code>b</code>.
+Note that we do not count <code>a</code> twice.</p>
+<pre>atcoderandatcodeer
+5
+</pre>
+<pre>andat
+</pre>
+<pre>z
+1
+</pre>
+<pre>z
+</pre>

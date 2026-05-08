@@ -1,0 +1,90 @@
+{
+  "slug": "virus",
+  "title": "virus",
+  "source_text": "JOISC 2017, Day 1",
+  "source_contest_link": null,
+  "authors": [],
+  "problem_type": "Communication",
+  "time_limit_seconds": 3.0,
+  "memory_limit_mb": 1024,
+  "subtask_scores": [
+    0,
+    2,
+    3,
+    15,
+    40,
+    20,
+    20
+  ],
+  "editorials": [],
+  "no_acs": 2,
+  "tags": [
+    "Adhoc",
+    "Graph Theory",
+    "Line Sweep/Sliding Window"
+  ],
+  "full_feedback": true,
+  "custom_checker": false,
+  "editorial_visible": false,
+  "attachments": false,
+  "ee": false,
+  "subtask_dependency": [
+    "67,58",
+    "3,20,23,25,35,47,48,50,56,57,58,60,66,67,72,74,76,78",
+    "3,16,20,23,25,31,35,39,41,47,48,50,52,53,54,56,57,58,60,64,65,66,67,72,74,76,77,78,82,85,88,92,99,100",
+    "3,9,10,16,18,20,21,23,24,25,31,33,35,39,41,42,47,48,50,52,53,54,56,57,58,60,62,64,65,66,67,72,74,76,77,78,82,85,87,88,91,92,95,97,99,100",
+    "3,8,13,17,19,20,23,25,26,28,34,35,43,47,48,49,50,55,56,57,58,60,66,67,68,69,72,73,74,75,76,78,79,80,81,84,86,98",
+    "2,3,5,6,8,12,13,14,15,17,19,20,23,25,26,28,34,35,36,37,38,40,43,45,46,47,48,49,50,51,55,56,57,58,60,66,67,68,69,71,72,73,74,75,76,78,79,80,81,84,86,93,96,98",
+    "1-100"
+  ],
+  "validated": true,
+  "validation_categories": {
+    "testdata": {
+      "ok": true,
+      "remark": "ok, 100 testcases found!"
+    },
+    "statement": {
+      "ok": true,
+      "remark": "ok, PDF statement found!"
+    },
+    "scoring": {
+      "ok": true,
+      "remark": "ok, total score is 100!"
+    },
+    "attachments": {
+      "ok": true,
+      "remark": "ok, no attachments required"
+    },
+    "checker": {
+      "ok": true,
+      "remark": "ok, no checker required"
+    },
+    "grader": {
+      "ok": true,
+      "remark": "ok, no grader required"
+    },
+    "subtasks": {
+      "ok": true,
+      "remark": "ok"
+    }
+  },
+  "name_a": null,
+  "name_b": null,
+  "is_creator": false,
+  "creator_visibility": null,
+  "admin_metadata_status": "ok",
+  "creator_username": null,
+  "created_time": null,
+  "superhidden": null,
+  "allow_access": null,
+  "contest_users": null,
+  "analysis_visible_db_field": null,
+  "statement_html_path": null,
+  "statement_pdf_path": "statement.pdf",
+  "statement_unavailable": false,
+  "pdf_unavailable": false,
+  "attachment_path": null,
+  "attachment_status": "skipped",
+  "scraped_at": "2026-05-08T01:19:03Z",
+  "troll_flags": []
+}

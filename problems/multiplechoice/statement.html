@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<style>
+
+table, td, th {
+  border: 1px solid;
+  text-align: center;
+}
+td, th{
+    padding:5px 40px
+}
+        </style>
+<script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" type="text/javascript">
+</script>
+
+<p>
+The cows are taking a multiple choice test. But instead of a standard test where your selected choices are scored for each question individually and then summed, in this test your selected choices are summed before being scored.
+<br/><br/>
+Specifically, you are given \(N\) \((2 \leq N \leq 10^5)\) groups of integer vectors on the 2D plane, where each vector is denoted by an ordered pair \((x, y)\). Choose one vector from each group such that the sum of the vectors is as far away from the origin as possible.
+<br/><br/>
+It is guaranteed that the total number of vectors is at most \(2 \cdot 10^5\). Each group has size at least \(2\), and within a group, all vectors are distinct. It is also guaranteed that every \(x\) and \(y\) coordinate has absolute value at most \(\frac{10^9}{N}\).
+</p>
+
+<p>
+The first line contains \(N\), the number of groups.
+<br/>
+Each group starts with \(G\), the number of vectors in the group, followed by \(G\) lines containing the vectors in that group. Consecutive groups are separated by newlines.
+<br/>
+</p>
+
+<p>
+            The maximum possible squared Euclidean distance.
+        </p>
+
+<table style="border-collapse: collapse;">
+<tr>
+<th>
+                    Subtask #
+                </th>
+<th>
+                    Score
+                </th>
+<th>
+                    Constraints
+                </th>
+</tr>
+<tr>
+<td>1</td>
+<td>30</td>
+<td>The total number of vectors is at most \(10^3\).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>24</td>
+<td>Every group has size exactly two.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>46</td>
+<td>No additional constraints</td>
+</tr>
+</table>
+
+<table style="border:none;text-align:left;">
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Input 1</b>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<b>Sample Output 1</b>
+</td>
+</tr>
+<tr style="border:none;text-align:left;">
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>3<br/><br/>
+                    2<br/>
+                    -2 0<br/>
+                    1 0<br/><br/>
+                    2<br/>
+                    0 -2<br/>
+                    0 1<br/><br/>
+                    3<br/>
+                    -5 -5<br/>
+                    5 1<br/>
+                    10 10</code>
+</td>
+<td style="vertical-align:top;border:none;text-align:left;padding:0;padding-right:30px;">
+<code>242</code>
+</td>
+</tr>
+</table><script crossorigin="anonymous" data-cf-beacon='{"version":"2024.11.0","token":"1af304ba4abf419996e75bcd3e22ae3f","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' defer="" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516"></script>

@@ -1,0 +1,44 @@
+<p>
+    You are given an initial array <i>X</i> of size <i>N</i>, where <i>X</i><sub>i</sub> denotes the <i>i</i><sup>th</sup> element.
+</p>
+<p>
+    You must perform <i>Q</i> operations. Each operation consists of:
+    </p><ul>
+<li>Output the maximum element currently in the array.</li>
+<li>Remove that maximum element from the array. If the array is empty, output -1 and do not remove anything.</li>
+<li>Insert a given integer <i>A</i> into the array.</li>
+</ul>
+
+<p>The first line contains two integers, <i>N</i> and <i>Q</i>.</p>
+<p>The second line contains <i>N</i> integers representing the initial elements.</p>
+<p>The next <i>Q</i> lines each contain a single integer <i>A</i>.</p>
+
+<p>
+    For each operation, output the maximum element before insertion. If the array is empty, output -1.
+</p>
+
+<ul>
+<li>1 ≤ N, Q ≤ 10<sup>6</sup></li>
+<li>-10<sup>9</sup> ≤ <i>X</i><sub>i</sub>, <i>A</i> ≤ 10<sup>9</sup></li>
+</ul>
+
+<p>
+    Input:<br/>
+    2 3<br/>
+    1 3<br/>
+    5<br/>
+    2<br/>
+    	4<br/>
+<br/>
+    Output:<br/>
+    3<br/>
+    5<br/>
+    2<br/>
+</p>
+<p>
+    Explanation:<br/>
+    Start with [1, 3]<br/>
+    Operation 1 (x = 5): output 3, remove it, insert 5 → [1, 5]<br/>
+    Operation 2 (x = 2): output 5, remove it, insert 2 → [1, 2]<br/>
+    Operation 3 (x = 4): output 2, remove it, insert 4 → [1, 4]
+</p>
